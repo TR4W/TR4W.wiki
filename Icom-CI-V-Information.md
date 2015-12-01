@@ -1,6 +1,4 @@
-As the title says, this is a Wiki for the TR4W project.
-
-For now, I offer some links to product documentation.
+Here is a centralized reference to the Icom rig documentation
 
 Icom
 General overview of CI-V <http://www.icomamerica.com/en/support/kb/download.aspx?Download=882>
