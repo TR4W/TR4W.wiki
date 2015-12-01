@@ -1,0 +1,9 @@
+As the title says, this is a Wiki for the TR4W project.
+
+For now, I offer some links to product documentation.
+
+Icom
+General overview of CI-V <http://www.icomamerica.com/en/support/kb/download.aspx?Download=882>
+IC 7850
+* Reference Manual: <http://www.icom.co.jp/world/support/download/manual/pdf/IC-7850_Eng_IM_1.pdf>
+* Radio Address: 8E
