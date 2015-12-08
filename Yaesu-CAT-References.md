@@ -2,3 +2,6 @@ FT9000 Series [CAT Manual](http://yaesu.com/downloadFile.cfm?FileID=2243&FileCat
 * Keyer Speed KSnnn where nnn is 004-060 (wpm)
 * CW Looks like it supports sending of memories but not text as a string to send CW. But it is possible to reprogram a memory and then send that via command. The program might need a command to trigger CW Memories (like SENDCW(MEM1)..SENDCW(MEM9). That would be a shorthand to send the requested memory. That doesn't help serial number exchanges though. 
 * Really, a rig as new as the FT9000 doesn't allow sending CW via string?
+
+FT5000 Series [CAT Manual](http://yaesu.com/downloadFile.cfm?FileID=7876&FileCatID=158&FileName=FTDX5000%5FCAT%5FOM%5FENG%5FEH036H121.pdf&FileContentType=application%2Fpdf)
+* Same commands for CW as above and same restrictions.
