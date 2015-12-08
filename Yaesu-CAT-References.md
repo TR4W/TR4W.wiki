@@ -5,3 +5,5 @@ FT9000 Series [CAT Manual](http://yaesu.com/downloadFile.cfm?FileID=2243&FileCat
 
 FT5000 Series [CAT Manual](http://yaesu.com/downloadFile.cfm?FileID=7876&FileCatID=158&FileName=FTDX5000%5FCAT%5FOM%5FENG%5FEH036H121.pdf&FileContentType=application%2Fpdf)
 * Same commands for CW as above and same restrictions.
+
+FT3000 [CAT Manual](http://yaesu.com/downloadFile.cfm?FileID=8925&FileCatID=158&FileName=FTDX3000%5FCAT%5FOM%5FENG.pdf&FileContentType=application%2Fpdf)
