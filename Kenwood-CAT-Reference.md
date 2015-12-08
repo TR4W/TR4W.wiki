@@ -1,4 +1,5 @@
 General Info about the KY command (to send CW)
+    
     `Parameters: P1`
     `0: Character buffer is available`
     `1: Character buffer is not available`
