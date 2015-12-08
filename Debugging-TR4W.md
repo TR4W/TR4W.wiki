@@ -1,6 +1,6 @@
 This page is a collection of some debugging tips for the program.
 
-AUTOSPOT
+# AUTOSPOT
 
 There is a conditional define called AUTOSPOT. You set this in the Directories/Conditionals tab of the project options. In the Conditionals frame, in the Conditional defines field, you add AUTOSPOT.
 
@@ -9,3 +9,7 @@ When you compile, the rig will automatically tune to each spot that comes in. If
 When this option is not in the conditional defines, the code is omitted from the compile.
 
 Of course, it is critical that this NOT get compiled into any production code. To make sure of this, there is a ShowMessage dialog when the program starts in AUTOSPOT mode. Again, this is only compiled in when the option is defined.
+
+# Writing to the Telnet Console
+
+Many places in the code will enable a display to the Telnet console as sort of a running debug window. AddToTelnetSession
