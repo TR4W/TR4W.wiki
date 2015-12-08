@@ -1,0 +1,1 @@
+TS990 [Owners Guide]](http://www.kenwoodusa.com/UserFiles/File/UnitedStates/Communications/AMA/Manuals/TS-990s.pdf)
