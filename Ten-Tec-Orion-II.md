@@ -34,7 +34,7 @@ $ SK Procedural Symbol
 , Comma
 ; Semi-Colon : Colon
 ```
-
+Note that the lack of a way to check if the radio is transmitting could cause issues with this CWBYCAT and AUTOCQ as we need to know when the rig is done sending.
 ##Xmit
 ```
 Keying Command Format:
