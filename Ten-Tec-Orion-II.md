@@ -1,3 +1,5 @@
+Manual: [http://ad4c.us/Tentec%20HF%20manuals_/Orion%20I/565prg%2520Rev%25201.2.pdf]
+
 # Relevent CAT Commands
 ## CW Speed
 ```
