@@ -1,4 +1,4 @@
-# Commands
+# Relevent CAT Commands
 ## CW Speed
 ```
 ?CK<cr> to test keyer On/Off.
