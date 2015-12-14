@@ -10,6 +10,31 @@ Indicates CW Keyer is OFF.
 @CS40<cr>
 Indicates CW Speed set to 40 WPM.
 ```
+
+## CW Sending
+```
+CW Character Send
+ Version 1.367 of the Orion firmware added a new CW Send feature. This allows the Orion to transmit CW codes based on ASCII characters. In addition to the standard alphabet the ORion can transmit special procedural symbols as indicated in the table below. This command has no associated query command.
+CW is transmitted using the Orion’s current CW settings. The Internal Keyer must be enabled, otherwise the Send CW command is ignored.
+34
+Orion Programmer’s Reference Guide Feedback? Comments? ditsnbits@tentec.com.
+Rev 1.2
+Setting:
+/c<cr> Send the CW character or Procedural Symbol indicated by ‘c’.
+example: /b<cr>
+Send the CW letter ‘b’ /w<cr>
+Send the CW letter ‘w’
+ASCII CW Transmitted
+* AA Traffic Handling Signal + AR Procedural Symbol
+$ SK Procedural Symbol
+^ KN Procedural Symbol
+? Question Mark . Period
+= BT
+/ DN
+, Comma
+; Semi-Colon : Colon
+```
+
 ##Xmit
 ```
 Keying Command Format:
