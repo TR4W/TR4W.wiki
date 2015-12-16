@@ -34,3 +34,6 @@ DX de N7TR-#:     7028.0  N5DY         CW 30 dB 28 WPM CQ       OK-OK 0024Z
 DX de SE0X-#:     3527.0  OK1RR        CW 37 dB 25 WPM CQ             0024Z
 DX de F5RRS-#:    3527.0  OK1RR        CW 47 dB 24 WPM CQ             0024Z
 ````
+In this reply, the state will always be first and then the section. This data is always added from position 30 and back int he spot. So if you only requested set dx state, the state record would be in positions 29 and 30. To process this data, it is important to look at position 30 and read backwards to detect a - or a + (the + indicates LOTW if the set `dx extension lotw` command is used).
+
+_My thought for the way this works is that when we see NFL in the example above (assuming NFL), we run this call through the possible mults and highlight it accordingly in the bandmap. This really would be a killer application in SS so you can just see the ones you need to work. We have that in DX Contacts based on country derived from the prefix or zone so why not state or section._
