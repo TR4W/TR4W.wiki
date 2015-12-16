@@ -21,10 +21,10 @@ The state is at the end of the comment record. The state of the SPOTTER is at th
 AR Cluster version 6 supports several very useful extensions. 
 ##Enable State/Section Support
 To enable state and/or sections display, enter `set dx extension state section`. As this is only a version 6 command, you can also enter `sh/version` to check the version of the AR software. This will return, 
-    AR-Cluster version: 6.1.5123
-    Copyright (c) 1998 - 2014 AR-Technology de AB5K
-
-
+````
+AR-Cluster version: 6.1.5123
+Copyright (c) 1998 - 2014 AR-Technology de AB5K
+````
 
 ##Spot Formats
 ````
