@@ -9,5 +9,8 @@ One of the fields available in the Cabrillo file is the CREATED-BY field which c
 ![2015 CQ WW Log Programs by % of Total Logs](http://user.xmission.com/~toms/2015-CQWW-PCT.png)
 
 
-Please note that the above charts are only for log programs with at least 200 submissions. If anyone wants the full dataset, please let me know. I can make it available here too.  Please email me at ny4i@arrl.net
- 
+Please note that the above charts are only for log programs with at least 200 submissions.
+
+## How was this Data Generated?
+To generate this data, all these files were downloaded for a given year, and then a Perl script was used to read the logs looking for the CREATED-BY string. The data above is the result of a summation of the data by log program. Different versions were combined based on the first word (for example, all versions of N1MM are under the N1MM heading). If anyone would like the entire list showing the versions of different software, please email Tom via NY4I@arrl.net
+
