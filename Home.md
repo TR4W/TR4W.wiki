@@ -1,1 +1,5 @@
 Welcome to the TR4W wiki!
+
+This site is the home of the development part of the TR4W Contest Logging Software. This software is now open source. You are free to use it as you like per the terms of the license. We encourage you to look around and check out the source. If you are adept at developing on a PC (especially if you have past Delphi experience), maybe you want to help out. We have an issue tracker for your use to add items to handle. Even if you are not a developer, we can always use people to test new versions and do other tasks. Such is the nature of an open source project. If you use TR4W and have some issue, please add it to the Issue Tracker so a developer can look into it for you.
+
+The official site of TR4W where you can find the program to download along with documentation is at www.tr4w.net.
