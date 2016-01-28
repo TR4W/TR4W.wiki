@@ -1,10 +1,4185 @@
 {|
-|Orange
-|Apple
+! style="text-align:left;"| Logger
+! CW
+! Phone
 |-
-|Bread
-|Pie
+|            G3RAU-SD14.29
+|0
+|1
 |-
-|Butter
-|Ice cream 
+|          NA Version 10.69
+|5
+|3
+|-
+|          NA Version 10.72
+|1
+|0
+|-
+|          ProfiLog, Version 120.13
+|1
+|0
+|-
+|          ProfiLog, Version 30.15
+|1
+|1
+|-
+|       CT Version 9.89.003
+|1
+|0
+|-
+|       YO9HG
+|1
+|0
+|-
+|   CT
+|1
+|1
+|-
+|   CT Version 10.00.004
+|0
+|1
+|-
+|   CT Version 10.02.008
+|3
+|0
+|-
+|   CT Version 10.03.002
+|2
+|5
+|-
+|   CT Version 10.04.001
+|10
+|7
+|-
+|   CT Version 9.53
+|0
+|1
+|-
+|   CT Version 9.57.004
+|1
+|1
+|-
+|   CT Version 9.62
+|1
+|2
+|-
+|   CT Version 9.65
+|1
+|1
+|-
+|   CT Version 9.71.005
+|1
+|1
+|-
+|   CT Version 9.89.003
+|5
+|3
+|-
+|   CT Version 9.92.001
+|5
+|3
+|-
+|   NA Version 10.53
+|1
+|1
+|-
+|   NA Version 10.66
+|1
+|0
+|-
+|   SD V13.30 and SDCHECK V13.30
+|1
+|2
+|-
+|   SD V13.35 and SDCHECK V13.35
+|1
+|1
+|-
+|   SD V13.39 and SDCHECK V13.39
+|1
+|0
+|-
+|   SD by EI5DI
+|43
+|32
+|-
+|"Cabrillo Generator v.2.1.9" - (c) SP7DQR
+|1
+|0
+|-
+|5MContest v.6.0.4
+|0
+|1
+|-
+|5MContest ver.5.0.15
+|0
+|1
+|-
+|5MContest ver.5.0.16
+|0
+|2
+|-
+|5MContest ver.5.0.20
+|1
+|1
+|-
+|5MContest ver.5.0.21
+|0
+|1
+|-
+|5MContest ver.5.0.22
+|0
+|1
+|-
+|5MContest ver.5.0.23
+|0
+|1
+|-
+|5MContest ver.5.0.26
+|1
+|0
+|-
+|5MContest ver.5.0.27
+|1
+|2
+|-
+|5MContest ver.5.0.28
+|1
+|3
+|-
+|5MContest ver.5.0.30
+|6
+|5
+|-
+|5MContest ver.5.0.31
+|0
+|1
+|-
+|5MContest ver.5.0.32
+|1
+|0
+|-
+|5MContest ver.5.0.33
+|3
+|5
+|-
+|5MContest ver.5.0.34
+|1
+|0
+|-
+|5MContest ver.5.0.35
+|3
+|1
+|-
+|5MContest ver.5.0.36
+|3
+|2
+|-
+|5MContest ver.5.0.37
+|9
+|6
+|-
+|5MContest ver.5.0.38
+|4
+|5
+|-
+|5MContest ver.5.0.39
+|8
+|8
+|-
+|5MContest ver.5.0.40
+|1
+|2
+|-
+|5MContest ver.5.0.5
+|1
+|0
+|-
+|5MContest ver.5.0.6 ������������������������ 2011
+|1
+|0
+|-
+|5MContest ver.5.0.8 ������������������ 2011
+|1
+|0
+|-
+|5MContest ver.6.0.0
+|6
+|6
+|-
+|5MContest ver.6.0.1
+|6
+|8
+|-
+|5MContest ver.6.0.2
+|6
+|6
+|-
+|5MContest ver.6.0.3
+|1
+|1
+|-
+|5MContest ver.6.0.4
+|31
+|54
+|-
+|5MContest ver.6.0.5
+|50
+|8
+|-
+|5MContest ver.6.0.6
+|32
+|0
+|-
+|6HZLOG v5.0
+|0
+|1
+|-
+|9W2KEY
+|0
+|2
+|-
+|AALog contest module v.1.0 beta
+|3
+|4
+|-
+|AATest
+|0
+|1
+|-
+|AATest v.1.0 beta
+|0
+|1
+|-
+|AATest v.1.0 beta  http
+|2
+|1
+|-
+|AATest v.1.0 beta  http://www.dxsoft.com
+|13
+|13
+|-
+|AATest v.1.100
+|1
+|0
+|-
+|AATest v.1.101
+|4
+|5
+|-
+|AATest v.1.102
+|1
+|3
+|-
+|AATest v.1.103
+|7
+|4
+|-
+|AATest v.1.105
+|3
+|8
+|-
+|AATest v.1.108
+|7
+|5
+|-
+|AATest v.1.111
+|1
+|1
+|-
+|AATest v.1.112
+|5
+|12
+|-
+|AATest v.1.120
+|18
+|11
+|-
+|AATest v.1.123
+|2
+|0
+|-
+|AATest v.1.124
+|4
+|7
+|-
+|AATest v.1.125
+|20
+|56
+|-
+|AATest v.1.126
+|0
+|1
+|-
+|AATest v.1.25
+|1
+|0
+|-
+|AATest v.1.56
+|2
+|1
+|-
+|AATest v.1.67
+|0
+|1
+|-
+|AATest v.1.70
+|1
+|0
+|-
+|AATest v.1.78
+|0
+|3
+|-
+|AATest v.1.80
+|3
+|1
+|-
+|AATest v.1.81
+|2
+|1
+|-
+|AATest v.1.84
+|1
+|0
+|-
+|AATest v.1.85
+|1
+|1
+|-
+|AATest v.1.86
+|0
+|1
+|-
+|AATest v.1.92
+|2
+|3
+|-
+|AATest v.1.93
+|2
+|4
+|-
+|AATest v.1.95
+|13
+|15
+|-
+|AATest v.1.99
+|1
+|1
+|-
+|AATest v.2.0.11
+|19
+|0
+|-
+|AATest v.2.0.7
+|3
+|0
+|-
+|AATest v.2.01
+|0
+|1
+|-
+|AATest v.2.09
+|1
+|0
+|-
+|AAtest 1108
+|1
+|0
+|-
+|ADIF2CABR V.2.00 (C) SP7DQR
+|4
+|6
+|-
+|ADIF2CABR V.2.00 (C) SP7DQR - with MODIFIED HEADER
+|1
+|0
+|-
+|ADIF2CABR V.3.00 (C) SP7DQR
+|2
+|2
+|-
+|ADIF2CABR V.3.10 (C) SP7DQR
+|20
+|21
+|-
+|Aether 1.5.14
+|5
+|4
+|-
+|Bob
+|1
+|0
+|-
+|By hand
+|0
+|1
+|-
+|CABRILLO CRIOLLO 5.1.1
+|0
+|1
+|-
+|CABRILLO CRIOLLO 5.1.9
+|0
+|2
+|-
+|CABRILLO FILE COPY
+|0
+|1
+|-
+|CABRILLO LOGGER V 1.5
+|0
+|1
+|-
+|CABRILLO LOGGER v1.5 (www.qsl.net\uu0jc)
+|5
+|1
+|-
+|CGLog 2.64.6
+|0
+|7
+|-
+|CGLog 2.65.1
+|0
+|1
+|-
+|CGLog V 2.64.4 b
+|0
+|1
+|-
+|CONTEST ver c15a13 RA9JB software (R) 2015
+|0
+|1
+|-
+|CONTEST ver c15a15 RA9JB software (R) 2015
+|0
+|2
+|-
+|CQLog, ver.1.30, http://www.cqlog.com/
+|1
+|1
+|-
+|CQLog, ver.2.01
+|1
+|0
+|-
+|CQLog, ver.2.01, http://www.cqlog.com/
+|0
+|1
+|-
+|CQPWIN VER. 12.5
+|0
+|2
+|-
+|CQPWIN VER. 12.7
+|0
+|4
+|-
+|CQPWIN VER. 12.8
+|0
+|1
+|-
+|CQWPX Adif2Cabrillo Converter (LZ2FQ)
+|1
+|4
+|-
+|CQWW Adif2Cabrillo Converter (LZ2FQ)
+|75
+|204
+|-
+|CT VERSION 10.04.001
+|1
+|0
+|-
+|CT Version 10.02.002
+|1
+|0
+|-
+|CT Version 10.02.003
+|1
+|0
+|-
+|CT Version 10.02.008
+|1
+|0
+|-
+|CT Version 10.03.002
+|1
+|4
+|-
+|CT Version 10.04.001
+|8
+|3
+|-
+|CT Version 9.58
+|1
+|0
+|-
+|CT Version 9.72.004
+|1
+|1
+|-
+|CT Version 9.89.003
+|7
+|4
+|-
+|CT Version 9.91.002
+|0
+|1
+|-
+|CT Version 9.92.001
+|0
+|2
+|-
+|CTESTWIN
+|0
+|2
+|-
+|CTESTWIN by JI1AQY
+|356
+|266
+|-
+|CTWIN
+|1
+|1
+|-
+|CabConverter 2.05, contest recipe version 1.0, by NE1RD
+|1
+|1
+|-
+|CabConverter 2.05, contest recipe version 1.01, by NE1RD
+|4
+|10
+|-
+|CabrInp v 1.0
+|1
+|0
+|-
+|Cabrillo_gen v.2.2.0 - (c) SP7DQR
+|1
+|4
+|-
+|Contest 22.16.6 (c) DL3BVA
+|1
+|0
+|-
+|Contest LogChecker v3.1 [www.contestlogchecker.com]
+|1
+|0
+|-
+|Contest LogChecker v3.2 [www.contestlogchecker.com]
+|1
+|1
+|-
+|Contest LogChecker v3.5 [www.contestlogchecker.com]
+|0
+|1
+|-
+|Contest LogChecker v3.6 [www.contestlogchecker.com]
+|1
+|0
+|-
+|Contest LogChecker v3.8 [www.contestlogchecker.com]
+|0
+|2
+|-
+|Contest LogChecker v3.9 [www.contestlogchecker.com]
+|7
+|9
+|-
+|Contest LogChecker v4.0 [www.contestlogchecker.com]
+|5
+|5
+|-
+|ContestLog by SP4JCQ
+|1
+|0
+|-
+|ContestLogger by LA4CQ V1.0
+|1
+|0
+|-
+|Converted from MS Excel Log
+|0
+|1
+|-
+|Custom Loger v0.1
+|1
+|1
+|-
+|DF3QG.LOG 5.10
+|1
+|1
+|-
+|DQR_Log (c) SP7DQR
+|2
+|4
+|-
+|DQR_Log v. 3.2.5 - (c) SP7DQR
+|30
+|67
+|-
+|DQR_Log v.3.2.5 -(c) SP7DQR
+|1
+|0
+|-
+|DX FIGHTER CLUSTER
+|0
+|1
+|-
+|DXKEEPER 12.7.1
+|0
+|1
+|-
+|DXKEEPER 13.0.6
+|0
+|1
+|-
+|DXKEEPER 13.0.9
+|0
+|2
+|-
+|DXKEEPER 13.1.1
+|1
+|9
+|-
+|DXKEEPER 13.1.3
+|11
+|1
+|-
+|DXLog.net v1.0.37
+|1
+|1
+|-
+|DXLog.net v1.1.17
+|0
+|2
+|-
+|DXLog.net v2.0.17
+|0
+|1
+|-
+|DXLog.net v2.0.18
+|1
+|1
+|-
+|DXLog.net v2.0.21
+|1
+|1
+|-
+|DXLog.net v2.0.23
+|0
+|1
+|-
+|DXLog.net v2.0.24
+|0
+|2
+|-
+|DXLog.net v2.0.25
+|2
+|2
+|-
+|DXLog.net v2.1.0
+|1
+|0
+|-
+|DXLog.net v2.1.5
+|0
+|1
+|-
+|DXLog.net v2.1.6
+|0
+|1
+|-
+|DXLog.net v2.1.7
+|3
+|1
+|-
+|DXLog.net v2.1.8
+|7
+|8
+|-
+|DXLog.net v2.2.11
+|1
+|0
+|-
+|DXLog.net v2.2.13
+|1
+|1
+|-
+|DXLog.net v2.2.15
+|0
+|1
+|-
+|DXLog.net v2.2.16
+|0
+|2
+|-
+|DXLog.net v2.2.17
+|1
+|3
+|-
+|DXLog.net v2.2.18
+|2
+|18
+|-
+|DXLog.net v2.2.19
+|3
+|5
+|-
+|DXLog.net v2.2.6
+|1
+|1
+|-
+|DXLog.net v2.2.9
+|3
+|2
+|-
+|DXLog.net v2.3.0
+|14
+|0
+|-
+|DXLog.net v2.3.1
+|1
+|0
+|-
+|Digital Master 780 v4.1
+|1
+|0
+|-
+|EA3FHP
+|1
+|1
+|-
+|EG logger Ver 1.0.7
+|0
+|1
+|-
+|EG logger Ver 1.0.8
+|0
+|1
+|-
+|ES1TU logger v1.0
+|1
+|0
+|-
+|Excel
+|0
+|1
+|-
+|Excel file
+|1
+|0
+|-
+|Exported by LOGic Cabrillo Export version 1.1
+|1
+|0
+|-
+|Exported by LOGic version 9.0.50. LOGic Cabrillo Export version 1.2.
+|1
+|1
+|-
+|Exported by LOGic version 9.0.71. LOGic Cabrillo Export version 1.2.
+|2
+|1
+|-
+|Exported by LOGic version 9.0.79. LOGic Cabrillo Export version 1.2.
+|1
+|2
+|-
+|Exported on 2015-12-02. 203 records exported.
+|1
+|0
+|-
+|FSC-CONTEST V 1.0
+|1
+|0
+|-
+|FSC-CQ_WW V 1.0
+|0
+|1
+|-
+|GenLog v7.0
+|0
+|1
+|-
+|GenLog v7.46
+|2
+|1
+|-
+|GenLog v7.47
+|0
+|1
+|-
+|GenLog v7.48
+|1
+|0
+|-
+|GenLog v7.50
+|0
+|1
+|-
+|GenLog v8.0
+|2
+|8
+|-
+|GenLog v8.11
+|1
+|0
+|-
+|GenLog v8.13
+|0
+|2
+|-
+|GenLog v8.14
+|0
+|1
+|-
+|GenLog v8.15
+|1
+|0
+|-
+|GenLog v8.16
+|5
+|2
+|-
+|GenLog v8.17
+|1
+|1
+|-
+|GenLog v8.18
+|7
+|5
+|-
+|Generated for IARU HF Contest by R9HQ_MultiLog_generator software (c) SP7DQR
+|0
+|2
+|-
+|HAND
+|1
+|2
+|-
+|HAND-MADE
+|1
+|0
+|-
+|HANDS V2.0
+|0
+|1
+|-
+|HDR LOGBOOK v6.1
+|0
+|1
+|-
+|HOME-MADE-PROGRAM
+|1
+|0
+|-
+|HOMEMADE BY DL4HRM
+|1
+|0
+|-
+|HRD Logbook
+|0
+|1
+|-
+|HRD Logbook, manually edited
+|0
+|2
+|-
+|Ham Radio
+|1
+|0
+|-
+|Ham Radio Deluxe Version 4.0 SP4 build 1901
+|0
+|1
+|-
+|Ham Radio Deluxe Version 4.1 build 2321
+|1
+|2
+|-
+|Hand
+|0
+|2
+|-
+|Handwritten
+|1
+|0
+|-
+|Home Brew Software on WindowsXP
+|1
+|0
+|-
+|Homebrew System
+|1
+|1
+|-
+|I3LGP logger
+|1
+|1
+|-
+|I4XNN  v.10.14
+|0
+|1
+|-
+|ItaLOG �� IZ4DZD
+|1
+|0
+|-
+|JA3QOS
+|1
+|1
+|-
+|JA6SRB Contest Utility Tools
+|1
+|1
+|-
+|JARL A1 CLUB Ver1.0
+|1
+|0
+|-
+|JE1CKA cbr-conv  V1.36 2003/04/16
+|0
+|1
+|-
+|JL 1.0
+|1
+|2
+|-
+|JLogger Version 2.000
+|1
+|0
+|-
+|Jeff
+|1
+|0
+|-
+|KC1DKY AND EXCEL
+|0
+|1
+|-
+|KING MIDAS - SHOULD RESULT IN GOLD
+|1
+|0
+|-
+|LM Version 4.0 (c) 1992, 2006 by DL8WAA
+|1
+|2
+|-
+|LM Version 4.10 (c) 1992, 2013 by DL8WAA
+|65
+|94
+|-
+|LM Version 4.2 (c) 1992, 2008 by DL8WAA
+|1
+|0
+|-
+|LM Version 4.3 (c) 1992, 2008 by DL8WAA
+|0
+|1
+|-
+|LM Version 4.4 (c) 1992, 2009 by DL8WAA
+|1
+|1
+|-
+|LM Version 4.4 (c) 1992, 2010 by DL8WAA
+|2
+|2
+|-
+|LM Version 4.6 (c) 1992, 2011 by DL8WAA
+|2
+|0
+|-
+|LM Version 4.8 (c) 1992, 2012 by DL8WAA
+|5
+|4
+|-
+|LM Version 4.9 (c) 1992, 2013 by DL8WAA
+|0
+|1
+|-
+|LOG ver. 3.6 - SP7EWD
+|1
+|0
+|-
+|LOG-69(BY RV3IC)
+|1
+|2
+|-
+|LOGCHECKER
+|0
+|1
+|-
+|LOGIX
+|2
+|5
+|-
+|LOGON6LO
+|1
+|1
+|-
+|LibreOffice & TextWrangler
+|1
+|0
+|-
+|Log Projekt by DH0HQI
+|1
+|1
+|-
+|Log4Win v15.10.3
+|0
+|1
+|-
+|Log4Win v15.11.17
+|1
+|0
+|-
+|LogConv v2.16 by KA5WSS
+|2
+|0
+|-
+|LogHX
+|0
+|1
+|-
+|LogHX http://rx4hx.qrz.ru
+|1
+|0
+|-
+|LogRxTx Amateur Radio Logging Software by K0JJR Copyright (c) 2011-15 K0JJR Joseph J. Roby, Jr. All Rights Reserved LogRxTx(tm) is a trademark of K0JJR Joseph J. Roby, Jr. 2015-11-30 00
+|1
+|0
+|-
+|Logic6
+|1
+|0
+|-
+|Lux-Log v4.10.00 by LX1NO
+|0
+|1
+|-
+|Lux-Log v5.06.00 by LX1NO
+|0
+|2
+|-
+|Lux-Log v6.05.00 by LX1NO
+|1
+|1
+|-
+|Lux-Log v6.06.00 by LX1NO
+|2
+|1
+|-
+|Lux-Log v6.07.01 by LX1NO
+|2
+|1
+|-
+|MANUAL
+|1
+|0
+|-
+|MANUALLY GENERATED
+|1
+|1
+|-
+|ME
+|1
+|0
+|-
+|MS Excel original application by JG6JAV
+|1
+|0
+|-
+|MSEXCEL
+|0
+|1
+|-
+|Manual
+|0
+|3
+|-
+|Me
+|0
+|1
+|-
+|Michael
+|0
+|1
+|-
+|MixW
+|1
+|2
+|-
+|MixW 0.1.2
+|1
+|0
+|-
+|MixW 1205.11456.1205
+|0
+|1
+|-
+|MixW 2.07+
+|1
+|1
+|-
+|MixW 2.14R free (No CAT)
+|3
+|0
+|-
+|MixW 2.15
+|1
+|0
+|-
+|MixW 2.16
+|3
+|1
+|-
+|MixW 2.16b8
+|1
+|0
+|-
+|MixW 2.17
+|1
+|0
+|-
+|MixW 2.18
+|5
+|5
+|-
+|MixW 2.19
+|44
+|22
+|-
+|MixW 2.20
+|7
+|6
+|-
+|MixW 2.7
+|0
+|1
+|-
+|MixW 3.0.1
+|3
+|4
+|-
+|MixW 3.1.1
+|47
+|23
+|-
+|MixW.2
+|1
+|0
+|-
+|MixW2.14R
+|1
+|0
+|-
+|MixWin
+|1
+|0
+|-
+|Mixw 3.1.1
+|1
+|0
+|-
+|MyLog V1
+|1
+|1
+|-
+|Mylog
+|0
+|1
+|-
+|N1MM Logger V10.10.0
+|1
+|0
+|-
+|N1MM Logger V10.10.1
+|0
+|2
+|-
+|N1MM Logger V10.10.2
+|1
+|1
+|-
+|N1MM Logger V10.11.1
+|1
+|1
+|-
+|N1MM Logger V10.11.2
+|2
+|0
+|-
+|N1MM Logger V10.12.12
+|1
+|2
+|-
+|N1MM Logger V10.12.3
+|0
+|1
+|-
+|N1MM Logger V10.12.4
+|2
+|1
+|-
+|N1MM Logger V10.12.5
+|1
+|1
+|-
+|N1MM Logger V10.12.6
+|0
+|1
+|-
+|N1MM Logger V10.3.4
+|0
+|1
+|-
+|N1MM Logger V10.3.6
+|1
+|1
+|-
+|N1MM Logger V10.3.7
+|1
+|1
+|-
+|N1MM Logger V10.4.0
+|1
+|0
+|-
+|N1MM Logger V10.5.1
+|0
+|1
+|-
+|N1MM Logger V10.5.3
+|1
+|0
+|-
+|N1MM Logger V10.7.2
+|0
+|1
+|-
+|N1MM Logger V10.8.0
+|0
+|1
+|-
+|N1MM Logger V10.8.2
+|0
+|1
+|-
+|N1MM Logger V10.9.1
+|1
+|1
+|-
+|N1MM Logger V11.1.0
+|1
+|2
+|-
+|N1MM Logger V11.1.1
+|1
+|0
+|-
+|N1MM Logger V11.10.0
+|1
+|0
+|-
+|N1MM Logger V11.10.1
+|7
+|6
+|-
+|N1MM Logger V11.10.2
+|1
+|2
+|-
+|N1MM Logger V11.10.3
+|2
+|5
+|-
+|N1MM Logger V11.11.1
+|2
+|3
+|-
+|N1MM Logger V11.11.2
+|1
+|0
+|-
+|N1MM Logger V11.11.3
+|3
+|3
+|-
+|N1MM Logger V11.11.4
+|2
+|0
+|-
+|N1MM Logger V11.12.0
+|1
+|2
+|-
+|N1MM Logger V11.12.2
+|2
+|1
+|-
+|N1MM Logger V11.12.3
+|2
+|1
+|-
+|N1MM Logger V11.2.1
+|1
+|1
+|-
+|N1MM Logger V11.2.4
+|2
+|1
+|-
+|N1MM Logger V11.2.5
+|0
+|1
+|-
+|N1MM Logger V11.2.6
+|2
+|1
+|-
+|N1MM Logger V11.3.2
+|1
+|0
+|-
+|N1MM Logger V11.3.3
+|1
+|0
+|-
+|N1MM Logger V11.4.0
+|1
+|0
+|-
+|N1MM Logger V11.4.1
+|0
+|1
+|-
+|N1MM Logger V11.4.2
+|1
+|1
+|-
+|N1MM Logger V11.4.4
+|1
+|1
+|-
+|N1MM Logger V11.4.5
+|1
+|0
+|-
+|N1MM Logger V11.5.1
+|1
+|0
+|-
+|N1MM Logger V11.5.2
+|1
+|0
+|-
+|N1MM Logger V11.7.1
+|2
+|0
+|-
+|N1MM Logger V11.7.2
+|0
+|1
+|-
+|N1MM Logger V11.7.5
+|1
+|1
+|-
+|N1MM Logger V11.8.0
+|2
+|2
+|-
+|N1MM Logger V11.8.1
+|2
+|0
+|-
+|N1MM Logger V11.9.3
+|1
+|1
+|-
+|N1MM Logger V12.1
+|0
+|1
+|-
+|N1MM Logger V12.1.0
+|0
+|1
+|-
+|N1MM Logger V12.1.3
+|1
+|0
+|-
+|N1MM Logger V12.1.4
+|1
+|3
+|-
+|N1MM Logger V12.10.0
+|0
+|1
+|-
+|N1MM Logger V12.10.1
+|1
+|3
+|-
+|N1MM Logger V12.10.2
+|3
+|1
+|-
+|N1MM Logger V12.10.3
+|4
+|13
+|-
+|N1MM Logger V12.11.0
+|3
+|0
+|-
+|N1MM Logger V12.11.1
+|8
+|0
+|-
+|N1MM Logger V12.11.2
+|3
+|4
+|-
+|N1MM Logger V12.12.2
+|2
+|1
+|-
+|N1MM Logger V12.12.3
+|1
+|1
+|-
+|N1MM Logger V12.12.4
+|2
+|0
+|-
+|N1MM Logger V12.2.1
+|4
+|2
+|-
+|N1MM Logger V12.2.2
+|1
+|0
+|-
+|N1MM Logger V12.2.3
+|3
+|1
+|-
+|N1MM Logger V12.3.0
+|3
+|2
+|-
+|N1MM Logger V12.3.1
+|1
+|0
+|-
+|N1MM Logger V12.3.2
+|1
+|3
+|-
+|N1MM Logger V12.4.0
+|1
+|1
+|-
+|N1MM Logger V12.4.1
+|3
+|1
+|-
+|N1MM Logger V12.4.2
+|2
+|2
+|-
+|N1MM Logger V12.5.0
+|1
+|1
+|-
+|N1MM Logger V12.5.3
+|0
+|1
+|-
+|N1MM Logger V12.5.4
+|1
+|0
+|-
+|N1MM Logger V12.6.0
+|1
+|1
+|-
+|N1MM Logger V12.6.1
+|1
+|2
+|-
+|N1MM Logger V12.6.2
+|0
+|1
+|-
+|N1MM Logger V12.7.0
+|0
+|1
+|-
+|N1MM Logger V12.7.1
+|3
+|4
+|-
+|N1MM Logger V12.7.3
+|2
+|4
+|-
+|N1MM Logger V12.8.0
+|1
+|0
+|-
+|N1MM Logger V12.8.1
+|3
+|2
+|-
+|N1MM Logger V12.8.3
+|0
+|2
+|-
+|N1MM Logger V12.9.1
+|1
+|2
+|-
+|N1MM Logger V12.9.2
+|1
+|2
+|-
+|N1MM Logger V12.9.3
+|2
+|3
+|-
+|N1MM Logger V13.1.0
+|4
+|4
+|-
+|N1MM Logger V13.1.1
+|1
+|0
+|-
+|N1MM Logger V13.1.2
+|1
+|0
+|-
+|N1MM Logger V13.1.3
+|1
+|1
+|-
+|N1MM Logger V13.10.1
+|15
+|32
+|-
+|N1MM Logger V13.10.2
+|15
+|19
+|-
+|N1MM Logger V13.10.8
+|0
+|1
+|-
+|N1MM Logger V13.11.0
+|14
+|9
+|-
+|N1MM Logger V13.11.1
+|2
+|1
+|-
+|N1MM Logger V13.12.0
+|4
+|9
+|-
+|N1MM Logger V13.12.1
+|3
+|1
+|-
+|N1MM Logger V13.12.2
+|8
+|8
+|-
+|N1MM Logger V13.2.0
+|3
+|1
+|-
+|N1MM Logger V13.2.1
+|0
+|1
+|-
+|N1MM Logger V13.2.2
+|3
+|1
+|-
+|N1MM Logger V13.2.3
+|2
+|2
+|-
+|N1MM Logger V13.2.4
+|1
+|0
+|-
+|N1MM Logger V13.2.5
+|2
+|3
+|-
+|N1MM Logger V13.3.1
+|8
+|3
+|-
+|N1MM Logger V13.3.2
+|2
+|3
+|-
+|N1MM Logger V13.3.3
+|11
+|16
+|-
+|N1MM Logger V13.4.0
+|1
+|1
+|-
+|N1MM Logger V13.4.2
+|2
+|0
+|-
+|N1MM Logger V13.4.3
+|2
+|3
+|-
+|N1MM Logger V13.4.4
+|1
+|4
+|-
+|N1MM Logger V13.4.5
+|2
+|4
+|-
+|N1MM Logger V13.5.0
+|1
+|0
+|-
+|N1MM Logger V13.5.1
+|3
+|2
+|-
+|N1MM Logger V13.5.2
+|2
+|0
+|-
+|N1MM Logger V13.5.3
+|3
+|1
+|-
+|N1MM Logger V13.6.0
+|7
+|9
+|-
+|N1MM Logger V13.6.1
+|1
+|2
+|-
+|N1MM Logger V13.6.2
+|4
+|6
+|-
+|N1MM Logger V13.7.0
+|0
+|1
+|-
+|N1MM Logger V13.7.1
+|1
+|2
+|-
+|N1MM Logger V13.7.2
+|4
+|4
+|-
+|N1MM Logger V13.7.3
+|4
+|1
+|-
+|N1MM Logger V13.7.4
+|3
+|2
+|-
+|N1MM Logger V13.8.0
+|2
+|3
+|-
+|N1MM Logger V13.8.1
+|2
+|3
+|-
+|N1MM Logger V13.8.2
+|9
+|6
+|-
+|N1MM Logger V13.8.3
+|8
+|0
+|-
+|N1MM Logger V13.9.0
+|3
+|6
+|-
+|N1MM Logger V13.9.1
+|15
+|20
+|-
+|N1MM Logger V14.09.00
+|0
+|1
+|-
+|N1MM Logger V14.1.0
+|12
+|11
+|-
+|N1MM Logger V14.1.1
+|6
+|5
+|-
+|N1MM Logger V14.1.2
+|8
+|11
+|-
+|N1MM Logger V14.2.0
+|18
+|4
+|-
+|N1MM Logger V14.2.1
+|20
+|19
+|-
+|N1MM Logger V14.3.0
+|7
+|12
+|-
+|N1MM Logger V14.3.1
+|18
+|34
+|-
+|N1MM Logger V14.4.0
+|12
+|11
+|-
+|N1MM Logger V14.4.1
+|32
+|41
+|-
+|N1MM Logger V14.4.103
+|1
+|0
+|-
+|N1MM Logger V14.4.105
+|1
+|1
+|-
+|N1MM Logger V14.6.0
+|72
+|67
+|-
+|N1MM Logger V14.8.0
+|38
+|44
+|-
+|N1MM Logger V14.9.0
+|271
+|264
+|-
+|N1MM Logger V7.0.0
+|2
+|1
+|-
+|N1MM Logger V7.10.6
+|1
+|0
+|-
+|N1MM Logger V7.12.23
+|0
+|1
+|-
+|N1MM Logger V8.0.0
+|2
+|2
+|-
+|N1MM Logger V8.12.9
+|0
+|1
+|-
+|N1MM Logger V8.7.1
+|0
+|1
+|-
+|N1MM Logger V9.1.2
+|1
+|0
+|-
+|N1MM Logger V9.10.2
+|0
+|1
+|-
+|N1MM Logger V9.11.0
+|1
+|1
+|-
+|N1MM Logger V9.12.5
+|1
+|1
+|-
+|N1MM Logger V9.12.6
+|1
+|1
+|-
+|N1MM Logger V9.12.7
+|1
+|1
+|-
+|N1MM Logger V9.12.9
+|1
+|1
+|-
+|N1MM Logger V9.4.1
+|0
+|1
+|-
+|N1MM Logger v14.8.0
+|1
+|0
+|-
+|N1MM Logger+ 0.19.3995.0
+|0
+|1
+|-
+|N1MM Logger+ 0.19.4093.0
+|0
+|1
+|-
+|N1MM Logger+ 0.19.4147.0
+|0
+|1
+|-
+|N1MM Logger+ 1.0.	5264
+|0
+|1
+|-
+|N1MM Logger+ 1.0.4350.0
+|4
+|6
+|-
+|N1MM Logger+ 1.0.4408.0
+|2
+|0
+|-
+|N1MM Logger+ 1.0.4415.0
+|1
+|1
+|-
+|N1MM Logger+ 1.0.4442.0
+|0
+|1
+|-
+|N1MM Logger+ 1.0.4452.0
+|1
+|2
+|-
+|N1MM Logger+ 1.0.4457.0
+|9
+|49
+|-
+|N1MM Logger+ 1.0.4469.0
+|1
+|1
+|-
+|N1MM Logger+ 1.0.4486.0
+|0
+|2
+|-
+|N1MM Logger+ 1.0.4527.0
+|0
+|1
+|-
+|N1MM Logger+ 1.0.4537.0
+|1
+|0
+|-
+|N1MM Logger+ 1.0.4562.0
+|0
+|1
+|-
+|N1MM Logger+ 1.0.4573.0
+|2
+|1
+|-
+|N1MM Logger+ 1.0.4584.0
+|1
+|1
+|-
+|N1MM Logger+ 1.0.4612.0
+|0
+|1
+|-
+|N1MM Logger+ 1.0.4633.0
+|0
+|1
+|-
+|N1MM Logger+ 1.0.4659.0
+|0
+|1
+|-
+|N1MM Logger+ 1.0.4667.0
+|0
+|3
+|-
+|N1MM Logger+ 1.0.4678.0
+|1
+|2
+|-
+|N1MM Logger+ 1.0.4706.0
+|2
+|0
+|-
+|N1MM Logger+ 1.0.4714.0
+|0
+|1
+|-
+|N1MM Logger+ 1.0.4736.0
+|3
+|0
+|-
+|N1MM Logger+ 1.0.4738.0
+|0
+|3
+|-
+|N1MM Logger+ 1.0.4751.0
+|1
+|2
+|-
+|N1MM Logger+ 1.0.4754.0
+|3
+|3
+|-
+|N1MM Logger+ 1.0.4769.0
+|1
+|2
+|-
+|N1MM Logger+ 1.0.4778.0
+|1
+|1
+|-
+|N1MM Logger+ 1.0.4786.0
+|1
+|0
+|-
+|N1MM Logger+ 1.0.4798.0
+|1
+|0
+|-
+|N1MM Logger+ 1.0.4807.0
+|0
+|3
+|-
+|N1MM Logger+ 1.0.4815.0
+|6
+|13
+|-
+|N1MM Logger+ 1.0.4827.0
+|0
+|4
+|-
+|N1MM Logger+ 1.0.4834.0
+|2
+|0
+|-
+|N1MM Logger+ 1.0.4840.0
+|0
+|3
+|-
+|N1MM Logger+ 1.0.4857.0
+|3
+|4
+|-
+|N1MM Logger+ 1.0.4870.0
+|1
+|5
+|-
+|N1MM Logger+ 1.0.4876.0
+|0
+|5
+|-
+|N1MM Logger+ 1.0.4883.0
+|1
+|4
+|-
+|N1MM Logger+ 1.0.4893.0
+|0
+|1
+|-
+|N1MM Logger+ 1.0.4896.0
+|0
+|2
+|-
+|N1MM Logger+ 1.0.4900.0
+|2
+|1
+|-
+|N1MM Logger+ 1.0.4905.0
+|4
+|4
+|-
+|N1MM Logger+ 1.0.4946.0
+|2
+|4
+|-
+|N1MM Logger+ 1.0.4958.0
+|3
+|0
+|-
+|N1MM Logger+ 1.0.4969.0
+|0
+|2
+|-
+|N1MM Logger+ 1.0.4977.0
+|0
+|1
+|-
+|N1MM Logger+ 1.0.4988.0
+|1
+|1
+|-
+|N1MM Logger+ 1.0.4991.0
+|2
+|5
+|-
+|N1MM Logger+ 1.0.4998.0
+|2
+|3
+|-
+|N1MM Logger+ 1.0.5010.0
+|0
+|2
+|-
+|N1MM Logger+ 1.0.5013.0
+|2
+|5
+|-
+|N1MM Logger+ 1.0.5021.0
+|9
+|15
+|-
+|N1MM Logger+ 1.0.5033.0
+|0
+|1
+|-
+|N1MM Logger+ 1.0.5035.0
+|31
+|100
+|-
+|N1MM Logger+ 1.0.5041.0
+|1
+|2
+|-
+|N1MM Logger+ 1.0.5049.0
+|3
+|9
+|-
+|N1MM Logger+ 1.0.5053.0
+|3
+|8
+|-
+|N1MM Logger+ 1.0.5061.0
+|2
+|7
+|-
+|N1MM Logger+ 1.0.5095.0
+|2
+|8
+|-
+|N1MM Logger+ 1.0.5108.0
+|3
+|9
+|-
+|N1MM Logger+ 1.0.5139.0
+|2
+|7
+|-
+|N1MM Logger+ 1.0.5156.0
+|5
+|13
+|-
+|N1MM Logger+ 1.0.5165.0
+|3
+|16
+|-
+|N1MM Logger+ 1.0.5176.0
+|4
+|13
+|-
+|N1MM Logger+ 1.0.5210.0
+|2
+|4
+|-
+|N1MM Logger+ 1.0.5221.0
+|9
+|46
+|-
+|N1MM Logger+ 1.0.5232.0
+|7
+|56
+|-
+|N1MM Logger+ 1.0.5241.0
+|1
+|18
+|-
+|N1MM Logger+ 1.0.5245.0
+|8
+|81
+|-
+|N1MM Logger+ 1.0.5251.0
+|34
+|1732
+|-
+|N1MM Logger+ 1.0.5264.0
+|8
+|200
+|-
+|N1MM Logger+ 1.0.5269.0
+|8
+|81
+|-
+|N1MM Logger+ 1.0.5289.0
+|43
+|12
+|-
+|N1MM Logger+ 1.0.5290.0
+|1
+|0
+|-
+|N1MM Logger+ 1.0.5295.0
+|49
+|0
+|-
+|N1MM Logger+ 1.0.5307.0
+|3
+|0
+|-
+|N1MM Logger+ 1.0.5309.0
+|144
+|2
+|-
+|N1MM Logger+ 1.0.5318.0
+|1
+|0
+|-
+|N1MM Logger+ 1.0.5325.
+|1
+|0
+|-
+|N1MM Logger+ 1.0.5325.0
+|1642
+|0
+|-
+|N1MM Logger+ 1.0.5327.0
+|67
+|0
+|-
+|N1MM Logger+ 1.0.5334.0
+|151
+|0
+|-
+|N1MM Logger+ 1.0.5354.0
+|12
+|1
+|-
+|N3FJP SOFTWARE
+|0
+|1
+|-
+|N3FJP's CQ WW DX Contest Log 4.0
+|2
+|1
+|-
+|N3FJP's CQ WW DX Contest Log 4.1
+|1
+|1
+|-
+|N3FJP's CQ WW DX Contest Log 4.2
+|14
+|32
+|-
+|N3FJP's CQ WW DX Contest Log 4.3
+|9
+|40
+|-
+|N3FJP's CQ WW DX Contest Log 4.4
+|0
+|1
+|-
+|N3FJP's CQ WW DX Contest Log 4.5
+|8
+|2
+|-
+|N3FJP's CQ WW DX Contest Log 4.6
+|8
+|6
+|-
+|N3FJP's CQ WW DX Contest Log 4.7
+|1
+|6
+|-
+|N3FJP's CQ WW DX Contest Log 4.8
+|155
+|391
+|-
+|N3FJP's CQ World Wide Log 1.9
+|1
+|0
+|-
+|N3FJP's CQ World Wide Log 2.2
+|1
+|0
+|-
+|N3FJP's CQ World Wide Log 2.3
+|1
+|1
+|-
+|N3FJP's CQ World Wide Log 2.5
+|0
+|2
+|-
+|N3FJP's CQ World Wide Log 2.6
+|3
+|1
+|-
+|N3FJP's CQ World Wide Log 2.8
+|2
+|4
+|-
+|N3FJP's CQ World Wide Log 2.9
+|1
+|1
+|-
+|N3FJP's CQ World Wide Log 3.0
+|8
+|8
+|-
+|NA Version 10.53
+|1
+|0
+|-
+|NA Version 10.63
+|1
+|1
+|-
+|NA Version 10.69
+|1
+|3
+|-
+|NA Version 10.71
+|2
+|2
+|-
+|NO
+|0
+|1
+|-
+|NexLog 1.01
+|1
+|0
+|-
+|OPR ver0.00 programmed by JA1KFX
+|1
+|0
+|-
+|PA3BHFlog v1
+|1
+|1
+|-
+|PD0PMS
+|0
+|1
+|-
+|Paper log by G0MTN
+|1
+|2
+|-
+|Paper log by K3WW
+|5
+|4
+|-
+|Paper log by K5ZD
+|2
+|6
+|-
+|Paper log by LU5DX
+|2
+|5
+|-
+|Paper log by N5KO
+|3
+|0
+|-
+|Paper log by PA3AAV
+|3
+|3
+|-
+|Paper log by S50A
+|2
+|6
+|-
+|Paper log by VE3EJ
+|2
+|0
+|-
+|Paper log by VK2IA
+|1
+|0
+|-
+|Paper log by YO3JR
+|1
+|0
+|-
+|Paper log by YU1EW
+|0
+|1
+|-
+|Plik utworzony programem
+|0
+|1
+|-
+|Pro Log V8.10.7
+|0
+|1
+|-
+|ProLog V8.10.7
+|1
+|0
+|-
+|QARTest 2.8.0
+|1
+|1
+|-
+|QARTest 2.8.2
+|0
+|1
+|-
+|QARTest 2.8.5
+|0
+|1
+|-
+|QARTest 2.8.7
+|0
+|1
+|-
+|QARTest 2.8.8
+|0
+|1
+|-
+|QARTest 2.9.0
+|1
+|0
+|-
+|QARTest 3.10.1
+|2
+|3
+|-
+|QARTest 3.4.1
+|0
+|1
+|-
+|QARTest 3.9.1
+|0
+|1
+|-
+|QARTest 4.10.1
+|2
+|3
+|-
+|QARTest 4.11.1
+|2
+|3
+|-
+|QARTest 4.12.1
+|1
+|1
+|-
+|QARTest 4.2.1
+|1
+|1
+|-
+|QARTest 4.5.1
+|0
+|1
+|-
+|QARTest 4.6.1
+|1
+|8
+|-
+|QARTest 5.1.1
+|4
+|8
+|-
+|QARTest 5.12.1
+|2
+|0
+|-
+|QARTest 5.2.1
+|3
+|10
+|-
+|QARTest 5.3.1
+|11
+|25
+|-
+|QARTest 5.7.1
+|8
+|20
+|-
+|QARTest 5.7.2
+|9
+|15
+|-
+|QARTest 5.8.1
+|115
+|190
+|-
+|QtLog V1.5_10.9 beta- DL1HBD  ( 2015-10-26 )
+|0
+|1
+|-
+|RCKLog V3.21
+|1
+|0
+|-
+|RCKLog V3.25
+|2
+|3
+|-
+|RCKLog V3.26
+|2
+|3
+|-
+|RCKLog V3.27
+|12
+|18
+|-
+|RLOG ver 3.28
+|0
+|1
+|-
+|RLOG32 ver-4.20.1 http
+|1
+|0
+|-
+|RTCL PRINT 3.3.3 by JK1IQK
+|0
+|1
+|-
+|RTCL PRINT 3.3.4
+|0
+|1
+|-
+|RTCL PRINT 3.3.4 by JK1IQK
+|11
+|9
+|-
+|RTCL PRINT 3.4.2 by JK1IQK
+|1
+|0
+|-
+|RUMlogNG (2.0) by DL2RUM
+|1
+|6
+|-
+|RUMlogNG (2.1) by DL2RUM
+|1
+|2
+|-
+|RUMlogNG (2.2) by DL2RUM
+|7
+|0
+|-
+|RUMlogNG (2.3) by DL2RUM
+|2
+|0
+|-
+|RUMlogNG (2.3.1) by DL2RUM
+|1
+|0
+|-
+|RUMped Ver. 3.2.10
+|1
+|0
+|-
+|RUMped Ver. 3.2.10  by Tom, DL2RUM
+|3
+|8
+|-
+|RUMped Ver. 3.2.13  by Tom, DL2RUM
+|13
+|15
+|-
+|RUMped Ver. 3.2.2  by Tom, DL2RUM
+|0
+|2
+|-
+|RUMped Ver. 3.2.7  by Tom, DL2RUM
+|2
+|1
+|-
+|RUMped Ver. 3.2.8  by Tom, DL2RUM
+|1
+|1
+|-
+|RW9JD SWL-Contest Logger v.1.3
+|0
+|1
+|-
+|RadioGes Versi�n 4.00
+|1
+|4
+|-
+|RadioGes Versi��n 4.00
+|0
+|3
+|-
+|RadioGes Versi���n 4.00
+|4
+|11
+|-
+|RadioGes Versi?n 4.00
+|5
+|10
+|-
+|Russian Contest Log v2.8
+|0
+|4
+|-
+|Russian Contest Log v3.0
+|0
+|1
+|-
+|Russian Contest Log v3.1
+|0
+|2
+|-
+|Russian Contest Log v3.2+
+|1
+|1
+|-
+|Russian Contest Log v3.3
+|1
+|2
+|-
+|Russian Contest Log v3.4
+|6
+|9
+|-
+|SD V13.10 and SDCHECK V13.10
+|1
+|0
+|-
+|SD V13.32 and SDCHECK V13.32
+|1
+|0
+|-
+|SD V13.3D and SDCHECK V13.3D
+|0
+|1
+|-
+|SD by EI5DI
+|56
+|52
+|-
+|SM2CVH
+|1
+|0
+|-
+|SM2EZT WinRex2013 V0.51
+|1
+|0
+|-
+|STR4W v.4.243
+|1
+|0
+|-
+|SUPERLOGGER V1.0
+|0
+|1
+|-
+|SZlog
+|0
+|1
+|-
+|Schaffer Systems QSOLog 0.11
+|0
+|1
+|-
+|SkookumLogger 1.10.12
+|1
+|0
+|-
+|SkookumLogger 1.10.13
+|0
+|1
+|-
+|SkookumLogger 1.10.14
+|0
+|5
+|-
+|SkookumLogger 1.10.15
+|0
+|3
+|-
+|SkookumLogger 1.10.15c
+|0
+|1
+|-
+|SkookumLogger 1.10.16
+|2
+|0
+|-
+|SkookumLogger 1.10.17
+|7
+|1
+|-
+|SkookumLogger 1.10.17a
+|1
+|0
+|-
+|SkookumLogger 1.11.0
+|1
+|0
+|-
+|SkookumLogger 1.11.0a
+|2
+|0
+|-
+|SkookumLogger 1.11.1
+|1
+|0
+|-
+|SuperLogger v1.0
+|12
+|13
+|-
+|TEXT EDITOR
+|0
+|1
+|-
+|TR Log POST Version 6.56
+|1
+|0
+|-
+|TR Log POST Version 6.59
+|1
+|1
+|-
+|TR Log POST Version 6.60
+|3
+|0
+|-
+|TR Log POST Version 6.64
+|0
+|1
+|-
+|TR Log POST Version 6.67
+|5
+|4
+|-
+|TR Log POST Version 6.72A
+|2
+|1
+|-
+|TR Log POST Version 6.74
+|1
+|1
+|-
+|TR Log POST Version 6.76
+|1
+|0
+|-
+|TR Log POST Version 6.79
+|3
+|2
+|-
+|TR Log POST Version 6.93
+|4
+|5
+|-
+|TR Log POST Version Linux 0.33
+|1
+|1
+|-
+|TR Log POST Version Linux 0.39
+|1
+|1
+|-
+|TR Log POST Version Linux 0.40
+|1
+|1
+|-
+|TR Log POST Version Linux 0.41
+|1
+|1
+|-
+|TR Log POST Version Linux 0.42
+|1
+|2
+|-
+|TR4W
+|1
+|1
+|-
+|TR4W V.4.243 [RUS]
+|1
+|0
+|-
+|TR4W v.4.053 beta [RUS]
+|0
+|1
+|-
+|TR4W v.4.104 beta
+|1
+|0
+|-
+|TR4W v.4.133
+|1
+|0
+|-
+|TR4W v.4.154 [RUS]
+|1
+|2
+|-
+|TR4W v.4.167 [CZE]
+|0
+|1
+|-
+|TR4W v.4.180 [RUS]
+|1
+|1
+|-
+|TR4W v.4.186
+|2
+|2
+|-
+|TR4W v.4.187
+|1
+|1
+|-
+|TR4W v.4.187 [CZE]
+|1
+|0
+|-
+|TR4W v.4.187 [RUS]
+|4
+|1
+|-
+|TR4W v.4.206
+|1
+|0
+|-
+|TR4W v.4.218
+|1
+|1
+|-
+|TR4W v.4.218 [CZE]
+|0
+|1
+|-
+|TR4W v.4.218 [RUS]
+|5
+|3
+|-
+|TR4W v.4.221
+|1
+|0
+|-
+|TR4W v.4.229 [CZE]
+|14
+|7
+|-
+|TR4W v.4.229 [RUS]
+|37
+|28
+|-
+|TR4W v.4.229 [SER]
+|1
+|0
+|-
+|TR4W v.4.230e
+|4
+|2
+|-
+|TR4W v.4.231
+|1
+|1
+|-
+|TR4W v.4.232f
+|2
+|0
+|-
+|TR4W v.4.234
+|1
+|1
+|-
+|TR4W v.4.234f
+|1
+|1
+|-
+|TR4W v.4.237
+|2
+|2
+|-
+|TR4W v.4.239
+|5
+|3
+|-
+|TR4W v.4.241
+|1
+|0
+|-
+|TR4W v.4.243
+|3
+|5
+|-
+|TR4W v.4.243 [ESP]
+|2
+|2
+|-
+|TR4W v.4.243 [MNG]
+|1
+|1
+|-
+|TR4W v.4.243 [ROM]
+|1
+|3
+|-
+|TR4W v.4.243 [RUS]
+|197
+|127
+|-
+|TR4W v.4.243 [RUS] ARRL SEKTION: DX
+|1
+|0
+|-
+|TR4W v.4.243 [SER]
+|0
+|1
+|-
+|TR4W v.4.243[RUS]
+|1
+|0
+|-
+|TR4W v.4.244 [CZE]
+|21
+|5
+|-
+|TR4W v.4.244c
+|1
+|0
+|-
+|TR4W v.4.244c_mmtty
+|1
+|0
+|-
+|TR4W v.4.244e [CZE]
+|7
+|8
+|-
+|TR4W v.4.246
+|10
+|9
+|-
+|TR4W v.4.247
+|7
+|1
+|-
+|TR4W v.4.248
+|51
+|48
+|-
+|TR4W v.4.248-wrtc2014
+|1
+|0
+|-
+|TR4W v.4.31.0
+|1
+|1
+|-
+|TR4W v.4.32.0
+|1
+|0
+|-
+|TR4W v.4.33.0
+|0
+|1
+|-
+|TR4W v.4.34.1
+|0
+|1
+|-
+|TR4W v.4.34.2
+|1
+|0
+|-
+|TR4W v.4.34.5
+|0
+|1
+|-
+|TR4W v.4.34.6
+|8
+|4
+|-
+|TR4W v.4.35.0
+|4
+|1
+|-
+|TR4W v.4.36.1
+|1
+|1
+|-
+|TR4W v.4.36.2
+|3
+|3
+|-
+|TR4W v.4.37.0
+|6
+|9
+|-
+|TR4W v.4.37.9
+|1
+|0
+|-
+|TR4W v.4.38.0
+|16
+|15
+|-
+|TR4W v.4.38.2
+|1
+|1
+|-
+|TR4W v.4.38.3
+|0
+|1
+|-
+|TR4W v.4.39.0
+|19
+|12
+|-
+|TR4W v.4.39.1
+|0
+|1
+|-
+|TR4W v.4.40.0
+|11
+|8
+|-
+|TR4W v.4.41.0
+|27
+|41
+|-
+|TR4W v.4.41.6
+|1
+|0
+|-
+|TR4W v.4.42.1
+|1
+|10
+|-
+|TR4W v.4.42.3
+|0
+|1
+|-
+|TR4W v.4.42.8
+|1
+|0
+|-
+|TR4W v.4.43.00
+|3
+|0
+|-
+|TR4W v.4.43.01
+|42
+|0
+|-
+|TR4W v.4.43.4
+|2
+|0
+|-
+|Total
+|7190
+|7904
+|-
+|UR5EQF LOG V.3.30-2
+|0
+|1
+|-
+|UR5EQF log v.3.28-0
+|1
+|1
+|-
+|UR5EQF log v.3.29-0
+|0
+|2
+|-
+|UR5EQF log v.3.30-2
+|1
+|1
+|-
+|UR5EQF log v.3.30-6
+|2
+|0
+|-
+|UR5EQF log v.3.31-18
+|0
+|1
+|-
+|UR5EQF log v.3.31-2
+|2
+|2
+|-
+|UR5EQF log v.3.31-39
+|1
+|0
+|-
+|UR5EQF log v.3.31-40
+|1
+|0
+|-
+|UR5EQF log v.3.31-44
+|1
+|0
+|-
+|UR5EQF log v.3.31-45
+|1
+|0
+|-
+|UR5EQF log v.3.31-47
+|1
+|1
+|-
+|UR5EQF log v.3.31-48
+|0
+|1
+|-
+|UR5EQF log v.3.31-54
+|1
+|0
+|-
+|UR5EQF log v.3.31-59
+|0
+|1
+|-
+|UR5EQF log v.3.31-6
+|1
+|1
+|-
+|UR5EQF log v.3.31-60
+|56
+|62
+|-
+|UR5EQF log v.3.31-60 (no CAT)
+|0
+|1
+|-
+|UR5EQF log v.3.31-60 ARRL_SECTION: DX
+|1
+|0
+|-
+|UR5EQF log v.3.31-61
+|2
+|0
+|-
+|UR5EQF log v.3.31-7
+|1
+|0
+|-
+|UR5EQF log v.3.7
+|2
+|1
+|-
+|UcxLog 6.12
+|0
+|1
+|-
+|UcxLog 6.20
+|0
+|1
+|-
+|UcxLog 6.26
+|0
+|1
+|-
+|UcxLog 6.39
+|0
+|1
+|-
+|UcxLog 6.42
+|1
+|0
+|-
+|UcxLog 6.43
+|3
+|3
+|-
+|UcxLog 6.44
+|0
+|1
+|-
+|UcxLog 6.46
+|1
+|0
+|-
+|UcxLog 6.48
+|1
+|0
+|-
+|UcxLog 6.49
+|1
+|1
+|-
+|UcxLog 6.53
+|0
+|1
+|-
+|UcxLog 6.54
+|0
+|1
+|-
+|UcxLog 6.58
+|1
+|0
+|-
+|UcxLog 6.62
+|1
+|0
+|-
+|UcxLog 6.63
+|2
+|2
+|-
+|UcxLog 6.64
+|1
+|1
+|-
+|UcxLog 6.65
+|0
+|1
+|-
+|UcxLog 6.79
+|2
+|2
+|-
+|UcxLog 6.81
+|5
+|0
+|-
+|UcxLog 6.83
+|1
+|0
+|-
+|UcxLog 6.84
+|20
+|12
+|-
+|UcxLog 6.85
+|1
+|0
+|-
+|UcxLog 7.01
+|1
+|0
+|-
+|UcxLog 7.10
+|0
+|1
+|-
+|UcxLog 7.11
+|0
+|1
+|-
+|UcxLog 7.13
+|0
+|1
+|-
+|UcxLog 7.14
+|1
+|3
+|-
+|UcxLog 7.15
+|1
+|1
+|-
+|UcxLog 7.18
+|3
+|3
+|-
+|UcxLog 7.24
+|0
+|1
+|-
+|UcxLog 7.27
+|1
+|0
+|-
+|UcxLog 7.29
+|1
+|0
+|-
+|UcxLog 7.30
+|0
+|1
+|-
+|UcxLog 7.31
+|1
+|2
+|-
+|UcxLog 7.35
+|1
+|1
+|-
+|UcxLog 7.36
+|2
+|2
+|-
+|UcxLog 7.37
+|1
+|1
+|-
+|UcxLog 7.38
+|1
+|1
+|-
+|UcxLog 7.40
+|2
+|0
+|-
+|UcxLog 7.41
+|2
+|0
+|-
+|UcxLog 7.42
+|1
+|3
+|-
+|UcxLog 7.43
+|2
+|1
+|-
+|UcxLog 7.44
+|1
+|3
+|-
+|UcxLog 7.45
+|2
+|0
+|-
+|UcxLog 7.46
+|1
+|2
+|-
+|UcxLog 7.47
+|3
+|2
+|-
+|UcxLog 7.49
+|2
+|2
+|-
+|UcxLog 7.50
+|9
+|9
+|-
+|UcxLog 7.51
+|8
+|12
+|-
+|UcxLog 7.52
+|3
+|15
+|-
+|UcxLog 7.53
+|11
+|115
+|-
+|UcxLog 7.54
+|104
+|40
+|-
+|UcxLog 7.55
+|50
+|0
+|-
+|UcxLog 7.56
+|2
+|0
+|-
+|VE2AWR DBase
+|1
+|0
+|-
+|VK2CZ CONTEST LOGGER v1 dBase3+
+|0
+|1
+|-
+|VK3AVV VK Contest Log (Ver 3.10)
+|0
+|1
+|-
+|VK3AVV VK Contest Log (Ver 3.11)
+|0
+|1
+|-
+|VK3AVV VK Contest Log (Ver 3.12)
+|0
+|5
+|-
+|VK3AVV VK Contest Log (Ver 3.12a)
+|1
+|2
+|-
+|VK3AVV VK Contest Log (Ver 3.12b)
+|2
+|15
+|-
+|VK3AVV VK Contest Log (Ver 3.12c)
+|2
+|0
+|-
+|VK3AVV VK Contest Log (Ver 3.5)
+|0
+|1
+|-
+|VK3AVV VK Contest Log (Ver 3.9)
+|0
+|1
+|-
+|VK3AVV VK Contest Log (Ver 4.0aa)
+|0
+|1
+|-
+|WA7BNM Web2Cabrillo 1.12
+|47
+|59
+|-
+|WA7BNM Web2Cabrillo 2.03
+|0
+|1
+|-
+|WA7BNM Web2Cabrillo 2.05
+|0
+|1
+|-
+|WARD
+|1
+|1
+|-
+|WINCUPHF by F6LQJ
+|1
+|1
+|-
+|WINLOG32 v5.8.4
+|0
+|1
+|-
+|WINLOG32 v6.1.7
+|0
+|2
+|-
+|WINLOG32 v6.2.1
+|1
+|0
+|-
+|WINLOG32 v6.2.6
+|0
+|1
+|-
+|WINLOG32 v6.3.1
+|6
+|8
+|-
+|WINREF-HF V7.1.20
+|0
+|1
+|-
+|WINREF-HF V8.3.0.8
+|1
+|0
+|-
+|WT4I Contest Tools
+|1
+|0
+|-
+|Web-Logbuch V4.05h http
+|0
+|1
+|-
+|Win-BCL version X1.0
+|0
+|1
+|-
+|Win-EQF Version 1.82
+|0
+|1
+|-
+|Win-EQF Version 1.86
+|1
+|0
+|-
+|Win-EQF Version 1.92c
+|1
+|0
+|-
+|Win-EQF Version 1.92f
+|0
+|2
+|-
+|Win-EQF Version 1.94
+|0
+|1
+|-
+|Win-EQF Version 1.94R
+|0
+|2
+|-
+|Win-EQF Version 1.94S
+|1
+|1
+|-
+|Win-EQF* version 2.07
+|0
+|1
+|-
+|Win-EQF* version 2.30
+|1
+|1
+|-
+|Win-EQF* version 3.01
+|2
+|6
+|-
+|Win-EQF* version 3.01  badly mauled!
+|1
+|0
+|-
+|Win-Test 2.32.1
+|1
+|0
+|-
+|Win-Test 3.18.0
+|3
+|2
+|-
+|Win-Test 3.20.0
+|0
+|1
+|-
+|Win-Test 3.21.0
+|3
+|0
+|-
+|Win-Test 3.23.0
+|3
+|1
+|-
+|Win-Test 3.24.0
+|2
+|0
+|-
+|Win-Test 3.25.1
+|0
+|1
+|-
+|Win-Test 3.26.0
+|6
+|11
+|-
+|Win-Test 3.27.0
+|1
+|2
+|-
+|Win-Test 3.27.1
+|12
+|16
+|-
+|Win-Test 3.8.0
+|1
+|0
+|-
+|Win-Test 4.0.1
+|0
+|1
+|-
+|Win-Test 4.1.0
+|1
+|0
+|-
+|Win-Test 4.10.0
+|38
+|31
+|-
+|Win-Test 4.11.0
+|25
+|28
+|-
+|Win-Test 4.12.0
+|20
+|22
+|-
+|Win-Test 4.12.0-dev
+|2
+|0
+|-
+|Win-Test 4.13.0
+|17
+|25
+|-
+|Win-Test 4.14.0
+|15
+|17
+|-
+|Win-Test 4.15.0
+|37
+|42
+|-
+|Win-Test 4.16.0
+|70
+|79
+|-
+|Win-Test 4.16.0-dev
+|1
+|0
+|-
+|Win-Test 4.17.0
+|54
+|60
+|-
+|Win-Test 4.17.0-dev
+|1
+|2
+|-
+|Win-Test 4.18.0
+|30
+|37
+|-
+|Win-Test 4.18.0-dev
+|0
+|1
+|-
+|Win-Test 4.19.0
+|199
+|138
+|-
+|Win-Test 4.19.0-dev
+|3
+|3
+|-
+|Win-Test 4.2.0
+|1
+|0
+|-
+|Win-Test 4.20.0-dev
+|15
+|1
+|-
+|Win-Test 4.3.0
+|1
+|1
+|-
+|Win-Test 4.4.0
+|0
+|1
+|-
+|Win-Test 4.5.0
+|1
+|1
+|-
+|Win-Test 4.5.1
+|7
+|3
+|-
+|Win-Test 4.6.0
+|3
+|1
+|-
+|Win-Test 4.7.0
+|14
+|13
+|-
+|Win-Test 4.8.0
+|3
+|3
+|-
+|Win-Test 4.9.1
+|27
+|21
+|-
+|WinURECon 3.10 (Windows 7)
+|0
+|1
+|-
+|WinURECon 3.12 (Windows 7 64 bits)
+|2
+|4
+|-
+|WinURECon 3.12 (Windows 7)
+|3
+|3
+|-
+|WinURECon 3.12 (Windows Vista)
+|0
+|1
+|-
+|WinURECon 3.12 (Windows XP)
+|1
+|2
+|-
+|WinURECon 3.12 (Windows desconocido 64 bits)
+|0
+|3
+|-
+|WinURECon 3.13 (Windows 10 64 bits)
+|1
+|2
+|-
+|WinURECon 3.13 (Windows 7 64 bits)
+|3
+|14
+|-
+|WinURECon 3.13 (Windows 7)
+|2
+|6
+|-
+|WinURECon 3.13 (Windows Vista)
+|1
+|1
+|-
+|WinURECon 3.13 (Windows XP 64 bits)
+|0
+|1
+|-
+|WinURECon 3.13 (Windows XP)
+|6
+|15
+|-
+|WinURECon 3.13 (Windows desconocido 64 bits)
+|0
+|9
+|-
+|WinURECon 3.6 (Windows 7)
+|0
+|3
+|-
+|WinURECon 3.6 (Windows XP)
+|0
+|1
+|-
+|WinURECon 3.7 (Windows 7 64 bits)
+|0
+|2
+|-
+|WinURECon 3.7 (Windows XP)
+|2
+|0
+|-
+|WinURECon 3.8 (Windows XP)
+|0
+|1
+|-
+|WinURECon 3.9 (Windows 7 64 bits)
+|0
+|1
+|-
+|WinURECon 3.9 (Windows 7)
+|1
+|2
+|-
+|WinURECon 3.9 (Windows XP)
+|0
+|4
+|-
+|WinURECon 3.9 (Windows desconocido 64 bits)
+|0
+|1
+|-
+|Word doc
+|0
+|1
+|-
+|WriteLog
+|1
+|1
+|-
+|WriteLog V10
+|1
+|1
+|-
+|WriteLog V10.30B
+|0
+|2
+|-
+|WriteLog V10.35E
+|1
+|1
+|-
+|WriteLog V10.41B
+|1
+|1
+|-
+|WriteLog V10.42C
+|1
+|0
+|-
+|WriteLog V10.51M
+|1
+|1
+|-
+|WriteLog V10.52FE
+|1
+|0
+|-
+|WriteLog V10.54C
+|3
+|4
+|-
+|WriteLog V10.55D
+|0
+|1
+|-
+|WriteLog V10.56C
+|2
+|2
+|-
+|WriteLog V10.60G
+|2
+|0
+|-
+|WriteLog V10.61E
+|3
+|1
+|-
+|WriteLog V10.62H
+|0
+|1
+|-
+|WriteLog V10.63H
+|2
+|1
+|-
+|WriteLog V10.65C
+|1
+|0
+|-
+|WriteLog V10.67B
+|4
+|3
+|-
+|WriteLog V10.68F
+|3
+|3
+|-
+|WriteLog V10.69D
+|1
+|2
+|-
+|WriteLog V10.70C
+|0
+|2
+|-
+|WriteLog V10.71C
+|1
+|3
+|-
+|WriteLog V10.72C
+|1
+|1
+|-
+|WriteLog V10.72E
+|1
+|0
+|-
+|WriteLog V10.73D
+|1
+|2
+|-
+|WriteLog V10.75N
+|1
+|1
+|-
+|WriteLog V10.77H
+|2
+|2
+|-
+|WriteLog V10.79D
+|1
+|1
+|-
+|WriteLog V10.80F
+|3
+|0
+|-
+|WriteLog V10.82A
+|3
+|3
+|-
+|WriteLog V10.83E
+|2
+|0
+|-
+|WriteLog V10.84D
+|4
+|7
+|-
+|WriteLog V10.85K
+|0
+|1
+|-
+|WriteLog V10.86C
+|2
+|2
+|-
+|WriteLog V10.87E
+|2
+|3
+|-
+|WriteLog V10.88B
+|6
+|3
+|-
+|WriteLog V10.90A
+|9
+|5
+|-
+|WriteLog V11 22G
+|0
+|1
+|-
+|WriteLog V11.01F
+|3
+|1
+|-
+|WriteLog V11.02B
+|3
+|2
+|-
+|WriteLog V11.04A
+|5
+|1
+|-
+|WriteLog V11.06A
+|6
+|6
+|-
+|WriteLog V11.07D
+|7
+|4
+|-
+|WriteLog V11.08B
+|3
+|1
+|-
+|WriteLog V11.09B
+|1
+|4
+|-
+|WriteLog V11.10C
+|1
+|1
+|-
+|WriteLog V11.10G
+|1
+|1
+|-
+|WriteLog V11.11C
+|10
+|9
+|-
+|WriteLog V11.12D
+|1
+|1
+|-
+|WriteLog V11.13J
+|2
+|2
+|-
+|WriteLog V11.14B
+|3
+|1
+|-
+|WriteLog V11.15A
+|1
+|1
+|-
+|WriteLog V11.16G
+|1
+|0
+|-
+|WriteLog V11.17E
+|3
+|3
+|-
+|WriteLog V11.18C
+|15
+|11
+|-
+|WriteLog V11.19D
+|0
+|2
+|-
+|WriteLog V11.21P
+|6
+|4
+|-
+|WriteLog V11.22G
+|15
+|11
+|-
+|WriteLog V11.23L
+|3
+|4
+|-
+|WriteLog V11.24H
+|2
+|1
+|-
+|WriteLog V11.24J
+|4
+|5
+|-
+|WriteLog V11.25C
+|9
+|10
+|-
+|WriteLog V11.26E
+|7
+|6
+|-
+|WriteLog V11.27H
+|8
+|8
+|-
+|WriteLog V11.28J
+|5
+|8
+|-
+|WriteLog V11.29B
+|5
+|11
+|-
+|WriteLog V11.30A
+|1
+|2
+|-
+|WriteLog V11.30C
+|25
+|53
+|-
+|WriteLog V11.31A
+|33
+|1
+|-
+|WriteLog V12.01C
+|2
+|0
+|-
+|WriteLog V13.5.0
+|1
+|0
+|-
+|Xped version(3.2.63.1)
+|1
+|1
+|-
+|YFKtest 0.0.10
+|1
+|4
+|-
+|YFKtest 0.0.9
+|0
+|1
+|-
+|YO2MJZ LOG
+|0
+|1
+|-
+|YO9HG
+|0
+|2
+|-
+|YODXLog/DL5MHR
+|1
+|1
+|-
+|YPlog 4.48
+|2
+|0
+|-
+|ZLOG
+|1
+|0
+|-
+|Zlog
+|1
+|0
+|-
+|fldigi 3.21.77
+|1
+|0
+|-
+|fldigi 3.22.07 (with manual edits)
+|0
+|1
+|-
+|fldigi 3.22.10
+|1
+|0
+|-
+|fldigi 3.22.13
+|0
+|2
+|-
+|fldigi 3.23.01
+|1
+|0
+|-
+|fldigi 3.23.04
+|1
+|0
+|-
+|fldigi 3.23.05 # The callsign used during the contest.
+|1
+|0
+|-
+|hand
+|1
+|1
+|-
+|hand typed EMAIL ADRESS: Werner-Elfi@t-online.de
+|2
+|2
+|-
+|handmade
+|1
+|0
+|-
+|jLog V 5.4 http
+|1
+|0
+|-
+|jLog V 6.0.2 http
+|1
+|0
+|-
+|manual
+|0
+|1
+|-
+|manualy
+|0
+|1
+|-
+|myself
+|1
+|0
+|-
+|text file
+|1
+|0
+|-
+|tlf-1.1.5
+|0
+|2
+|-
+|tlf-1.2.0_pre4
+|1
+|0
+|-
+|tlf-1.2.1
+|2
+|2
+|-
+|tlf-1.2.2
+|3
+|0
+|-
+|tlf-1.2.2_pre2
+|1
+|2
+|-
+|tucnak-linux 4.03
+|1
+|0
+|-
+|tucnak-msvc 4.04
+|1
+|0
+|-
+|tucnak3-msvc 3.28
+|0
+|1
+|-
+|ulog v1.0
+|1
+|0
+|-
+|vim
+|0
+|1
+|-
+|xlog Version 2.0.11
+|1
+|4
+|-
+|xlog Version 2.0.12
+|1
+|1
+|-
+|xlog Version 2.0.13
+|0
+|2
+|-
+|xlog Version 2.0.6
+|1
+|1
+|-
+|z-log for Windows
+|0
+|1
+|-
+|z2Cabril.exe ver 1.01    (C) JA2BQX
+|0
+|1
+|-
+|z2Cabril.exe ver 3.02    (C) JA2BQX
+|1
+|2
+|-
+|z2Cabril.exe ver 3.06    (C) JA2BQX
+|4
+|4
+|-
+|z2Cabril.exe ver 3.07    (C) JA2BQX
+|3
+|5
+|-
+|z2Cabril.exe ver 3.08    (C) JA2BQX
+|0
+|1
+|-
+|zlistw(zLog)
+|33
+|24
+|-
+|zlistw(zlog)
+|22
+|21
+|-
+|zlistw(zlog) v2.02h
+|1
+|0
+|-
+|zlog
+|1
+|0
 |}
