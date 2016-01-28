@@ -14,4 +14,4 @@ Please note that the above charts are only for log programs with at least 200 su
 ## How was this Data Generated?
 To generate this data, all these files were downloaded for a given year, and then a Perl script was used to read the logs looking for the CREATED-BY string. The data above is the result of a summation of the data by log program. Different versions were combined based on the first word (for example, all versions of N1MM are under the N1MM heading). 
 
-If you would like the raw data, you can click [here](CQ Worldwide Contest Program Raw Stats) to see a table of every logging program found (including version variants of the same program).
+If you would like the raw data, you can click [here](2015 CQ Worldwide Contest Program Raw Stats) to see a table of every logging program found (including version variants of the same program).
