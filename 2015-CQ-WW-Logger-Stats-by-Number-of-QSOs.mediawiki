@@ -1,3 +1,41 @@
+#Logs grouped by first word (> 2 % of Total QSOs)
+{|
+! style="text-align:left;"|Logger
+! CW
+! Phone
+! % of Total
+|-
+|N1MM
+|2489956
+|2201224|46.71
+|-
+|QARTest
+|72256
+|157548|2.29
+|-
+|TR4W
+|367776
+|205244|5.71
+|-
+|UcxLog
+|112323
+|96053|2.07
+|-
+|Win-Test
+|1225187
+|1170657|23.86
+|-
+|WriteLog
+|194435
+|200502|3.93
+|-
+!Total
+!5220940
+!4822006
+!
+|}
+
+
 #Logs grouped by first word (> 200,000 QSOs)
 {|
 ! style="text-align:left;"|Logger
