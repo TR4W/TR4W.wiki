@@ -1,9 +1,10 @@
 {|
-! style="text-align:left;"\n| Logger
+! style="text-align:left;"
+| Logger
 ! CW
 ! Phone
 |-
-|"Cabrillo
+|Cabrillo
 |198
 |0
 |-
