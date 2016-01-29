@@ -1,6 +1,5 @@
 {|
-! style="text-align:left;"
-| Logger
+! style="text-align:left;"| Logger
 ! CW
 ! Phone
 |-
