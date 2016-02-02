@@ -12,7 +12,7 @@ I use DXKeeper so I have no need to write another interface to something like HR
 
 ## More links to programs I have found that use the UDP Broadcast data
 
-*[Qsorder](http://www.hamradiomap.com/qsorder/) - Contest Audio Recorder 
-*[ClubPI](http://www.nx1p.net/clubpi/what-is-clubpi/) - DXPedition/Contest aggregator to send contacts to ClubLog in real-time 
-*[PstRotator](http://www.qsl.net/yo3dmu/index_Page346.htm) - Rotator Control Software 
-*[DXKeeper Bridge](http://www.dxlabsuite.com/N1MM-DXKeeper/index.htm) - Allows contacts to be sent to DXKeeper in real-time 
+* [Qsorder](http://www.hamradiomap.com/qsorder/) - Contest Audio Recorder 
+* [ClubPI](http://www.nx1p.net/clubpi/what-is-clubpi/) - DXPedition/Contest aggregator to send contacts to ClubLog in real-time 
+* [PstRotator](http://www.qsl.net/yo3dmu/index_Page346.htm) - Rotator Control Software 
+* [DXKeeper Bridge](http://www.dxlabsuite.com/N1MM-DXKeeper/index.htm) - Allows contacts to be sent to DXKeeper in real-time 
