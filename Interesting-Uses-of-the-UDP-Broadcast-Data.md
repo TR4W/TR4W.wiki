@@ -1,0 +1,11 @@
+I have been using ClubPi this evening and it is quite a nice system. This is a piece of software that runs on a Raspberry Pi and in real-time sends contact to ClubLog.
+
+Another cool little utility is UDP Display by K6KAL. This makes use of the radio broadcast data to show the frequency on a much bigger window. It also shows the last QSO made. I'm thinking this would be a nice tool to run at our club station to have a monitor that shows the frequency info to engage folks a bit more. More info is here: http://www.qsl.net/k6kal/
+
+I have spoken about the DXKeeper bridge to send contacts from TR4W to DXKeeper automatically.
+
+As I have mentioned before, if anyone wants to implement a bridge to any other logging program (like HRD), then one only needs to have a UDP listener to receive data from TR4W (or N1MM-same interface) and then send the message to the program of your choice. If a Logging vendor wrote this, they could implement the listener right in their program.
+
+This has the benefit of not slowing down the primary contest logging capability of our software with a TCP/IP connection and let's others write whatever interface they like. 
+
+I use DXKeeper so I have no need to write another interface to something like HRD, but if a user of HRD or something else wants to implement the bridge, it is not very difficult.
