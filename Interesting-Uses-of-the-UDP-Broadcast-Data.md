@@ -9,3 +9,10 @@ As I have mentioned before, if anyone wants to implement a bridge to any other l
 This has the benefit of not slowing down the primary contest logging capability of our software with a TCP/IP connection and let's others write whatever interface they like. 
 
 I use DXKeeper so I have no need to write another interface to something like HRD, but if a user of HRD or something else wants to implement the bridge, it is not very difficult.
+
+## More links to programs I have found that use the UDP Broadcast data
+
+*[Qsorder](http://www.hamradiomap.com/qsorder/) - Contest Audio Recorder 
+*[ClubPI](http://www.nx1p.net/clubpi/what-is-clubpi/) - DXPedition/Contest aggregator to send contacts to ClubLog in real-time 
+*[PstRotator](http://www.qsl.net/yo3dmu/index_Page346.htm) - Rotator Control Software 
+*[DXKeeper Bridge](http://www.dxlabsuite.com/N1MM-DXKeeper/index.htm) - Allows contacts to be sent to DXKeeper in real-time 
