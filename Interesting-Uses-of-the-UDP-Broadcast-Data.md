@@ -1,3 +1,5 @@
+**This page describes uses of the UDP Broadcast Data now sent from TR4W in version 4.45. Note this emulates the same broadcasted data used in N1MM. If you are a developer and would like to use this data, please see [this site](http://n1mm.hamdocs.com/tiki-index.php?page=UDP+Broadcasts). I also encourage you to set the SO_REUSEADDR socket option BEFORE you bind to your socket. This allows multiple programs to all listen to the broadcast data on the same PC.**
+
 I have been using ClubPi this evening and it is quite a nice system. This is a piece of software that runs on a Raspberry Pi and in real-time sends contact to ClubLog.
 
 Another cool little utility is UDP Display by K6KAL. This makes use of the radio broadcast data to show the frequency on a much bigger window. It also shows the last QSO made. I'm thinking this would be a nice tool to run at our club station to have a monitor that shows the frequency info to engage folks a bit more. More info is here: http://www.qsl.net/k6kal/
