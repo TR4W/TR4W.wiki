@@ -1,5 +1,7 @@
 # Command References
-TS590 CAT Commands manual http://www.kenwood.com/i/products/info/amateur/pdf/ts590_g_pc_command_e_rev2.pdf
+TS590 CAT Command Reference http://www.kenwood.com/i/products/info/amateur/pdf/ts590_g_pc_command_e_rev2.pdf
+
+TS990S Command Reference http://www.kenwood.com/i/products/info/amateur/pdf/ts990_pc_command_e_rev1.pdf
 
 # Command Specific Information
 General Info about the KY command (to send CW)
