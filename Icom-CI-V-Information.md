@@ -2,6 +2,10 @@ Here is a centralized reference to the Icom rig documentation
 
 Icom
 General overview of CI-V <http://www.icomamerica.com/en/support/kb/download.aspx?Download=882>
+IC 7300
+* Reference Manual: Chapter 19 - http://www.icom.co.jp/world/support/download/manual/pdf/IC-7300_ENG_CD_0.pdf
+* Radio Address: 94
+
 IC 7800
 * Reference Manual: Pages 199 - 212 <http://www.icom.co.jp/world/support/download/manual/pdf/IC-7800_ENG_16.pdf>
 * Radio Address: 6A
