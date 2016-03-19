@@ -10,3 +10,23 @@ Another feature in TR4W is the ability to keep the CW speed of the radio's elect
 |Icom | IC7100 | Yes | Yes|
 ||IC7000|No|Yes|
 ||IC706MKIIG|No|Yes|
+||IC9100|Yes|Yes|
+||IC7200|No|Yes|
+||IC7300|Yes|Yes|
+||IC7600|Yes|Yes|
+||IC7700|Yes|Yes|
+||IC756 (all)|No|Yes|
+||IC746| | |
+||IC7800|Yes|Yes|
+||IC7851|Yes|Yes||
+|Kenwood| | | |
+||TS590S|Yes|Yes|
+||TS570| |Yes|
+|Yaesu|||
+||FT1000MP|No|Yes|
+||FT1200|No|Yes|
+||FT3000|No|Yes|
+||FT5000|No|Yes|
+||FT9000|No|Yes|
+|Ten Tec| | |
+|| Orion 2 |Yes|Yes|
