@@ -8,3 +8,5 @@ Another feature in TR4W is the ability to keep the CW speed of the radio's elect
 | | KX3 | Yes|Yes|
 |  | K2 | Yes | Yes|
 |Icom | IC7100 | Yes | Yes|
+||IC7000|No|Yes|
+||IC706MKIIG|No|Yes|
