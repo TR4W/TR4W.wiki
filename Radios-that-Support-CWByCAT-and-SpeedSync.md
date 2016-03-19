@@ -14,7 +14,8 @@ Colons can be used to align columns.
 
 
 | Manufacturer  | Radio           | CWByCAT  | CW SpeedSync |
-| ------------- |:---------------:|:--------:|-------------:|
+| ------------- |:---------------:|:--------:|:------------:|
 | Elecraft      | K3(S)           | Yes      | Yes          |
-|       | KX3      |   Yes |Yes|
-|  | K2      |    Yes | Yes
+| | KX3 | Yes|Yes|
+|  | K2 | Yes | Yes|
+|Icom | IC7100 | Yes | Yes|
