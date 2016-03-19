@@ -4,8 +4,17 @@ Another feature in TR4W is the ability to keep the CW speed of the radio's elect
 
 Colons can be used to align columns.
 
+Colons can be used to align columns.
+
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
+
+
+| Manufacturer  | Radio           | CWByCAT  | CW SpeedSync |
+| ------------- |:---------------:|:--------:|-------------:|
+| Elecraft      | K3(S)           | Yes      | Yes          |
+|       | KX3      |   Yes |Yes|
+|  | K2      |    Yes | Yes
