@@ -25,7 +25,7 @@ _Please note this table is still being updated as of 2016-03-19. The absence of 
 ||TS590S|Yes|Yes|
 ||TS570| |Yes|
 |Yaesu|||
-||FT1000MP|No|Yes|
+||FT1000MP|No|No|
 ||FT1200|No|Yes|
 ||FT3000|No|Yes|
 ||FT5000|No|Yes|
