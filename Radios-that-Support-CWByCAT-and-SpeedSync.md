@@ -22,8 +22,13 @@ _Please note this table is still being updated as of 2016-03-19. The absence of 
 ||IC7800|Yes|Yes|
 ||IC7851|Yes|Yes||
 |Kenwood| | | |
+||TS480|Yes|Yes|
+||TS570|Yes|Yes|
+||TS850|No|Yes|
+||TS950|Yes|Yes|
+||TS990|Yes|Yes|
 ||TS590S|Yes|Yes|
-||TS570| |Yes|
+||TS2000|Yes|Yes|
 |Yaesu|||
 ||FT920|No|No|
 ||FT1000MP|No|No|
