@@ -21,3 +21,6 @@
 #Relavant Commands
 ##TX Status
 OP Code: 0FH  Transmitter ON (T = 01H) or OFF (T = 00H)
+
+##Split On and Split Off
+The program had mistakenly used FR0;FT0; for split off but the FT0 is a toggle. The right way to do it is to force it to FT2 so VFO A is the TX VFO. This was changed in Issue #166.
