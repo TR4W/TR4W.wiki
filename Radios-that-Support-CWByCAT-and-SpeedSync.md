@@ -32,9 +32,11 @@ _Please note this table is still being updated as of 2016-03-19. The absence of 
 |Yaesu|||
 ||FT920|No|No|
 ||FT1000MP|No|No|
-||FT1200|No|Yes|
-||FT3000|No|Yes|
-||FT5000|No|Yes|
-||FT9000|No|Yes|
+||FT1200|No|Yes*|
+||FT3000|No|Yes*|
+||FT5000|No|Yes*|
+||FT9000|No|Yes*|
 |Ten Tec| | |
 || Orion 2 |Yes|Yes|
+
+* Radio supports this but TR4W needs a user to test to validate this works
