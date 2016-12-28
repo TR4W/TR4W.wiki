@@ -14,7 +14,9 @@
 
 #FT891
 [CAT Manual](http://www.yaesu.com/downloadFile.cfm?FileID=9473&FileCatID=158&FileName=FT%2D891%5FCAT%5FOM%5FENG%5F1609%2DA0.pdf&FileContentType=application%2Fpdf) 
-
+It appears that the FA command has one greater byte.
+The IF command adds one byte to the frequency. The total IF command is now 27 bytes (28 with the ;)
+RI command can now indicate split
 #FT991 
 [CAT Manual](http://yaesu.com/downloadFile.cfm?FileID=9019&FileCatID=158&FileName=FT%2D991%5FCAT%5FOM%5FENG%5F1508%2DC0.pdf&FileContentType=application%2Fpdf)
 
