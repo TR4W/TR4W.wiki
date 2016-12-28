@@ -12,6 +12,9 @@
 ## FT3000
  [CAT Manual](http://yaesu.com/downloadFile.cfm?FileID=8925&FileCatID=158&FileName=FTDX3000%5FCAT%5FOM%5FENG.pdf&FileContentType=application%2Fpdf)
 
+#FT891
+[CAT Manual](http://www.yaesu.com/downloadFile.cfm?FileID=9473&FileCatID=158&FileName=FT%2D891%5FCAT%5FOM%5FENG%5F1609%2DA0.pdf&FileContentType=application%2Fpdf) 
+
 #FT991 
 [CAT Manual](http://yaesu.com/downloadFile.cfm?FileID=9019&FileCatID=158&FileName=FT%2D991%5FCAT%5FOM%5FENG%5F1508%2DC0.pdf&FileContentType=application%2Fpdf)
 
