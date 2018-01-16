@@ -13,9 +13,11 @@ _Please note this table is still being updated as of 2016-03-19. The absence of 
 ||IC7000|No|Yes|
 ||IC706MKIIG|No|Yes|
 ||IC9100|Yes|Yes|
+||IC7100|Yes|Yes|
 ||IC7200|No|Yes|
 ||IC7300|Yes|Yes|
 ||IC7600|Yes|Yes|
+||IC7610|Yes|Yes|
 ||IC7700|Yes|Yes|
 ||IC756 (all)|No|Yes|
 ||IC746| | |
