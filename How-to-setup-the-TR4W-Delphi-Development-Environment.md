@@ -1,4 +1,4 @@
-# README #
+# README
 
 This README is to document how to go about creating an environment to do development and/or testing on the TR4W code.
 
@@ -6,8 +6,8 @@ First this that is required is a Delphi development environment.
 
 I started with the following webpage that discusses how to download the Delphi 7 Personal Edition (which is free). http://delphifocus.blogspot.com/2009/07/delphi-7-personal-official-download.html
 
-**One note is that the links in this page document how the original download locations moved, so to download Delphi: go to this link: http://www.mediafire.com/download.php?5qbzq7jjdoff4bm
-**
+**One note is that the links in this page document how the original download locations moved, so to download Delphi: go to this link: http://www.mediafire.com/download.php?5qbzq7jjdoff4bm**
+
 
 The above link will take you to a mirror site to download Delphi_Personal.zip. Note that the Google Chrome browser had an issue downloading this file as it thought it was malware. I had to disable Malware protection in Chrome to download it. I ran the file though my Virus Scanner before I opened it. If you need a great, FREE, Windows virus scanner, try ClamAV available here: http://sourceforge.net/projects/clamav/files/clamav/win32/
 
@@ -21,9 +21,11 @@ At this point, just go through the default options.
 
 Now Delphi should be installed, but when you run it, Windows 7 will again give you a compatibility error. (Actually, I did not run into the errors this timer, but I will so I will update this part later).
 
-You should not have Delphi running. So now let's turn our attention to getting the latest software from Bitbucket (the version control system).
+You should not have Delphi running. So now let's turn our attention to getting the latest software from GitHub (the version control system).
 
-Bitbucket is a sourcecode control system that used git as its interface. First thing you should so is download a git client from here: http://git-scm.com/download/win
-Then if you want a Windows front-end to Git, you can download a Windows git client here: http://www.sourcetreeapp.com/download/ . Since you are reading this file, you can also access Bitbucket through the web interface.
+GitHub is a sourcecode control system that used git as its interface. First thing you should so is download a git client from here: http://git-scm.com/download/win
+Then if you want a Windows front-end to Git, you can download a Windows git client here: http://www.sourcetreeapp.com/download/ . Since you are reading this file, you can also access GitHub through the web interface.
 
 Howie recommends a Delphi addin called GExperts. It adds hotkeys and other features you may find helpful during your development. You can find more about that here: http://git-scm.com/download/win
+
+You also have to install a Network/Internet control package called Indy. More on that process after Tom validates it.
