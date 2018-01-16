@@ -1,6 +1,4 @@
-# README
-
-This README is to document how to go about creating an environment to do development and/or testing on the TR4W code.
+This is to document how to go about creating an environment to do development and/or testing on the TR4W code.
 
 First this that is required is a Delphi development environment.
 
