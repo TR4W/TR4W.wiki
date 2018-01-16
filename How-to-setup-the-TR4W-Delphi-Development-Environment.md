@@ -15,10 +15,7 @@ After I extracted the Delphi ZIP file, I ran the Install.exe program.
 
 Note that on Windows 7, the OS will report compatibility issues with this program. I just had the Install program run anyway. We will handle the compatibility issues later when we run Delphi itself.
 
-The installer will come up and ask for a serial number. If you recall the original page I sent you to, it has a key on it. I reposted the info here:
-
-Serial number : YH?Z-2WDEGK-S48529-3AS3
-Authorization key : G5N-D95
+The installer will come up and ask for a serial number. If you recall the original page I sent you to, it has a key on it. Email the team if you have trouble finding this...
 
 At this point, just go through the default options.
 
