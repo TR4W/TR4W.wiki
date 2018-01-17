@@ -19,7 +19,7 @@ At this point, just go through the default options.
 
 Now Delphi should be installed, but when you run it, Windows 7 will again give you a compatibility error. (Actually, I did not run into the errors this timer, but I will so I will update this part later).
 
-You should not have Delphi running. So now let's turn our attention to getting the latest software from GitHub (the version control system).
+You should now have Delphi running. So now let's turn our attention to getting the latest software from GitHub (the version control system).
 
 GitHub is a sourcecode control system that used git as its interface. First thing you should so is download a git client from here: http://git-scm.com/download/win
 Then if you want a Windows front-end to Git, you can download a Windows git client here: http://www.sourcetreeapp.com/download/ . Since you are reading this file, you can also access GitHub through the web interface.
