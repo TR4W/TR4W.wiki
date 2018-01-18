@@ -1,12 +1,15 @@
-Manual: [http://ad4c.us/Tentec%20HF%20manuals_/Orion%20I/565prg%2520Rev%25201.2.pdf]
+Programmers Reference Manual: [http://www.tentec.com/wp-content/uploads/2016/05/565prg_Rev_1.2.pdf]
 
 # Relevent CAT Commands
 ## CW Speed
 ```
 ?CK<cr> to test keyer On/Off.
-?CS<cr> to read keyer speed setting. ?CW<cr> to read weighting setting.
-?CT<cr> to read sidetone frequency. ?CV<cr> to read sidetone volume.
-?CD<cr> to read CW attach/decay dynamics. ?CQ<cr> to read QSK delay setting.
+?CS<cr> to read keyer speed setting. 
+?CW<cr> to read weighting setting.
+?CT<cr> to read sidetone frequency. 
+?CV<cr> to read sidetone volume.
+?CD<cr> to read CW attach/decay dynamics. 
+?CQ<cr> to read QSK delay setting.
 sample responses: @CK0<cr>
 Indicates CW Keyer is OFF.
 @CS40<cr>
@@ -23,9 +26,8 @@ Orion Programmer’s Reference Guide Feedback? Comments? ditsnbits@tentec.com.
 Rev 1.2
 Setting:
 /c<cr> Send the CW character or Procedural Symbol indicated by ‘c’.
-example: /b<cr>
-Send the CW letter ‘b’ /w<cr>
-Send the CW letter ‘w’
+example: /b<cr> Send the CW letter ‘b’ 
+/w<cr> Send the CW letter ‘w’
 ASCII CW Transmitted
 * AA Traffic Handling Signal + AR Procedural Symbol
 $ SK Procedural Symbol
