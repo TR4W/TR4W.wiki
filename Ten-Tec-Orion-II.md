@@ -1,4 +1,4 @@
-[[Programmers Reference Manual|http://www.tentec.com/wp-content/uploads/2016/05/565prg_Rev_1.2.pdf]]
+[Orion Programmer's Reference Manual](http://www.tentec.com/wp-content/uploads/2016/05/565prg_Rev_1.2.pdf)
 
 # Relevent CAT Commands
 ## CW Speed
