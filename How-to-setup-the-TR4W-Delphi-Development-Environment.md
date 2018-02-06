@@ -36,14 +36,14 @@ I installed delphi to default \Program Files (x86)\Borland
 
 Just to get started with the source, you can download it from https://github.com/n4af/TR4W
 
-Object code is on my D: drive in directory 'newsrc'  so mine is something like-
-OUTPUT DIRECTORY: D:\newsrc\tr4w\target   <<< where tr4w.exe is generated to
-ORDERED LIST OF SEARCH PATHS: 
-D:\newsrc\tr4w\target
-D:\newsrc\include\D7                     <<< indy files for UDP
-D:\newsrc\tr4w\src\lang               <<< Language files for translation
-D:\newsrc\tr4w\src\trdos             <<< older files from TR 
-D:\newsrc\tr4w\src\utils              <<< delphi utilities tr4w utilities in 'tree' or 'k1ea'
-D:\newsrc\tr4w\src                       <<< tr4w source
+* Object code is on my D: drive in directory 'newsrc'  so mine is something like-
+* OUTPUT DIRECTORY: D:\newsrc\tr4w\target   <<< where tr4w.exe is generated to
+* ORDERED LIST OF SEARCH PATHS: 
+* D:\newsrc\tr4w\target
+* D:\newsrc\include\D7                     <<< indy files for UDP
+* D:\newsrc\tr4w\src\lang               <<< Language files for translation
+* D:\newsrc\tr4w\src\trdos             <<< older files from TR 
+* D:\newsrc\tr4w\src\utils              <<< delphi utilities tr4w utilities in 'tree' or 'k1ea'
+* D:\newsrc\tr4w\src                       <<< tr4w source
 
 I took the default for Unit Aliases - i think the other project options are also defaults
