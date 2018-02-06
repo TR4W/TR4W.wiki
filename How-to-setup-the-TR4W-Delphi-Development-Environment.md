@@ -29,10 +29,8 @@ Howie recommends a Delphi addin called GExperts. It adds hotkeys and other featu
 You also have to install a Network/Internet control package called Indy. More on that process after Tom validates it.
 
 #Setting up Search Paths
-   once installed, you need to set up your directories:
-Project/Options/Directories
-
-I installed delphi to default \Program Files (x86)\Borland 
+   once installed, you need to set up your directories: Menu Project/Options/Directories
+ 
 
 Just to get started with the source, you can download it from https://github.com/n4af/TR4W
 
