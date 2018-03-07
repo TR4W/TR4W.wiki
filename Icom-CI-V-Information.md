@@ -4,7 +4,7 @@ Icom
 General overview of CI-V <http://www.icomamerica.com/en/support/kb/download.aspx?Download=882>
 
 IC 7610
-* CV-V Reference manual: http://www.icom.co.jp/support/download/manual/pdf/IC-7610_J_Supp_1.pdf (Japanese Version) <Awaiting English version>
+* CV-V Reference manual: http://www.icom.co.jp/world/support/download/manual/pdf/IC-7610_ENG_CI-V_0.pdf
 * Radio Address 98
 
 IC 7300
