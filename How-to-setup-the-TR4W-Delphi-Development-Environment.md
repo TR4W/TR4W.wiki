@@ -24,7 +24,7 @@ You should now have Delphi running. So now let's turn our attention to getting t
 GitHub is a sourcecode control system that used git as its interface. First thing you should so is download a git client from here: http://git-scm.com/download/win
 Then if you want a Windows front-end to Git, you can download a Windows git client here: http://www.sourcetreeapp.com/download/ . Since you are reading this file, you can also access GitHub through the web interface.
 
-Howie recommends a Delphi addin called GExperts. It adds hotkeys and other features you may find helpful during your development. You can find more about that here: http://git-scm.com/download/win
+Howie recommends a Delphi addin called GExperts: http://www.gexperts.org. It adds hotkeys and other features you may find helpful during your development. You can find more about that here: http://git-scm.com/download/win
 
 You also have to install a Network/Internet control package called Indy. More on that process after Tom validates it.
 
