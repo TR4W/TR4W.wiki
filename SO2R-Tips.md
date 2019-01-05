@@ -1,3 +1,5 @@
+### Turn on Two radio mode
+    CTRL-J ALT-D BUFFER ENABLE, TUNE ALT-D ENABLE, and TWO RADIO MODE.
 ### If possible, use WinKey
     WK offloads CPU cycles helping prevent CPU overload. Additionally, WK has the ability to switch rig keying 
     automatically.
@@ -16,6 +18,7 @@
 ### Exploit ALT-D
     By using ALT-D you can both dupe check and control switching radios. 
     If you are using spotting, the Alt-D will automatically load when tuning across a spot.
+    Consider setting an F-key to <03>ALT-D<04> and another Fkey to <03>SWAPRADIOS<04>
 
 
 
