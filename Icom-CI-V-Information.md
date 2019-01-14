@@ -29,4 +29,4 @@ IC 9100
 
 IC 9700
 * Reference Manual: 
-* Radio Address: TBD
+* Radio Address: 2A
