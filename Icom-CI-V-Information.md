@@ -28,5 +28,5 @@ IC 9100
 * Radio Address: 7C
 
 IC 9700
-* Reference Manual: <http://www.icom.co.jp/support/download/manual/pdf/IC-9700_JPN_IM_0.pdf>
-* Radio Address: 2A
+* Reference Manual: <http://www.icom.co.jp/world/support/download/manual/pdf/IC-9700_ENG_CI-V_0.pdf>
+* Radio Address: A2
