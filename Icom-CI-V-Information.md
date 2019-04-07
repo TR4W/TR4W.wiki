@@ -3,6 +3,21 @@ Here is a centralized reference to the Icom rig documentation
 Icom
 General overview of CI-V <http://www.icomamerica.com/en/support/kb/download.aspx?Download=882>
 
+General TR4W Radio Commands (Variations documented under each radio)
+
+| Function 	| Command 	|
+|---	|---	
+| Set Frequency 	|  	
+| Get Frequency 	|  	
+|  Set Mode	| 
+|Get Mode|
+|Split Mode|
+|Set RIT|
+|Get RIT|
+|CW Send|
+|Set CW Keyer Speed
+|Set filter width| 	
+
 IC 7610
 * CV-V Reference manual: http://www.icom.co.jp/world/support/download/manual/pdf/IC-7610_ENG_CI-V_0a.pdf
 * Radio Address 98
