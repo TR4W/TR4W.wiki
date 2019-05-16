@@ -1,5 +1,4 @@
 | Manufacturer  | Radio           | CWByCAT  | CW SpeedSync | Bump RIT | Clear RIT | Set Split | PTT by CAT |
-| ------------- |:---------------:|:--------:|:------------:|:--------:|:---------:|:---------:|------------|
 | Elecraft      | K3(S)           | Yes      | Yes          |          |           |           |            |
 | | KX3 | Yes|Yes|Yes|Yes|Yes|Yes|
 |  | K2 | Yes|Yes|Yes|Yes|Yes|Yes|
