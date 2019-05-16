@@ -39,7 +39,7 @@ IC 7851
 * Radio Address: 8E (Yes, the same as the 7850)
 
 IC 9100
-* Reference Manual: Pages 192 - 205 in PDF - <http://www.icom.co.jp/world/support/download/manual/pdf/IC-9100_ENG_1.pdf> 
+* Reference Manual: Pages 192 - 205 in PDF - <http://www.icom.co.jp/world/support/download/manual/pdf/IC-9100_ENG_2a.pdf> 
 * Radio Address: 7C
 
 IC 9700
