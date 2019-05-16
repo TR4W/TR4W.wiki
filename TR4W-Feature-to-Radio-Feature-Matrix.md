@@ -37,6 +37,8 @@
 ||FT3000|No|No|
 ||FT5000|No|No|
 ||FT9000|No|No|
+||FT991A|||||||
+||FTDX1200||||||
+||FTDX3000D||||||
 |Ten Tec| | |
 || Orion 2 |Yes|Yes|
-
