@@ -12,9 +12,9 @@ General TR4W Radio Commands (Variations documented under each radio)
 |  Set Mode	| 
 |Get Mode|
 |Split Mode|
-|Set RIT|
-|Get RIT|
-|CW Send|
+|Set RIT| 21 00 00 00 00|
+|Get RIT| 21 00       |
+|CW Send| 27          |
 |Set CW Keyer Speed
 |Set filter width| 	
 
