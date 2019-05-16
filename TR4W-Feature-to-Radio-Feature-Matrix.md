@@ -12,7 +12,7 @@
 ||IC7851|Yes|Yes|Yes|Yes|Yes|Yes|
 ||IC7850|Yes|Yes|Yes|Yes|Yes|Yes|
 ||IC7100|Yes|Yes|Yes|Yes|Yes|Yes|
-||IC9100|Yes|Yes|Yes|Yes|Yes|Yes|
+||IC9100|Yes|Yes|No|No|Yes|Yes|
 ||IC7000|No|Yes|
 ||IC706MKIIG|No|Yes|
 ||IC7200|No|Yes|
