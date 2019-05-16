@@ -18,9 +18,9 @@
 ||IC7200|No|Yes|
 ||IC7600|Yes|Yes|
 ||IC7700|Yes|Yes|
-||IC756 (all)|No|Yes|
+||IC756 (all)|No|Yes|No|No||
 ||IC746| | |
-||IC7800|Yes|Yes|
+||IC7800|Yes|Yes|Yes|Yes|Yes|Yes| 
 |Kenwood| | | |
 ||TS480|Yes|Yes|
 ||TS570|Yes|Yes|
@@ -39,6 +39,5 @@
 ||FT9000|No|No|
 |Ten Tec| | |
 || Orion 2 |Yes|Yes|
-
 
 
