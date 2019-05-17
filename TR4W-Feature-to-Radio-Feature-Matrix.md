@@ -16,7 +16,7 @@
 ||IC7000|No|Yes|
 ||IC706MKIIG|No|Yes|
 ||IC7200|No|Yes|
-||IC7600|Yes|Yes|
+||IC7600|Yes|Yes|No|Yes
 ||IC7700|Yes|Yes|
 ||IC756 (all)|No|Yes|No|No||
 ||IC746| | |
