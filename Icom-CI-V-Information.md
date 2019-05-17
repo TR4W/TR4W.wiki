@@ -7,10 +7,10 @@ General TR4W Radio Commands (Variations documented under each radio)
 
 | Function 	| Command 	|
 |---	|---	
-| Set Frequency 	|  	
-| Get Frequency 	|  	
-|  Set Mode	| 
-|Get Mode|
+| Set Frequency| 03	|  	
+| Get Frequency| 03 	|  	
+|  Set Mode	| 04|
+|Get Mode|04|
 |Split Mode|
 |Set RIT| 21 00 00 00 00|
 |Get RIT| 21 00       |
@@ -22,9 +22,14 @@ IC 7100
 * Reference Manual: http://www.icom.co.jp/world/support/download/manual/pdf/IC-7100_ENG_CD_3a.pdf
 * Radio Address: 88
 
+IC 7600
+* Reference Manual: https://www.icomamerica.com/en/downloads/DownloadDocument.aspx?Document=433
+* Radio Address: 
+* Command Differences - Uses 1A..0085..00 for RIT Clear Off and ..01 for On
+
 IC 7610
 * CI-V Reference manual: http://www.icom.co.jp/world/support/download/manual/pdf/IC-7610_ENG_CI-V_0a.pdf
-* Radio Address 98
+* Radio Address: 98
 
 IC 7300
 * Reference Manual: Chapter 19 - http://www.icom.co.jp/world/support/download/manual/pdf/IC-7300_ENG_CD_0.pdf
@@ -45,7 +50,18 @@ IC 7851
 IC 9100
 * Reference Manual: Pages 192 - 205 in PDF - <http://www.icom.co.jp/world/support/download/manual/pdf/IC-9100_ENG_2a.pdf> 
 * Radio Address: 7C
+* Command Differences - Uses 1A..0032..00 for RIT Clear Off and ..01 for On
 
 IC 9700
 * Reference Manual: <http://www.icom.co.jp/world/support/download/manual/pdf/IC-9700_ENG_CI-V_0.pdf>
 * Radio Address: A2
+
+IC 756 Pro
+* Reference Manual: Pages 80 - 81 in PDF - <https://www.icomamerica.com/en/downloads/DownloadDocument.aspx?Document=24> 
+* Radio Address: 5C
+* Command Differences - NO RIT commands
+
+IC 756 Pro 3
+* Reference Manual: Pages 110 - 114 in PDF - <https://www.icomamerica.com/en/downloads/DownloadDocument.aspx?Document=27> 
+* Radio Address: 6E
+* Command Differences - Uses 1A..0565..00 for RIT Clear Off and ..01 for On
