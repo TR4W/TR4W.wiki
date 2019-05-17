@@ -18,10 +18,10 @@
 ||IC7200|No|Yes|
 ||IC7600|Yes|Yes|No|Yes
 ||IC7700|Yes|Yes|
-||IC756 |No|No|No|No||
-||IC756 Pro|No|No|No| ||
-||IC756 Pro II|No|No|No| ||
-||IC756 Pro 3|No|No|No|Yes||
+||IC756 |No|Yes|No|No||
+||IC756 Pro|No|Yes|No| ||
+||IC756 Pro II|No|Yes|No| ||
+||IC756 Pro 3|No|Yes|No|Yes||
 ||IC746| | |
 ||IC7800|Yes|Yes|Yes|Yes|Yes|Yes| 
 |Kenwood| | | |
