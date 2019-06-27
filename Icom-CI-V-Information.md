@@ -53,7 +53,7 @@ IC 9100
 * Command Differences - Uses 1A..0032..00 for RIT Clear Off and ..01 for On
 
 IC 9700
-* Reference Manual: <http://www.icom.co.jp/world/support/download/manual/pdf/IC-9700_ENG_CI-V_0.pdf>
+* Reference Manual: <http://www.icom.co.jp/world/support/download/manual/disp_down.php?SWT=&ID=20190315001&GNR=Amateur&TYPE=Base%20Station&PDNM=IC-9700&INQWORDSWT=No&INQWORD=>
 * Radio Address: A2
 
 IC 756 Pro
