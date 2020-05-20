@@ -18,6 +18,10 @@ General TR4W Radio Commands (Variations documented under each radio)
 |Set CW Keyer Speed
 |Set filter width| 	
 
+IC 705
+* Reference Manual: <https://www.icom.co.jp/uploads/support/manual/download/IC-705_JPN_IM_0.pdf>
+* Radio Address: A4
+
 IC 7100
 * Reference Manual: http://www.icom.co.jp/world/support/download/manual/pdf/IC-7100_ENG_CD_3a.pdf
 * Radio Address: 88
