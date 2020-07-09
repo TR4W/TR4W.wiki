@@ -8,4 +8,12 @@ Screen shot of TR4W and WSJT-X integration
 ***
 
 
-Red is a dupe, yellow a multiplier
+Red is a dupe, yellow a multiplier (defaults)  but these colors are taken from whatever use has set in program (Colors window).
+
+
+Useful Information:
+* Thread on QColor and how to send highlight colors: https://sourceforge.net/p/wsjt/mailman/message/36632021/
+* WSJT-X DXCommander Client Interface: https://sourceforge.net/p/wsjt/wsjtx/ci/master/tree/Transceiver/DXLabSuiteCommanderTransceiver.cpp
+* WSJT-X UDP Interface: https://sourceforge.net/p/wsjt/wsjtx/ci/master/tree/Network/NetworkMessage.hpp
+
+
