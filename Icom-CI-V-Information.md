@@ -23,7 +23,7 @@ IC 705
 * Radio Address: A4
 
 IC 7100
-* Reference Manual: http://www.icom.co.jp/world/support/download/manual/pdf/IC-7100_ENG_CD_3a.pdf
+* Reference Manual: https://www.icomjapan.com/uploads/support/manual/IC-7100_ENG_FM_4.pdf 
 * Radio Address: 88
 
 IC 7600
