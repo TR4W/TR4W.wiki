@@ -14,12 +14,14 @@ General TR4W Radio Commands (Variations documented under each radio)
 |Split Mode|
 |Set RIT| 21 00 00 00 00|
 |Get RIT| 21 00       |
+|Get Extended VFO| 25
+|Get Extended Mode| 26
 |CW Send| 27          |
 |Set CW Keyer Speed
 |Set filter width| 	
 
 IC 705
-* Reference Manual: <https://www.icom.co.jp/uploads/support/manual/download/IC-705_JPN_IM_0.pdf>
+* Reference Manual: https://www.icomjapan.com/uploads/support/manual/IC-705_ENG_CI-V_1.pdf
 * Radio Address: A4
 
 IC 7100
