@@ -25,12 +25,12 @@ Yaesu|FT847||N
 Yaesu|FT857|||||UA3DPX
 Yaesu|FT890|||||RD4WA
 Yaesu|FT891|||||ny4i Issue218
-Yaesu|FT897|||||Behaves like FT847 }
+Yaesu|FT897||Y|N|Y|Behaves like FT847
 Yaesu|FT900|||||Behaves like FT890 }
 Yaesu|FT920
 Yaesu|FT950
 Yaesu|FT990
-Yaesu|FT991
+Yaesu|FT991|Y|N|Y
 Yaesu|FT1000 
 Yaesu FT1000D
 Yaesu|FT1000MP||||| Also for the Mark V 
@@ -66,17 +66,17 @@ Icom|IC781
 Icom|IC910
 Icom|IC970D
 Icom|IC7000
-Icom|IC7100
+Icom|IC7100||Y|Y|Y
 Icom|IC7200
-Icom|IC7300||Y|Y
-Icom|IC7410
+Icom|IC7300||Y|Y|Y
+Icom|IC7410||Y|Y|Y
 Icom|IC7600
 Icom|IC7610|4.65.7|||| issue 282
-Icom|IC7700
-Icom|IC7800
-Icom|IC7850
-Icom|IC7851
-Icom|IC9100
-Icom|IC9700
+Icom|IC7700||Y|
+Icom|IC7800|||Y|Y
+Icom|IC7850||N|Y|Y
+Icom|IC7851||N|Y|Y
+Icom|IC9100||Y|Y|Y
+Icom|IC9700||Y|Y|Y
 Ten Tec|OMNI6
 Ten Tec|Orion
