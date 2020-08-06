@@ -68,7 +68,7 @@ Icom|IC970D
 Icom|IC7000
 Icom|IC7100
 Icom|IC7200
-Icom|IC7300
+Icom|IC7300||Y|Y
 Icom|IC7410
 Icom|IC7600
 Icom|IC7610|4.65.7|||| issue 282
