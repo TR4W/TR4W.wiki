@@ -1,6 +1,6 @@
 Manufacturer | Model | Version Added | Validated | CWbyCAT Support | CWSpeedSync Support|Notes
 -------------|-------|---------------|-----------|-----------------|--------------------|-----
-Elecraft     |K2     |              |           |Y                |Y
+Elecraft|K2|||N|Y|Y
 Elecraft|K3| |Y|Y|Y
 Flex| SmartSDR|4.87.2| | | 
 Kenwood|TS140| | |N|N
@@ -14,14 +14,14 @@ Kenwood|TS940
 Kenwood|TS950||Y
 Kenwood|TS990||N|Y|Y|Has an issue with new OM command for mode
 Kenwood|TS2000
-Yaesu|FT100
-Yaesu|FT450
-Yaesu|FT736R
-Yaesu|FT747GX
-Yaesu|FT767
+Yaesu|FT100||N
+Yaesu|FT450||N
+Yaesu|FT736R||N
+Yaesu|FT747GX||N
+Yaesu|FT767||N
 Yaesu|FT817|||||Behaves like FT847
-Yaesu|FT840
-Yaesu|FT847
+Yaesu|FT840||N
+Yaesu|FT847||N
 Yaesu|FT857|||||UA3DPX
 Yaesu|FT890|||||RD4WA
 Yaesu|FT891|||||ny4i Issue218
