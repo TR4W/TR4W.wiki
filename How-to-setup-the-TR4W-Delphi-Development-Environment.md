@@ -28,7 +28,12 @@ Then if you want a Windows front-end to Git, you can download a Windows git clie
 
 Howie recommends a Delphi addin called GExperts: http://www.gexperts.org. It adds hotkeys and other features you may find helpful during your development. You can find more about that here: http://git-scm.com/download/win
 
-You also have to install a Network/Internet control package called Indy. More on that process after Tom validates it.
+You also have to install a Network/Internet control package called Indy. tO DO THAT, PROCEED AS FOLLOWS:
+* Grab the latest project from the GitHub [https://github.com/IndySockets/Indy](https://github.com/IndySockets/Indy)
+* Unzip the Indy Git Repository into a folder (c:\Indy for example).
+* Open a command prompt, and go to the directory above (c:\Indy in my example).
+* cd Lib and run fulld_7.bat. This will build the Indy DCUs.
+* In the directories settings below, add this directory to the search path.
 
 #Setting up Search Paths
    once installed, you need to set up your directories: Menu Project/Options/Directories
@@ -40,10 +45,10 @@ Just to get started with the source, you can download it from https://github.com
 * OUTPUT DIRECTORY: D:\newsrc\tr4w\target   <<< where tr4w.exe is generated to
 * ORDERED LIST OF SEARCH PATHS: 
 * D:\newsrc\tr4w\target
-* D:\newsrc\include\D7                     <<< indy files for UDP
+* D:\newsrc\include\D7                     <<< indy files for UDP (**or the directory you used above**).
 * D:\newsrc\tr4w\src\lang               <<< Language files for translation
 * D:\newsrc\tr4w\src\trdos             <<< older files from TR 
 * D:\newsrc\tr4w\src\utils              <<< delphi utilities tr4w utilities in 'tree' or 'k1ea'
 * D:\newsrc\tr4w\src                       <<< tr4w source
 
-I took the default for Unit Aliases - i think the other project options are also defaults
+I took the default for Unit Aliases - I think the other project options are also defaults
