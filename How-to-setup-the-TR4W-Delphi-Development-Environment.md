@@ -2,6 +2,8 @@ This is to document how to go about creating an environment to do development an
 
 First this that is required is a Delphi development environment.
 
+https://archive.org/details/delphi_7_ent_en
+
 I started with the following webpage that discusses how to download the Delphi 7 Personal Edition (which is free). http://delphifocus.blogspot.com/2009/07/delphi-7-personal-official-download.html
 
 **One note is that the links in this page document how the original download locations moved, so to download Delphi: go to this link: http://www.mediafire.com/download.php?5qbzq7jjdoff4bm**
