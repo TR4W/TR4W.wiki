@@ -21,7 +21,7 @@ General TR4W Radio Commands (Variations documented under each radio)
 |Set filter width| 	
 
 IC 705
-* Reference Manual: https://www.icomjapan.com/uploads/support/manual/IC-705_ENG_CI-V_1.pdf
+* Reference Manual: https://www.icomjapan.com/support/manual/3064/
 * Radio Address: A4
 
 IC 7100
