@@ -11,6 +11,7 @@ General TR4W Radio Commands (Variations documented under each radio)
 | Get Frequency| 03 	|  	
 |  Set Mode	| 04|
 |Get Mode|04|
+|Get Data Setting|1A06|
 |Split Mode|
 |Set RIT| 21 00 00 00 00|
 |Get RIT| 21 00       |
@@ -65,7 +66,12 @@ IC 9700
 IC 756 Pro
 * Reference Manual: Pages 80 - 81 in PDF - <https://www.icomamerica.com/en/downloads/DownloadDocument.aspx?Document=24> 
 * Radio Address: 5C
-* Command Differences - NO RIT commands
+* Command Differences - NO RIT commands, no 1A06 Data mode command
+
+IC 756 Pro 2
+* Reference Manual: Pages 110 - 114 in PDF - <https://www.icomamerica.com/en/downloads/DownloadDocument.aspx?Document=27> 
+* Radio Address:  
+* Command Differences - Uses 1A..0565..00 for RIT Clear Off and ..01 for On
 
 IC 756 Pro 3
 * Reference Manual: Pages 110 - 114 in PDF - <https://www.icomamerica.com/en/downloads/DownloadDocument.aspx?Document=27> 
