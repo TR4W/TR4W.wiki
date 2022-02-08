@@ -1,8 +1,9 @@
 
-| Manufacturer  | Radio           |CWByCAT|CW SpeedSync|Bump RIT |Clear RIT | Set Split | PTT by CAT |
-| ------------- |:---------------:|:-----:|:----------:|:-------:|:--------:|:---------:|:----------:|
+| Manufacturer  | Radio           |CWByCAT|CW SpeedSync|Bump RIT |Clear RIT | Set Split | PTT by CAT | Bump VFO |
+| ------------- |:---------------:|:-----:|:----------:|:-------:|:--------:|:---------:|:----------:|:--------:|
 | Elecraft      | 
-|      | K3(S)|Yes|Yes|Yes|Yes|Yes|Yes| 
+|      | K4|Yes|Yes|Yes|Yes|Yes|Yes|Yes| 
+|      | K3(S)|Yes|Yes|Yes|Yes|Yes|Yes|Yes| 
 | | KX3|Yes|Yes|Yes|Yes|Yes|Yes|
 |  | K2 | Yes | Yes|
 |Icom |
