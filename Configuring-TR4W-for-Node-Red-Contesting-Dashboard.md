@@ -1,4 +1,4 @@
-Kyle AA0Z created a very nice dashboard using Node-Red to display contact, radio and score data provided by N1MM via the UDP broadcast data. TR4W also sends this data so it is an easy matter to configure TR4W to send this data on the correct ports. 
+Kyle AA0Z created a very nice [node-red dashboard](https://github.com/kylekrieg/Node-Red-Contesting-Dashboard) to display contact, radio and score data provided by N1MM via the UDP broadcast data. TR4W also sends this data so it is an easy matter to configure TR4W to send this data on the correct ports. 
 
 Kyle's software listens on different UDP ports for each type of data:
 * Radio - UDP Port 12060
@@ -15,15 +15,20 @@ When presented with the following dialog, hit the U key to jump down to the UDP 
  
 Here is the dialog after pressing U to jump to UDP section.
 ![](https://user.xmission.com/~toms/TR4W-UDPPorts.png)
-Change the UDP BROADCAST PORT CONTACT to 12061 and UDP BROADCAST PORT SCORE to 12062. Confirm UDP BROADCAST PORT RADIO is 12060 (default).
-
-Change the UDP BROADCAST ADDRESS to either the broadcast address for your subnet (ends in .255) or the specific IP of your Node-Red system.
+* Set UDP BROADCAST APP INFO to FALSE
+* Set UDP BROADCAST CONTACT INFO to TRUE
+* Set UDP BROADCAST RADIO INFO to TRUE
+* Set UDP BROPADCAST SCORE to TRUE
+* Change the UDP BROADCAST PORT CONTACT to 12061
+* Change UDP BROADCAST PORT SCORE to 12062. 
+* Confirm UDP BROADCAST PORT RADIO is 12060 (default).
+* Change the UDP BROADCAST ADDRESS to either the broadcast address for your subnet (ends in .255) or the specific IP of your Node-Red system.
 
 You will be prompted to restart.
 
 After restart, you should see info in the Node-Red-Dashboard.
 
-#Advanced Troubleshooting 
+# Advanced Troubleshooting 
 If you do not see any data, you can use tcpdump on the raspberry Pi where you are running Node-red to check for data.
 Enter >sudo tcpdump -nni eth0 -s 0 host <ip of TR4W computer> and udp and host <ip of Node-red Raspberry Pi).
 
