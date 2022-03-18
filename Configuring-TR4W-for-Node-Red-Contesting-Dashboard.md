@@ -11,10 +11,13 @@ To set this up, use the following procedure:
 
 Once in TR4W, enter CTRL-J (or go to the Ctrl-...Configuration Commands Menu).
 When presented with the following dialog, hit the U key to jump down to the UDP section.
-![](https://user-images.githubusercontent.com/12401482/159030165-2baf4e1b-28eb-4507-85d3-31b515ec2b35.png)
+
+![](https://user-images.githubusercontent.com/12401482/159030189-a183ae47-dccf-44a5-b173-0c338594ceb0.png)
  
 Here is the dialog after pressing U to jump to UDP section.
-![](https://user-images.githubusercontent.com/12401482/159030189-a183ae47-dccf-44a5-b173-0c338594ceb0.png)
+
+
+![](https://user-images.githubusercontent.com/12401482/159030165-2baf4e1b-28eb-4507-85d3-31b515ec2b35.png)
 * Set UDP BROADCAST APP INFO to FALSE
 * Set UDP BROADCAST CONTACT INFO to TRUE
 * Set UDP BROADCAST RADIO INFO to TRUE
