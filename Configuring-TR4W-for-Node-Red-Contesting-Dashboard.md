@@ -11,7 +11,7 @@ To set this up, use the following procedure:
 
 Once in TR4W, enter CTRL-J (or go to the Ctrl-...Configuration Commands Menu).
 When presented with the following dialog, hit the U key to jump down to the UDP section.
-![](https://user.xmission.com/~toms/TR4W-Config.png)
+![](https://user-images.githubusercontent.com/12401482/159030165-2baf4e1b-28eb-4507-85d3-31b515ec2b35.png)
  
 Here is the dialog after pressing U to jump to UDP section.
 ![](https://user.xmission.com/~toms/TR4W-UDPPorts.png)
