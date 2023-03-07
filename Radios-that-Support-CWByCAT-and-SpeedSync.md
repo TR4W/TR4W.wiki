@@ -9,10 +9,13 @@ _Please note this table is still being updated as of 2016-03-19. The absence of 
 | Elecraft      | K3(S)           | Yes      | Yes          |
 | | KX3 | Yes|Yes|
 |  | K2 | Yes | Yes|
+| | K4 | Yes | Yes |
 |Icom | IC7100 | Yes | Yes|
+||IC705|Yes|Yes|
 ||IC7000|No|Yes|
 ||IC706MKIIG|No|Yes|
 ||IC9100|Yes|Yes|
+||IC9700|Yes|Yes|
 ||IC7100|Yes|Yes|
 ||IC7200|No|Yes|
 ||IC7300|Yes|Yes|
@@ -33,6 +36,7 @@ _Please note this table is still being updated as of 2016-03-19. The absence of 
 ||TS2000|Yes|Yes|
 |Yaesu|||
 ||FT920|No|No|
+||FT710|No|Yes*|
 ||FT1000MP|No|No|
 ||FT1200|No|Yes*|
 ||FT3000|No|Yes*|
