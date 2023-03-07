@@ -35,7 +35,7 @@ IC 7600
 * Command Differences - Uses 1A..0085..00 for RIT Clear Off and ..01 for On
 
 IC 7610
-* CI-V Reference manual: http://www.icom.co.jp/world/support/download/manual/pdf/IC-7610_ENG_CI-V_0a.pdf
+* CI-V Reference manual: https://www.icomjapan.com/support/manual/1745/
 * Radio Address: 98
 
 IC 7300
