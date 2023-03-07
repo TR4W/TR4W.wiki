@@ -49,15 +49,15 @@ IC 7800
 * Radio Address: 6A
 
 IC 7850
-* Reference Manual: <http://www.icom.co.jp/world/support/download/manual/pdf/IC-7850_Eng_IM_1.pdf>
+* Reference Manual: <https://www.icomjapan.com/support/manual/1563/>
 * Radio Address: 8E
 
 IC 7851
-* Reference Manual: <http://www.icom.co.jp/world/support/download/manual/pdf/IC-7851_Eng_IM_1.pdf>
+* Reference Manual: <https://www.icomjapan.com/support/manual/1563/>
 * Radio Address: 8E (Yes, the same as the 7850)
 
 IC 9100
-* Reference Manual: Pages 192 - 205 in PDF - <http://www.icom.co.jp/world/support/download/manual/pdf/IC-9100_ENG_2a.pdf> 
+* Reference Manual: Pages 192 - 205 in PDF - <https://www.icomjapan.com/support/manual/1463/> 
 * Radio Address: 7C
 * Command Differences - Uses 1A..0032..00 for RIT Clear Off and ..01 for On
 
