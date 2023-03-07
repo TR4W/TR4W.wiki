@@ -1,0 +1,45 @@
+Pending New Feature - Not yet implemented as of March 7, 2023
+
+_Please note this table is still being updated as of 2023-03-07. The absence of a radio does not yet mean it doesn't support the feature._
+
+| Manufacturer  | Radio           | Number of Voice memories  | 
+| ------------- |:---------------:|:--------:|
+| Elecraft      | K3(S)           | 3      |
+| | KX3 | |
+|  | K2 | |
+| | K4 | 8 | 
+|Icom | IC7100 | 8 |
+||IC705|8|
+||IC7000|?|
+||IC706MKIIG|?|
+||IC9100|8|
+||IC9700|8|
+||IC7100|?|
+||IC7200|?|
+||IC7300|8|
+||IC7600|?|
+||IC7610|8|
+||IC7700|?|
+||IC756 (all)|?|
+||IC746|?|
+||IC7800|?|
+||IC7851|8||
+|Kenwood| | | |
+||TS480|?|
+||TS570|?|
+||TS850|?|
+||TS950|?|
+||TS990|?|
+||TS590S|?|
+||TS2000|?|
+|Yaesu|||
+||FT920|?|
+||FT710|5|
+||FT1000MP|?|
+||FT1200|?|
+||FT3000|?|
+||FT5000|?|
+||FT9000|?|
+|Ten Tec| | |
+|| Orion 2 |?|
+
