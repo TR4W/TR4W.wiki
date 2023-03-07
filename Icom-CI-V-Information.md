@@ -19,14 +19,16 @@ General TR4W Radio Commands (Variations documented under each radio)
 |Get Extended Mode| 26
 |CW Send| 27          |
 |Set CW Keyer Speed
-|Set filter width| 	
+|Set filter width| 
+|Send Voice Memory (01-08)|28 00 01 - 28 00 08
+|Stop Voice Keyer| 28 00 00	
 
 IC 705
 * Reference Manual: https://www.icomjapan.com/support/manual/3064/
 * Radio Address: A4
 
 IC 7100
-* Reference Manual: https://www.icomjapan.com/uploads/support/manual/IC-7100_ENG_FM_4.pdf 
+* Reference Manual: https://www.icomjapan.com/support/manual/2288/ 
 * Radio Address: 88
 
 IC 7600
@@ -39,7 +41,7 @@ IC 7610
 * Radio Address: 98
 
 IC 7300
-* Reference Manual: Chapter 19 - http://www.icom.co.jp/world/support/download/manual/pdf/IC-7300_ENG_CD_0.pdf
+* Reference Manual: Chapter 19 - https://www.icomjapan.com/support/manual/2271/
 * Radio Address: 94
 
 IC 7800
@@ -60,7 +62,7 @@ IC 9100
 * Command Differences - Uses 1A..0032..00 for RIT Clear Off and ..01 for On
 
 IC 9700
-* Reference Manual: <http://www.icom.co.jp/world/support/download/manual/disp_down.php?SWT=&ID=20190315001&GNR=Amateur&TYPE=Base%20Station&PDNM=IC-9700&INQWORDSWT=No&INQWORD=>
+* Reference Manual: <https://www.icomjapan.com/support/manual/2161/>
 * Radio Address: A2
 
 IC 756 Pro
