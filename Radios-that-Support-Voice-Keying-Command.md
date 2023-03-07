@@ -40,6 +40,7 @@ _Please note this table is still being updated as of 2023-03-07. The absence of 
 ||FT3000|?|
 ||FT5000|?|
 ||FT9000|?|
+||FT-DX10|5|
 |Ten Tec| | |
 || Orion 2 |?|
 
