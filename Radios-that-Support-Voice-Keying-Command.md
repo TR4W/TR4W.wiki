@@ -35,6 +35,7 @@ _Please note this table is still being updated as of 2023-03-07. The absence of 
 |Yaesu|||
 ||FT920|?|
 ||FT710|5|
+||FT-991|5|
 ||FT1000MP|?|
 ||FT1200|?|
 ||FT3000|?|
