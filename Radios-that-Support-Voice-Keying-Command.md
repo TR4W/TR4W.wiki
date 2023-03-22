@@ -14,7 +14,7 @@ _Please note this table is still being updated as of 2023-03-07. The absence of 
 ||IC706MKIIG|?|
 ||IC9100|8|
 ||IC9700|8|
-||IC7100|?|
+||IC7100|No|
 ||IC7200|?|
 ||IC7300|8|
 ||IC7600|?|
