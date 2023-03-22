@@ -8,13 +8,12 @@ _Please note this table is still being updated as of 2023-03-07. The absence of 
 | | KX3 | |
 |  | K2 | |
 | | K4 | 8 | 
-|Icom | IC7100 | 8 |
+|Icom | IC7100 | No |
 ||IC705|8|
 ||IC7000|?|
 ||IC706MKIIG|?|
 ||IC9100|8|
 ||IC9700|8|
-||IC7100|No|
 ||IC7200|?|
 ||IC7300|8|
 ||IC7600|?|
