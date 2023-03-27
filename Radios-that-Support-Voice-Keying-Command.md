@@ -16,7 +16,7 @@ _Please note this table is still being updated as of 2023-03-07. The absence of 
 ||IC9700|8|
 ||IC7200|?|
 ||IC7300|8|
-||IC7600|?|
+||IC7600|4|
 ||IC7610|8|
 ||IC7700|?|
 ||IC756 (all)|?|
