@@ -4,9 +4,10 @@ _Please note this table is still being updated as of 2023-03-07. The absence of 
 
 | Manufacturer  | Radio           | Number of Voice memories  | 
 | ------------- |:---------------:|:--------:|
-| Elecraft      | K3(S)           | 3      |
-| | KX3 | |
-|  | K2 | |
+| Elecraft      | K3(S)           | 4      |
+| | KX2 | 2|
+| | KX3 | 2|
+|  | K2 | No|
 | | K4 | 8 | 
 |Icom | IC7100 | No |
 ||IC705|8|
