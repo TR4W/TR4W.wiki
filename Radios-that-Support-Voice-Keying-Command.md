@@ -35,7 +35,7 @@ _Please note this table is still being updated as of 2023-03-07. The absence of 
 ||FT920|5 but no command to send via CAT|
 ||FT710|5|
 ||FT-991|5|
-||FT1000MP|?|
+||FT1000MP|4 but no command to send via CAT|
 ||FT1200|5|
 ||FT3000|5|
 ||FT5000|5|
