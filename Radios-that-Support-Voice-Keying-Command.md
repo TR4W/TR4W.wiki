@@ -24,22 +24,22 @@ _Please note this table is still being updated as of 2023-03-07. The absence of 
 ||IC7800|?|
 ||IC7851|8||
 |Kenwood| | | |
-||TS480|?|
-||TS570|?|
-||TS850|?|
-||TS950|?|
-||TS990|?|
-||TS590S|?|
-||TS2000|?|
+||TS480|3|
+||TS570|3|
+||TS850|3|
+||TS950|3|
+||TS990|6|
+||TS590S|4|
+||TS2000|3|
 |Yaesu|||
-||FT920|?|
+||FT920|5 but no command to send via CAT|
 ||FT710|5|
 ||FT-991|5|
 ||FT1000MP|?|
-||FT1200|?|
-||FT3000|?|
-||FT5000|?|
-||FT9000|?|
+||FT1200|5|
+||FT3000|5|
+||FT5000|5|
+||FT9000|5|
 ||FT-DX10|5|
 |Ten Tec| | |
 || Orion 2 |?|
