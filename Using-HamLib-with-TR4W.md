@@ -14,6 +14,8 @@ This is a significant upgrade to TR4W to add hamlib support. Hamlib is the ham r
 
 Note this only works at the time for a single radio. I have yet to add the code to run two instances of rigctld but that will be easy once I get some feedback.
 
-MY main concern is to make sure I have not broken anything. In all the LogRadio RadioObject functions, I just added code at the top to call HamLib if set. If not hamlib, then the regular rig control is set to run. This is similar to how I did the K4 network code.
+_Let's use an example...say you have a K4 connected via a serial port at 38400 BAUD. If you want to switch to use HamLib, the only thing you should do is check the RADIO ONE USE HAMLIB checkbox on the radio One dialog. That will tell HamLib to connect to the radio with the same COM port settings specified in the dialog._
+
+My main concern is to make sure I have not broken anything. In all the LogRadio RadioObject functions, I just added code at the top to call HamLib if set. If not hamlib, then the regular rig control is set to run. This is similar to how I did the K4 network code.
 
 CW by CAT should work for any radios that support it as does PlayMessage. Split should work as well. I tested tuning from the bandmap among other things so this should be ready to go but I do expect bug reports as people test it. Mainly the issue may be if a feature is used that the radio does not support through HamLib (direct VFOB control is one example that some rigs do not support--looking at you Yaesu).
