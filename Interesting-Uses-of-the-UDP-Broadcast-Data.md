@@ -21,3 +21,4 @@ I use DXKeeper so I have no need to write another interface to something like HR
 * [UDP to COM Converter](http://n0ly.blogspot.com/p/udp-to-com-converter-for-n1mm.html) - Utility to convert UDP frequency information to Kenwood compatible COM commands to drive SDR and other devices.
 * [N1MM_VIEW](https://github.com/n1kdo/n1mm_view.git) - Set of Python scripts to generate graphical charts and maps for Field Day (and other contests). Made to run on a Raspberry Pi (or anywhere else that can run Python). It also will create just PNG files for saving to a web server.
 * [UDP Display](http://www.qsl.net/k6kal/) - Windows program that displays frequency and last contact in as large a window as your system supports.
+[AA0Z NodeRed Contest Dashboard](https://github.com/kylekrieg/Node-Red-Contesting-Dashboard) - NodeRed flow to show a map of last contacts as well as radio information and other statistics
