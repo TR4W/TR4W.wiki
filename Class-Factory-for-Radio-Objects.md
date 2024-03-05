@@ -7,3 +7,6 @@ If you have not used Class Factories in Delphi, please read this material: https
 This same concept can be used with IKeyer for different CW keyers, IExternalLogger for different external loggers and ISO2R for different SO2R boxes.
 
 It may not make sense for each radio to own its own serial code but that remains to be explored.
+
+# Other thoughts
+Using classes for each radio means polling from the main program is a thing of the past. We simply call radioObject.vfo[nrVFOA].frequency to get the last frequency filled in. Same for radioObject.vfo[nrVFOA].band. The object would be responsible for doing its own polling of the serial port of the network connected radio.  Current Status and FilteredStatus go away. The radio just becomes an object to be checked like any other resource.
