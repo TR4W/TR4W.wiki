@@ -1,4 +1,4 @@
-**This page describes uses of the UDP Broadcast Data now sent from TR4W in version 4.45. Note this emulates the same broadcasted data used in N1MM. If you are a developer and would like to use this data, please see [this site](http://n1mm.hamdocs.com/tiki-index.php?page=UDP+Broadcasts). I also encourage you to set the SO_REUSEADDR socket option BEFORE you bind to your socket. This allows multiple programs to all listen to the broadcast data on the same PC.**
+**This page describes uses of the UDP Broadcast Data now sent from TR4W in version 4.45. Note this emulates the same broadcasted data used in N1MM. If you are a developer and would like to use this data, please see [this site](https://n1mmwp.hamdocs.com/appendices/external-udp-broadcasts/). I also encourage you to set the SO_REUSEADDR socket option BEFORE you bind to your socket. This allows multiple programs to all listen to the broadcast data on the same PC.**
 
 I have been using ClubPi this evening and it is quite a nice system. This is a piece of software that runs on a Raspberry Pi and in real-time sends contact to ClubLog.
 
