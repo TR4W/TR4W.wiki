@@ -17,7 +17,7 @@ I use DXKeeper so I have no need to write another interface to something like HR
 * [Qsorder](http://www.hamradiomap.com/qsorder/) - Contest Audio Recorder 
 * [ClubPI](http://www.nx1p.net/clubpi/what-is-clubpi/) - DXPedition/Contest aggregator to send contacts to ClubLog in real-time 
 * [PstRotator](http://www.qsl.net/yo3dmu/index_Page346.htm) - Rotator Control Software 
-* [DXKeeper Bridge](http://www.dxlabsuite.com/N1MM-DXKeeper/index.htm) - Allows contacts to be sent to DXKeeper in real-time 
+* [DXKeeper Bridge](https://ny4i.com/n1mm-dxkeeper-gateway/) - Allows contacts to be sent to DXKeeper in real-time 
 * [UDP to COM Converter](http://n0ly.blogspot.com/p/udp-to-com-converter-for-n1mm.html) - Utility to convert UDP frequency information to Kenwood compatible COM commands to drive SDR and other devices.
 * [N1MM_VIEW](https://github.com/n1kdo/n1mm_view.git) - Set of Python scripts to generate graphical charts and maps for Field Day (and other contests). Made to run on a Raspberry Pi (or anywhere else that can run Python). It also will create just PNG files for saving to a web server.
 * [UDP Display](http://www.qsl.net/k6kal/) - Windows program that displays frequency and last contact in as large a window as your system supports.
