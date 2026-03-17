@@ -2,7 +2,7 @@ TR4W now supports HamLib as a radio choice. [HamLib](https://hamlib.github.io/) 
 
 To start using HamLib, there are several HamLib configuration (CTRL-J) options. But the easiest (and most frequently used option) is just to select Use HAMLIB on the radio setup dialog.
 
-HAMLIB is now staticlly linked as DLL library files. No more need to run rigctld. JUst check th ebox in the radio control config dialog to use hamlib.
+HAMLIB is now statically linked as DLL library files. No more need to run rigctld. JUst check th ebox in the radio control config dialog to use hamlib.
 
 * RADIO ONE USE HAMLIB - This tells TR4W to use the Hamlib library for rig control. Even if the radio is normally used directly by TR4W, this exclusively uses HamLib for all radio control.
 * RADIO ONE HAMLIB ID - Each different radio that HamLib controls has a unique ID. In the case where HamLib has added a new radio before TR4W has added it to the radio drop-down, this allows (using the tr4w.ini file) to set the radio ID for HamLib. Just select HamLib-Any in the radio drop-down, check the box for HamLib control and set the HAMLIB ID to the HamLib ID (obtained by entering rigctld -i) and you can talk to that radio type.
