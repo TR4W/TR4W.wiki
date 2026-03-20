@@ -2,11 +2,10 @@
 
 ### Supported Operating Systems
 
-- Windows 7
 - Windows 10
 - Windows 11
 
-> **Note:** Windows XP and Vista are no longer supported.
+> **Note:** Windows XP, Vista and 7 are no longer supported.
 
 ### Memory Requirements
 
