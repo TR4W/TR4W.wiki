@@ -43,37 +43,6 @@ Each different radio that HamLib controls has a unique ID. In the case where Ham
 
 Only set this parameter when using **HamLib-Any** as the radio type. Leave it at `NONE` when selecting a specific radio from the dropdown.
 
-### HAMLIB PATH
-
-**Default:** `NONE`
-
-This is the location of the HamLib rigctld executable and its associated DLL (`libhamlib-4.dll`).
-
-This is only required when running in **rigctld mode** (legacy). Leave at `NONE` when using the default Direct DLL mode.
-
-### HAMLIB RIGCTLD IP ADDRESS
-
-**Default:** `127.0.0.1`
-
-TR4W connects to rigctld via a TCP/IP socket. This is the IP address of the computer where rigctld is running. This will normally always be `127.0.0.1` but the option is here for special cases where the hamlib is running on a different computer.
-
-This parameter applies to **rigctld mode only**. Not used in Direct DLL mode.
-
-### HAMLIB RIGCTLD PORT
-
-**Default:** `4532`
-
-TR4W connects to rigctld via a TCP/IP socket. This is the socket that rigctld listens on for connections. The default in rigctld is 4532.
-
-This parameter applies to **rigctld mode only**. Not used in Direct DLL mode.
-
-### HAMLIB RIGCTLD RUN AT STARTUP
-
-**Default:** `TRUE`
-
-This tells TR4W to launch the rigctld process when TR4W starts up and to shut it down when TR4W closes. In some cases, one may want to use rigctld that was started previously. This should always be `TRUE` unless you have a very specific case and are well aware of what you are doing.
-
-This parameter applies to **rigctld mode only**.
 
 ## HamLib Direct DLL vs rigctld
 
