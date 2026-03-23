@@ -57,17 +57,6 @@ HamLib is statically linked inside TR4W as a DLL. When you check "Use HamLib" in
 - **HAMLIB PATH:** Leave as `NONE`.
 - **Recommended for:** All new setups.
 
-### rigctld Daemon (legacy)
-
-In earlier versions of TR4W's HamLib integration, TR4W communicated with a separately running `rigctld` process via TCP/IP on localhost port 4532. This mode still works and may be useful for advanced configurations (such as running rigctld on a different computer on the network).
-
-- **How to enable:** Set `HAMLIB PATH` to the directory containing `rigctld.exe` and `libhamlib-4.dll`.
-- **Port/address:** Configured with `HAMLIB RIGCTLD PORT` and `HAMLIB RIGCTLD IP ADDRESS`.
-- **Startup:** Controlled by `HAMLIB RIGCTLD RUN AT STARTUP`.
-- **Recommended for:** Only when you have a specific reason to use a separate rigctld process.
-
-For most users the Direct DLL mode is the right choice — it requires no additional software and is simpler to set up.
-
 ## Example: Adding an Unsupported Radio
 
 If your radio model does not appear in the TR4W dropdown but is supported by HamLib, follow these steps:
