@@ -27,11 +27,11 @@ TR4W also displays decoded callsigns in the TR4W band map.
 1. In TR4W, open **Ctrl+J** and confirm `WSJT-X ENABLED` is set to `TRUE` (this is the default).
 2. Note the value of `WSJT-X BROADCAST PORT` (default: `2237`).
 3. In WSJT-X, go to **File → Settings → Reporting** tab.
-4. Set **UDP Server** to `127.0.0.1` and the port to `2237` (or whatever port you have set in TR4W).
+4. Set **UDP Server** to `224.0.0.1`for the multi-cast group and the port to `2237` (or whatever port you have set in TR4W).
 5. Check **Accept UDP requests** in WSJT-X.
 6. Start both TR4W and WSJT-X. Decoded calls will appear color-coded in WSJT-X's Band Activity window based on their status in the TR4W log.
 
-No additional software or bridges are required — TR4W listens directly on the UDP port.
+No additional software or bridges are required — TR4W listens directly on the UDP port. YOu an freely run both TR4W and JT-ALert (or GridTracker) with WSJT-X if using ht emulticast addres sof 224.0.0.1.
 
 ## Radio Control via TR4W
 
@@ -79,13 +79,6 @@ This is the port that TR4W listens for input to interact with the radio it is co
 ## JT-Alert Compatibility
 
 The `WSJT-X BROADCAST PORT` also accepts broadcasts from [JT-Alert](https://hamapps.com/JT-Alert/)'s Last QSO API. Set the same port number in JT-Alert's settings to have TR4W receive QSO data from JT-Alert.
-
-**Important:** WSJT-X and JT-Alert cannot both be active on the same port simultaneously. If you are using JT-Alert as the intermediary (as is common in some digital contest setups), you will typically want to either:
-
-- Disable WSJT-X's UDP reporting and let JT-Alert handle it, or
-- Use separate port numbers for each application.
-
-Attempting to run both on the same port will cause duplicate log entries or missed data.
 
 ## Tips
 
