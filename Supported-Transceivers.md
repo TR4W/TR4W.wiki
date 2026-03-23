@@ -12,6 +12,7 @@ These radios are controlled directly by TR4W via a COM port (physical RS-232, US
 |---|---|---|---|---|---|---|---|
 | Elecraft | K2 | Yes | Yes | 4800 | No | Yes | |
 | Elecraft | K3 | Yes | Yes | 4800 | Yes | Yes | Validated |
+| Elecraft | K4 | Yes | Yes | 4800 | Yes | Yes | Validated |
 | Elecraft | KX3 | Yes | Yes | 4800 | Yes | Yes | |
 | Flex | SmartSDR | — | — | — | — | — | Added v4.87.2 |
 | Icom | IC-78 | Yes | — | 1200 | — | — | CI-V addr: — |
@@ -43,11 +44,13 @@ These radios are controlled directly by TR4W via a COM port (physical RS-232, US
 | Icom | IC-7000 | Yes | — | 9600 | — | — | CI-V addr: 70h |
 | Icom | IC-7100 | Yes | — | 9600 | Yes | Yes | Validated; also supports Network Control (see below) |
 | Icom | IC-7200 | Yes | — | 9600 | — | — | |
-| Icom | IC-7300 | Yes | — | 9600 | Yes | Yes | Validated; also supports Network Control (see below) |
+| Icom | IC-7300 | Yes | — | 9600 | Yes | Yes | Validated |
+| Icom | IC-7300MK2 | Yes | — | 9600 | Yes | Yes | Validated; also supports Network Control (see below) |
 | Icom | IC-7410 | Yes | — | 9600 | Yes | Yes | Validated |
 | Icom | IC-7600 | Yes | — | 9600 | — | — | Also supports Network Control (see below) |
 | Icom | IC-7610 | Yes | — | 9600 | — | — | Added v4.65.7; see issue #282; also supports Network Control (see below) |
 | Icom | IC-7700 | Yes | — | 19200 | Yes | — | Validated |
+| Icom | IC-7760 | Yes | — | 9600 | Yes | Yes | Also supports Network Control (see below) |
 | Icom | IC-7800 | Yes | — | 9600 | Yes | Yes | CI-V addr: 6Ah |
 | Icom | IC-7850 | Yes | — | 9600 | Yes | Yes | Also supports Network Control (see below) |
 | Icom | IC-7851 | Yes | — | 9600 | Yes | Yes | Also supports Network Control (see below) |
@@ -105,7 +108,7 @@ These radios are controlled directly by TR4W via a COM port (physical RS-232, US
 
 The following Icom models support native TCP/IP rig control over Ethernet or WiFi. No COM port or USB cable is required — the radio connects directly to your LAN.
 
-**Supported models:** IC-705, IC-7100, IC-7300, IC-7300 MK2, IC-7600, IC-7610, IC-7760, IC-7850, IC-7851, IC-905, IC-9700.
+**Supported models:** IC-705, IC-7300 MK2, IC-7600, IC-7610, IC-7760, IC-7850, IC-7851, IC-905, IC-9700.
 
 **Setup:**
 1. Enable the network control function in the radio's menu (refer to your radio's manual).
@@ -163,7 +166,7 @@ See [[Radios that Support CWByCAT and SpeedSync]] for the full current list.
 
 Confirmed models include:
 - **Elecraft:** K3, KX3, K4
-- **Icom:** IC-9100, IC-7300, IC-7410, IC-7700, IC-7800, IC-7850, IC-7851, IC-9700
+- **Icom:** IC-9100, IC-7300, IC-7300MK2, IC-7410, IC-7700, IC-7760, IC-7800, IC-7850, IC-7851, IC-9700
 - **Kenwood:** TS-570, TS-590, TS-990
 - **Yaesu:** FT-897, FT-991
 
