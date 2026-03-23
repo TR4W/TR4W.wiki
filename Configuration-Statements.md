@@ -1332,36 +1332,6 @@ Parameters are listed in the order they appear in the current version (357 total
 **Changed by:** Ctrl+J  
 **Description:** This is the location of the HamLib rigctld executable and its associated DLL (libhamlib-4.dll)
 
-#### HAMLIB RIGCTLD IP ADDRESS
-
-**[NEW since v4.01]**
-
-**Values:** IPv4 address  
-**Default:** `127.0.0.1`  
-**Stored in:** TR4W.INI  
-**Changed by:** Ctrl+J  
-**Description:** TR4W connects to rigctld via a TCP/IP socket. This is the IP address of the computer where rigctld is running. This will normally always be 127.0.0.1 but the option is here for special cases where the hamlib is running on a different computer.
-
-#### HAMLIB RIGCTLD PORT
-
-**[NEW since v4.01]**
-
-**Values:** 4532  
-**Default:** `4532`  
-**Stored in:** TR4W.INI  
-**Changed by:** Ctrl+J  
-**Description:** TR4W connects to rigctld via a TCP/IP socket. This is the socket that rigctld where listens for connections. The default in rigctld is 4532.
-
-#### HAMLIB RIGCTLD RUN AT STARTUP
-
-**[NEW since v4.01]**
-
-**Values:** TRUE or FALSE  
-**Default:** `TRUE`  
-**Stored in:** TR4W.INI  
-**Changed by:** Ctrl+J  
-**Description:** This tells TR4W to launch the rigctld process when TR4W starts up and to shut it down when TR4W closes. In some case, one may want to use rigctld that was started previously. This should always be TRUE unless you have a very specific case and are well aware of what you are doing.This tells TR4W to launch the rigctld process when TR4W starts up and to shut it down when TR4W closes. In some case, one may want to use rigctld that was started previously. This should always be TRUE unless you have a very specific case and are well aware of what you are doing.
-
 #### HAND LOG MODE
 
 **Values:** TRUE or FALSE  
