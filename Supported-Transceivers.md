@@ -145,7 +145,7 @@ RADIO ONE = FLEXRADIO 6000
 RADIO ONE CONTROL PORT = 192.168.1.100:4992
 ```
 
-Added in TR4W **v4.146.1** (April 2026). See issue [#855](https://github.com/n4af/TR4W/issues/855).
+Added in TR4W **v4.146.1** (April 2026). See issue [#448](https://github.com/n4af/TR4W/issues/448).
 
 ---
 
