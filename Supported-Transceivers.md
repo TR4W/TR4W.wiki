@@ -125,7 +125,7 @@ RADIO ONE CONTROL PORT = 192.168.1.50:50001
 
 ## FlexRadio 6000 Series (SmartSDR Network API)
 
-The FlexRadio 6000 series (6300, 6400, 6500, 6600, 6700) is supported via the SmartSDR TCP API. **SmartSDR must be running** — TR4W connects to SmartSDR, not directly to the radio hardware.
+The FlexRadio 6000 series (6300, 6400, 6500, 6600, 6700) is supported via the SmartSDR TCP API. TR4W connects directly to the radio, but operates on the slices managed by SmartSDR — **SmartSDR must be running and have at least one slice open.**
 
 **Features:**
 - Frequency and mode display for VFO A and VFO B
