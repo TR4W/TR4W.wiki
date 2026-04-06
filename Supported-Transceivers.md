@@ -14,7 +14,7 @@ These radios are controlled directly by TR4W via a COM port (physical RS-232, US
 | Elecraft | K3 | Yes | Yes | 4800 | Yes | Yes | Validated |
 | Elecraft | K4 | Yes | Yes | 4800 | Yes | Yes | Validated |
 | Elecraft | KX3 | Yes | Yes | 4800 | Yes | Yes | |
-| Flex | SmartSDR | — | — | — | — | — | Added v4.87.2 |
+| Flex | SmartSDR (6000 series) | Yes | Yes | — | Yes | — | Network control via SmartSDR TCP API (see below); Added v4.87.2, network added v4.146.1 |
 | Icom | IC-78 | Yes | — | 1200 | — | — | CI-V addr: — |
 | Icom | IC-706 | Yes | — | 1200 | — | — | CI-V addr: 48h |
 | Icom | IC-706II | Yes | — | 1200 | — | — | CI-V addr: 4Eh |
@@ -120,6 +120,32 @@ The following Icom models support native TCP/IP rig control over Ethernet or WiF
 ```
 RADIO ONE CONTROL PORT = 192.168.1.50:50001
 ```
+
+---
+
+## FlexRadio 6000 Series (SmartSDR Network API)
+
+The FlexRadio 6000 series (6300, 6400, 6500, 6600, 6700) is supported via the SmartSDR TCP API. **SmartSDR must be running** — TR4W connects to SmartSDR, not directly to the radio hardware.
+
+**Features:**
+- Frequency and mode display for VFO A and VFO B
+- Split operation (slice 0 = RX, slice 1 = TX)
+- CW keying via SmartSDR's CWX subsystem (no hardware keyer required)
+- Alert color on frequency display when SmartSDR is not running or no RX slice exists
+
+**Setup:**
+1. Start SmartSDR and open a slice on the desired band.
+2. In TR4W **Config → Radio**, set the radio type to **FlexRadio 6000**.
+3. Set **RADIO ONE CONTROL PORT** to the SmartSDR PC's IP address and port 4992, e.g. `192.168.1.100:4992`.
+4. No COM port entry is required.
+
+**Relevant configuration statements:**
+```
+RADIO ONE = FLEXRADIO 6000
+RADIO ONE CONTROL PORT = 192.168.1.100:4992
+```
+
+Added in TR4W **v4.146.1** (April 2026). See issue [#855](https://github.com/n4af/TR4W/issues/855).
 
 ---
 
