@@ -98,14 +98,14 @@ debug uYCCCSO2R - YCCC TX: cmd=$30 val=$00
 
 ## 4. RX Switching via OTRSP Commands
 
-Add these to a function key in your cfg file to test each one:
+For each sub-test, assign the corresponding command as a function key message using the TR4W command syntax.
+For example, to assign OTRSP=RX1 to F2, set the F2 message to:
 
 ```
-F5 = {OTRSP=RX1}
-F6 = {OTRSP=RX2}
-F7 = {OTRSP=RXA}
-F8 = {OTRSP=RXI}
+<03>OTRSP=RX1<04>
 ```
+
+where `<03>` and `<04>` are literal ASCII control characters entered in the TR4W message editor as `^C` and `^D` (hold Ctrl and press C or D).
 
 **Test each key and check the log and box behaviour:**
 
@@ -160,7 +160,7 @@ Useful for monitoring the S&P radio while running on the other.
 
 ## 5. Stereo Mode
 
-Add to a function key: `{TOGGLESTEREOPIN}`
+Add to a function key: `<03>TOGGLESTEREOPIN<04>`
 
 **Steps:**
 1. Press the TOGGLESTEREOPIN key.
@@ -175,7 +175,7 @@ Both radio audio channels should be audible simultaneously.
 
 Press again to toggle back to mono.
 
-**Also test:** `{OTRSP=STEREO}` directly — should produce the same result.
+**Also test:** `<03>OTRSP=STEREO<04>` directly — should produce the same result.
 
 | Check | Result |
 |-------|--------|
