@@ -1,48 +1,58 @@
-TR4W now supports sending CW via the same CAT interface used to keep track of the radio frequency and mode. However, not all radios support sending CW via the CAT interface. Below is a table of radios that support the feature. 
+# Radios that Support CW by CAT and CW Speed Sync
 
-Another feature in TR4W is the ability to keep the CW speed of the radio's electronic keyer in sync with the speed of the program. This would be particularly useful if one was using a serial or parallel CW interface (or via RTS on the serial port on Elecraft radios). Without this feature, when the program is sending CW, but the user wants to use a paddle to send a fill from the radio's keyer, this keeps them at the same speed. In the WinKeyer case, one would just connect the paddle to the WinKeyer so they are both in sync.
+TR4W can send CW over the same CAT/CI-V interface it uses to read the radio's frequency and mode ("**CW by CAT**"), and it can keep the program's CW speed in sync with the radio's built-in keyer ("**CW Speed Sync**"). These two features are gated independently per radio model.
 
-_Please note this table is still being updated as of 2016-03-19. The absence of a radio does not yet mean it doesn't support the feature._
+This page lists which radios have each feature enabled. The lists below are taken directly from the `RadioSupportsCWByCAT` and `RadioSupportsCWSpeedSync` sets in `LOGRADIO.PAS` (procedure `InitRadios`) — these are the sets the program uses at runtime to decide whether to attempt the feature.
 
-| Manufacturer  | Radio           | CWByCAT  | CW SpeedSync |
-| ------------- |:---------------:|:--------:|:------------:|
-| Elecraft      | K3(S)           | Yes      | Yes          |
-| | KX3 | Yes|Yes|
-|  | K2 | Yes | Yes|
-| | K4 | Yes | Yes |
-|Icom | IC7100 | Yes | Yes|
-||IC705|Yes|Yes|
-||IC7000|No|Yes|
-||IC706MKIIG|No|Yes|
-||IC9100|Yes|Yes|
-||IC9700|Yes|Yes|
-||IC7100|Yes|Yes|
-||IC7200|No|Yes|
-||IC7300|Yes|Yes|
-||IC7600|Yes|Yes|
-||IC7610|Yes|Yes|
-||IC7700|Yes|Yes|
-||IC756 (all)|No|Yes|
-||IC746| | |
-||IC7800|Yes|Yes|
-||IC7851|Yes|Yes||
-|Kenwood| | | |
-||TS480|Yes|Yes|
-||TS570|Yes|Yes|
-||TS850|No|Yes|
-||TS950|Yes|Yes|
-||TS990|Yes|Yes|
-||TS590S|Yes|Yes|
-||TS2000|Yes|Yes|
-|Yaesu|||
-||FT920|No|No|
-||FT710|No|Yes*|
-||FT1000MP|No|No|
-||FT1200|No|Yes*|
-||FT3000|No|Yes*|
-||FT5000|No|Yes*|
-||FT9000|No|Yes*|
-|Ten Tec| | |
-|| Orion 2 |Yes|Yes|
+> **Last refreshed against code:** v4.147.07 (May 2026).
 
-* Radio supports this but TR4W needs a user to test to validate this works
+---
+
+## CW by CAT
+
+When enabled, TR4W sends CW characters as CAT commands to the radio, and the radio generates the keying. **No external keyer or hardware keying line is required** for these models.
+
+| Manufacturer | Models with CW by CAT |
+|---|---|
+| Elecraft | K2, K3, KX3, K4 |
+| Icom | IC-705, IC-7100, IC-7300, IC-7300 MK2, IC-7410, IC-7600, IC-7610, IC-7700, IC-7760, IC-7800, IC-7850, IC-7851, IC-9100, IC-9700, IC-905 |
+| Kenwood | TS-480, TS-570, TS-590, TS-850, TS-990, TS-2000 |
+| FlexRadio | 6000 series (via SmartSDR CWX) |
+| Ten-Tec | Orion |
+
+Radios not in this list either don't support keying-via-CAT or it has not been validated in TR4W — use a WinKeyer, a parallel-port keyer, or a serial-port RTS keying line instead.
+
+---
+
+## CW Speed Sync
+
+When enabled, TR4W and the radio's keyer track the same speed. This matters when you sometimes send with the program and sometimes with the radio's paddle — without sync, your paddle speed would not match what the program is sending.
+
+(WinKeyer users typically don't need this: the paddle plugs into the WinKeyer, so program and paddle are inherently the same speed.)
+
+| Manufacturer | Models with CW Speed Sync |
+|---|---|
+| Elecraft | K2, K3, K4 |
+| Icom | IC-705, IC-718, IC-746, IC-746PRO, IC-756PROII, IC-756PROIII, IC-910, IC-7100, IC-7200, IC-7300, IC-7300 MK2, IC-7410, IC-7600, IC-7610, IC-7700, IC-7760, IC-7800, IC-7850, IC-7851, IC-9100, IC-9700, IC-905 |
+| Kenwood | TS-480, TS-570, TS-590, TS-850, TS-990, TS-2000 |
+| Yaesu | FT-450, FT-710, FT-891, FT-950, FT-991, FT-1200, FT-2000, FTDX-3000, FTDX-5000, FTDX-9000, FTDX-10, FTDX-101, FTX-1F/FTX-1R |
+| FlexRadio | 6000 series |
+| Ten-Tec | Orion |
+
+---
+
+## Notes on naming
+
+The radio model names above match the enum identifiers used inside TR4W (`VC.pas`). In practice:
+
+- **K3** covers both the K3 and K3S — they're indistinguishable to TR4W.
+- **TS-590** covers the TS-590S and TS-590SG.
+- **FTX-1F** and **FTX-1R** share the same TR4W driver (`rtYaesu4`, HamLib model 1051, 30-byte IF response).
+
+If a radio is not listed and you believe it should be, please open an issue at [https://github.com/n4af/TR4W/issues](https://github.com/n4af/TR4W/issues).
+
+## Related
+
+- [[Supported Transceivers]] — full radio table including baud rates and CI-V addresses
+- [[Radio Commands needed for TR4W Support]] — what TR4W needs from a radio's CAT protocol
+- [[TR4W Feature to Radio Feature Matrix]] — feature support matrix
