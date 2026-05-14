@@ -4,7 +4,7 @@ This site is the home of the development part of the TR4W Contest Logging Softwa
 
 The official site of TR4W where you can find the program to download along with documentation is at www.tr4w.net.
 
-> **Note:** This wiki replaces the TR4W Reference Manual v4.01 (PDF) and covers all features through v4.145.3 (March 2026).
+> **Note:** This wiki replaces the TR4W Reference Manual v4.01 (PDF) and covers all features through v4.147.07 (May 2026).
 
 ## Reference Manual
 
@@ -23,6 +23,8 @@ The official site of TR4W where you can find the program to download along with 
 | [[Supported Contests]] | All contests supported by TR4W |
 | [[Program Windows and Hot Keys]] | Window names, colors, and keyboard shortcuts |
 | [[Interface Circuits]] | Suggested hardware interface circuits for CW, PTT, and audio |
+| [[POTA Operation]] | Parks on the Air: setup, exchange entry, 2fer/Nfer, 2nd-op repeat |
+| [[County-Line Operation]] | Logging multiple counties from one location in state QSO parties |
 
 ### Configuration
 

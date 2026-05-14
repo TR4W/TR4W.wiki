@@ -78,7 +78,7 @@ This page replaces Section 0.5 of the TR4W Reference Manual. The original table 
 | 68 | MICHIGAN QSO PARTY | TRUE | TRUE | FALSE | TRUE | QSO Number Domestic QTH | |
 | 69 | MINITEST | FALSE | FALSE | FALSE | FALSE | RST QSO Number | |
 | 70 | MINNESOTA QSO PARTY | TRUE | TRUE | FALSE | FALSE | Name Domestic or DX QTH | |
-| 71 | MISSOURI QSO PARTY | TRUE | TRUE | FALSE | FALSE | RST Domestic QTH | New |
+| 71 | MISSOURI QSO PARTY | TRUE | TRUE | FALSE | FALSE | RST Domestic QTH | New — sponsor: moqsoparty@w0ma.org. County-line operation supported (see [[County-Line Operation]]) |
 | 72 | MONGOLIAN DX | TRUE | TRUE | TRUE | FALSE | RST Zone | |
 | 73 | NAQP-CW | TRUE | FALSE | TRUE | FALSE | Name Domestic or DX QTH | |
 | 74 | NAQP-SSB | TRUE | FALSE | TRUE | FALSE | Name Domestic or DX QTH | |
@@ -125,6 +125,7 @@ This page replaces Section 0.5 of the TR4W Reference Manual. The original table 
 | 115 | RF-CUP-SSB | TRUE | FALSE | TRUE | FALSE | QSO Number and Grid | |
 | 116 | ROPOCO | TRUE | FALSE | FALSE | FALSE | RST and Postal Code | |
 | 117 | RSGB-160 | FALSE | FALSE | FALSE | FALSE | RST Domestic QTH or QSO Number | |
+| 117a | RTC (COS / Real-Time Contest) | TRUE | TRUE | TRUE | FALSE | RST QSO Number and Grid Square | New (Issue #902, v4.147.06) — distance-based scoring (haversine grid-center), tiers 2000 / 4000 / 8000 km |
 | 118 | RSGB-IOTA | TRUE | TRUE | TRUE | TRUE | RST QSO Number and Possible Domestic QTH | |
 | 119 | SAC-CW | TRUE | FALSE | TRUE | FALSE | RST QSO Number | |
 | 120 | SAC-SSB | TRUE | FALSE | TRUE | FALSE | RST QSO Number | |

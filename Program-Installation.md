@@ -4,7 +4,7 @@
 
 To get started, go to the TR4W homepage at: https://www.tr4w.net
 
-Click on **"DOWNLOAD LATEST RELEASE"**. This manual is written for users of the English version but should be useful to those using other languages. The current release is **v4.145.3**.
+Click on **"DOWNLOAD LATEST RELEASE"**. This manual is written for users of the English version but should be useful to those using other languages. The current release is **v4.147.07**.
 
 Download the latest release installer (a compressed zip file) and save it to your computer. When the download is complete, extract the file. You will see a setup window — click **Next** to continue the installation.
 

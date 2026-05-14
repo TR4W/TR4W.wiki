@@ -2,7 +2,9 @@
 
 Configuration statements control all aspects of TR4W's behavior. They are stored in `TR4W.INI` (station/preference settings) or `CONTESTNAME.CFG` (contest-specific settings). The primary way to change them is via the **Ctrl+J** configuration window, though some can only be set by editing the `.INI` or `.CFG` file directly.
 
-This reference covers all 357 configuration statements in TR4W v4.145.3. Statements new since the v4.01 manual (2014) are marked with **[NEW]**.
+This reference covers configuration statements through TR4W v4.147.07. Statements new since the v4.01 manual (2014) are marked with **[NEW]**.
+
+> **Note:** Some recently-added statements (e.g. `MY PARK`, FlexRadio network parameters) are not yet catalogued below. See [[POTA Operation]] for `MY PARK` and [[Supported Transceivers]] for FlexRadio statements until this page is fully refreshed.
 
 ---
 

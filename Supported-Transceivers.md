@@ -94,6 +94,9 @@ These radios are controlled directly by TR4W via a COM port (physical RS-232, US
 | Yaesu | FTDX-3000 | Yes | — | 4800 | — | — | |
 | Yaesu | FTDX-5000 | Yes | — | 4800 | — | — | |
 | Yaesu | FTDX-9000 | Yes | Yes | 4800 | — | — | |
+| Yaesu | FTDX-10 | Yes | Yes | 4800 | Yes | Yes | Validated; HamLib model 1042 |
+| Yaesu | FTDX-101 | Yes | Yes | 4800 | Yes | Yes | HamLib model 1040 |
+| Yaesu | FTX-1F / FTX-1R | Yes | Yes | 4800 | Yes | Yes | Added v4.147.x (PR #879, Issue #817); HamLib model 1051; uses `rtYaesu4` 30-byte IF response; supports split (FT3;/FT2;), DVK, C4FM mode |
 
 **Column notes:**
 - **Polling** — TR4W actively polls the radio for frequency/mode updates.
@@ -194,6 +197,6 @@ Confirmed models include:
 - **Elecraft:** K3, KX3, K4
 - **Icom:** IC-9100, IC-7300, IC-7300MK2, IC-7410, IC-7700, IC-7760, IC-7800, IC-7850, IC-7851, IC-9700
 - **Kenwood:** TS-570, TS-590, TS-990
-- **Yaesu:** FT-897, FT-991
+- **Yaesu:** FT-897, FT-991, FTDX-10, FTDX-101, FTX-1F/FTX-1R
 
 Refer to the table above for per-model CW by CAT and CW Speed Sync status.

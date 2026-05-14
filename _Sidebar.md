@@ -10,6 +10,8 @@
 - [[Supported Contests]]
 - [[Program Windows and Hot Keys]]
 - [[Interface Circuits]]
+- [[POTA Operation]]
+- [[County-Line Operation]]
 
 ### Configuration
 - [[Configuration Statements Overview]]
@@ -52,6 +54,6 @@
 
 ---
 
-**Current version:** v4.145.3  
-**Manual updated:** March 2026  
+**Current version:** v4.147.07  
+**Manual updated:** May 2026  
 [tr4w.net](https://www.tr4w.net) · [Issues](https://github.com/n4af/TR4W/issues)
