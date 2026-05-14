@@ -4,6 +4,7 @@
 - [[Home]]
 - [[System Requirements]]
 - [[Program Installation]]
+- [[Why You Should be Using TR4W]]
 
 ### Operating Reference
 - [[Supported Transceivers]]
