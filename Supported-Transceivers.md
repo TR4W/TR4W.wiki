@@ -8,102 +8,105 @@ This page replaces Section 0.3 of the TR4W Reference Manual (originally document
 
 These radios are controlled directly by TR4W via a COM port (physical RS-232, USB-to-serial adapter, or native USB-serial). Configure the port, baud rate, and (for Icom) the radio CI-V address in **Config → Radio**.
 
-| Manufacturer | Model | Polling | PTT via CMD | Baud Rate | CW by CAT | CW Speed Sync | Notes |
-|---|---|---|---|---|---|---|---|
-| Elecraft | K2 | Yes | Yes | 4800 | No | Yes | |
-| Elecraft | K3 | Yes | Yes | 4800 | Yes | Yes | Validated |
-| Elecraft | K4 | Yes | Yes | 4800 | Yes | Yes | Validated |
-| Elecraft | KX3 | Yes | Yes | 4800 | Yes | Yes | |
-| Flex | SmartSDR (6000 series) | Yes | Yes | — | Yes | — | Network control via SmartSDR TCP API (see below); Added v4.87.2, network added v4.146.1 |
-| Icom | IC-78 | Yes | — | 1200 | — | — | CI-V addr: — |
-| Icom | IC-706 | Yes | — | 1200 | — | — | CI-V addr: 48h |
-| Icom | IC-706II | Yes | — | 1200 | — | — | CI-V addr: 4Eh |
-| Icom | IC-706IIG | Yes | — | 1200 | — | — | CI-V addr: 58h |
-| Icom | IC-707 | Yes | — | 1200 | — | — | CI-V addr: 3Eh |
-| Icom | IC-718 | Yes | — | 1200 | — | — | CI-V addr: 5Eh |
-| Icom | IC-725 | Yes | — | 1200 | — | — | CI-V addr: 28h |
-| Icom | IC-726 | Yes | — | 1200 | — | — | CI-V addr: 30h |
-| Icom | IC-728 | Yes | — | 1200 | — | — | CI-V addr: 38h |
-| Icom | IC-729 | Yes | — | 1200 | — | — | CI-V addr: 3Ah |
-| Icom | IC-735 | Yes | — | 1200 | — | — | CI-V addr: 04h |
-| Icom | IC-736 | Yes | — | 1200 | — | — | CI-V addr: 40h |
-| Icom | IC-737 | Yes | — | 1200 | — | — | CI-V addr: 3Ch |
-| Icom | IC-738 | Yes | — | 1200 | — | — | CI-V addr: 44h |
-| Icom | IC-746 | Yes | — | 1200 | — | — | CI-V addr: 56h |
-| Icom | IC-746PRO | Yes | — | 1200 | — | — | CI-V addr: 66h |
-| Icom | IC-756 | Yes | — | 1200 | — | — | CI-V addr: 50h |
-| Icom | IC-756PRO | Yes | — | 9600 | — | — | CI-V addr: 5Ch |
-| Icom | IC-756PROII | Yes | — | 9600 | — | — | CI-V addr: 64h |
-| Icom | IC-756PROIII | Yes | — | 9600 | — | — | CI-V addr: 6Eh |
-| Icom | IC-761 | Yes | — | 9600 | — | — | CI-V addr: 1Eh |
-| Icom | IC-765 | Yes | — | 9600 | — | — | CI-V addr: 2Ch |
-| Icom | IC-775 | Yes | — | 19200 | — | — | CI-V addr: 46h |
-| Icom | IC-781 | Yes | — | 9600 | — | — | CI-V addr: 26h |
-| Icom | IC-910H | Yes | — | 9600 | — | — | CI-V addr: 60h |
-| Icom | IC-970D | Yes | — | 9600 | — | — | CI-V addr: 2Eh |
-| Icom | IC-7000 | Yes | — | 9600 | — | — | CI-V addr: 70h |
-| Icom | IC-7100 | Yes | — | 9600 | Yes | Yes | Validated; also supports Network Control (see below) |
-| Icom | IC-7200 | Yes | — | 9600 | — | — | |
-| Icom | IC-7300 | Yes | — | 9600 | Yes | Yes | Validated |
-| Icom | IC-7300MK2 | Yes | — | 9600 | Yes | Yes | Validated; also supports Network Control (see below) |
-| Icom | IC-7410 | Yes | — | 9600 | Yes | Yes | Validated |
-| Icom | IC-7600 | Yes | — | 9600 | — | — | Also supports Network Control (see below) |
-| Icom | IC-7610 | Yes | — | 9600 | — | — | Added v4.65.7; see issue #282; also supports Network Control (see below) |
-| Icom | IC-7700 | Yes | — | 19200 | Yes | — | Validated |
-| Icom | IC-7760 | Yes | — | 9600 | Yes | Yes | Also supports Network Control (see below) |
-| Icom | IC-7800 | Yes | — | 9600 | Yes | Yes | CI-V addr: 6Ah |
-| Icom | IC-7850 | Yes | — | 9600 | Yes | Yes | Also supports Network Control (see below) |
-| Icom | IC-7851 | Yes | — | 9600 | Yes | Yes | Also supports Network Control (see below) |
-| Icom | IC-9100 | Yes | — | 9600 | Yes | Yes | Validated |
-| Icom | IC-9700 | Yes | — | 9600 | Yes | Yes | Validated; also supports Network Control (see below) |
-| Kenwood | TS-140 | Yes | Yes | 4800 | No | No | |
-| Kenwood | TS-440 | Yes | Yes | 4800 | No | No | |
-| Kenwood | TS-450 | Yes | Yes | 4800 | No | No | |
-| Kenwood | TS-570 | Yes | Yes | 4800 | Yes | Yes | |
-| Kenwood | TS-590 | Yes | Yes | 4800 | Yes | Yes | Validated |
-| Kenwood | TS-690 | Yes | Yes | 4800 | — | — | |
-| Kenwood | TS-850 | Yes | Yes | 4800 | — | — | Validated |
-| Kenwood | TS-940 | Yes | Yes | 4800 | — | — | |
-| Kenwood | TS-950 | Yes | Yes | 4800 | — | — | Validated |
-| Kenwood | TS-990 | Yes | Yes | 4800 | Yes | Yes | Has an issue with new OM command for mode |
-| Kenwood | TS-2000 | Yes | Yes | 4800 | — | — | |
-| Ten-Tec | OMNI6 | Yes | — | 9600 | — | — | CI-V addr: 04h |
-| Ten-Tec | Orion | — | Yes | 57600 | — | — | |
-| Yaesu | FT-100 | Yes | Yes | 4800 | — | — | |
-| Yaesu | FT-450 | Yes | Yes | 4800 | No | — | |
-| Yaesu | FT-736R | — | — | 4800 | No | — | |
-| Yaesu | FT-747GX | Yes | Yes | 4800 | No | — | |
-| Yaesu | FT-767 | Yes | — | 4800 | No | — | |
-| Yaesu | FT-817 | Yes | Yes | 4800 | — | — | Behaves like FT-847 |
-| Yaesu | FT-840 | Yes | Yes | 4800 | No | — | |
-| Yaesu | FT-847 | Yes | Yes | 4800 | No | — | |
-| Yaesu | FT-857 | Yes | — | 4800 | — | — | Credit: UA3DPX |
-| Yaesu | FT-890 | Yes | Yes | 4800 | — | — | Credit: RD4WA |
-| Yaesu | FT-891 | Yes | — | 4800 | — | — | See issue #218 (ny4i) |
-| Yaesu | FT-897 | Yes | — | 4800 | No | Yes | Validated; behaves like FT-847 |
-| Yaesu | FT-900 | Yes | Yes | 4800 | — | — | Behaves like FT-890 |
-| Yaesu | FT-920 | Yes | — | 4800 | — | — | |
-| Yaesu | FT-950 | Yes | Yes | 4800 | — | — | |
-| Yaesu | FT-990 | Yes | Yes | 4800 | — | — | |
-| Yaesu | FT-991 | Yes | — | 4800 | No | Yes | Validated |
-| Yaesu | FT-1000 | Yes | Yes | 4800 | — | — | |
-| Yaesu | FT-1000D | Yes | Yes | 4800 | — | — | |
-| Yaesu | FT-1000MP | Yes | Yes | 4800 | — | — | Also for the Mark V |
-| Yaesu | FT-1200 | Yes | — | 4800 | — | — | |
-| Yaesu | FT-2000 | Yes | Yes | 4800 | — | — | |
-| Yaesu | FTDX-3000 | Yes | — | 4800 | — | — | |
-| Yaesu | FTDX-5000 | Yes | — | 4800 | — | — | |
-| Yaesu | FTDX-9000 | Yes | Yes | 4800 | — | — | |
-| Yaesu | FTDX-10 | Yes | Yes | 4800 | Yes | Yes | Validated; HamLib model 1042 |
-| Yaesu | FTDX-101 | Yes | Yes | 4800 | Yes | Yes | HamLib model 1040 |
-| Yaesu | FTX-1F / FTX-1R | Yes | Yes | 4800 | Yes | Yes | Added v4.147.x (PR #879, Issue #817); HamLib model 1051; uses `rtYaesu4` 30-byte IF response; supports split (FT3;/FT2;), DVK, C4FM mode |
+| Manufacturer | Model | Polling | PTT via CMD | Baud Rate | Network | CW by CAT | CW Speed Sync | Notes |
+|---|---|---|---|---|---|---|---|---|
+| Elecraft | K2 | Yes | Yes | 4800 | — | No | Yes | |
+| Elecraft | K3 | Yes | Yes | 4800 | — | Yes | Yes | Validated |
+| Elecraft | K4 | Yes | Yes | 4800 | K4 Direct | Yes | Yes | Validated; native TCP/IP (see below) |
+| Elecraft | KX3 | Yes | Yes | 4800 | — | Yes | Yes | |
+| Flex | SmartSDR (6000 series) | Yes | Yes | — | SmartSDR | Yes | — | SmartSDR TCP API (see below); added v4.87.2, network added v4.146.1 |
+| Icom | IC-78 | Yes | — | 1200 | — | — | — | CI-V addr: — |
+| Icom | IC-705 | Yes | — | 9600 | CI-V/IP | Yes | Yes | Portable HF/VHF/UHF; native TCP/IP (see below) |
+| Icom | IC-706 | Yes | — | 1200 | — | — | — | CI-V addr: 48h |
+| Icom | IC-706II | Yes | — | 1200 | — | — | — | CI-V addr: 4Eh |
+| Icom | IC-706IIG | Yes | — | 1200 | — | — | — | CI-V addr: 58h |
+| Icom | IC-707 | Yes | — | 1200 | — | — | — | CI-V addr: 3Eh |
+| Icom | IC-718 | Yes | — | 1200 | — | — | — | CI-V addr: 5Eh |
+| Icom | IC-725 | Yes | — | 1200 | — | — | — | CI-V addr: 28h |
+| Icom | IC-726 | Yes | — | 1200 | — | — | — | CI-V addr: 30h |
+| Icom | IC-728 | Yes | — | 1200 | — | — | — | CI-V addr: 38h |
+| Icom | IC-729 | Yes | — | 1200 | — | — | — | CI-V addr: 3Ah |
+| Icom | IC-735 | Yes | — | 1200 | — | — | — | CI-V addr: 04h |
+| Icom | IC-736 | Yes | — | 1200 | — | — | — | CI-V addr: 40h |
+| Icom | IC-737 | Yes | — | 1200 | — | — | — | CI-V addr: 3Ch |
+| Icom | IC-738 | Yes | — | 1200 | — | — | — | CI-V addr: 44h |
+| Icom | IC-746 | Yes | — | 1200 | — | — | — | CI-V addr: 56h |
+| Icom | IC-746PRO | Yes | — | 1200 | — | — | — | CI-V addr: 66h |
+| Icom | IC-756 | Yes | — | 1200 | — | — | — | CI-V addr: 50h |
+| Icom | IC-756PRO | Yes | — | 9600 | — | — | — | CI-V addr: 5Ch |
+| Icom | IC-756PROII | Yes | — | 9600 | — | — | — | CI-V addr: 64h |
+| Icom | IC-756PROIII | Yes | — | 9600 | — | — | — | CI-V addr: 6Eh |
+| Icom | IC-761 | Yes | — | 9600 | — | — | — | CI-V addr: 1Eh |
+| Icom | IC-765 | Yes | — | 9600 | — | — | — | CI-V addr: 2Ch |
+| Icom | IC-775 | Yes | — | 19200 | — | — | — | CI-V addr: 46h |
+| Icom | IC-781 | Yes | — | 9600 | — | — | — | CI-V addr: 26h |
+| Icom | IC-905 | Yes | — | 9600 | CI-V/IP | Yes | Yes | HF through 10 GHz; native TCP/IP (see below) |
+| Icom | IC-910H | Yes | — | 9600 | — | — | — | CI-V addr: 60h |
+| Icom | IC-970D | Yes | — | 9600 | — | — | — | CI-V addr: 2Eh |
+| Icom | IC-7000 | Yes | — | 9600 | — | — | — | CI-V addr: 70h |
+| Icom | IC-7100 | Yes | — | 9600 | — | Yes | Yes | Validated (serial only) |
+| Icom | IC-7200 | Yes | — | 9600 | — | — | — | |
+| Icom | IC-7300 | Yes | — | 9600 | CI-V/IP | Yes | Yes | Validated; native TCP/IP (see below) |
+| Icom | IC-7300MK2 | Yes | — | 9600 | CI-V/IP | Yes | Yes | Validated; native TCP/IP (see below) |
+| Icom | IC-7410 | Yes | — | 9600 | — | Yes | Yes | Validated |
+| Icom | IC-7600 | Yes | — | 9600 | CI-V/IP | — | — | Native TCP/IP (see below) |
+| Icom | IC-7610 | Yes | — | 9600 | CI-V/IP | — | — | Added v4.65.7 (issue #282); native TCP/IP (see below) |
+| Icom | IC-7700 | Yes | — | 19200 | — | Yes | — | Validated |
+| Icom | IC-7760 | Yes | — | 9600 | CI-V/IP | Yes | Yes | Native TCP/IP (see below) |
+| Icom | IC-7800 | Yes | — | 9600 | — | Yes | Yes | CI-V addr: 6Ah |
+| Icom | IC-7850 | Yes | — | 9600 | CI-V/IP | Yes | Yes | Native TCP/IP (see below) |
+| Icom | IC-7851 | Yes | — | 9600 | CI-V/IP* | Yes | Yes | Uses IC-7850 driver for network; *select **IC-7850** in TR4W |
+| Icom | IC-9100 | Yes | — | 9600 | — | Yes | Yes | Validated |
+| Icom | IC-9700 | Yes | — | 9600 | CI-V/IP | Yes | Yes | Validated; native TCP/IP (see below) |
+| Kenwood | TS-140 | Yes | Yes | 4800 | — | No | No | |
+| Kenwood | TS-440 | Yes | Yes | 4800 | — | No | No | |
+| Kenwood | TS-450 | Yes | Yes | 4800 | — | No | No | |
+| Kenwood | TS-570 | Yes | Yes | 4800 | — | Yes | Yes | |
+| Kenwood | TS-590 | Yes | Yes | 4800 | — | Yes | Yes | Validated |
+| Kenwood | TS-690 | Yes | Yes | 4800 | — | — | — | |
+| Kenwood | TS-850 | Yes | Yes | 4800 | — | — | — | Validated |
+| Kenwood | TS-940 | Yes | Yes | 4800 | — | — | — | |
+| Kenwood | TS-950 | Yes | Yes | 4800 | — | — | — | Validated |
+| Kenwood | TS-990 | Yes | Yes | 4800 | — | Yes | Yes | Has an issue with new OM command for mode |
+| Kenwood | TS-2000 | Yes | Yes | 4800 | — | — | — | |
+| Ten-Tec | OMNI6 | Yes | — | 9600 | — | — | — | CI-V addr: 04h |
+| Ten-Tec | Orion | — | Yes | 57600 | — | — | — | |
+| Yaesu | FT-100 | Yes | Yes | 4800 | — | — | — | |
+| Yaesu | FT-450 | Yes | Yes | 4800 | — | No | — | |
+| Yaesu | FT-736R | — | — | 4800 | — | No | — | |
+| Yaesu | FT-747GX | Yes | Yes | 4800 | — | No | — | |
+| Yaesu | FT-767 | Yes | — | 4800 | — | No | — | |
+| Yaesu | FT-817 | Yes | Yes | 4800 | — | — | — | Behaves like FT-847 |
+| Yaesu | FT-840 | Yes | Yes | 4800 | — | No | — | |
+| Yaesu | FT-847 | Yes | Yes | 4800 | — | No | — | |
+| Yaesu | FT-857 | Yes | — | 4800 | — | — | — | Credit: UA3DPX |
+| Yaesu | FT-890 | Yes | Yes | 4800 | — | — | — | Credit: RD4WA |
+| Yaesu | FT-891 | Yes | — | 4800 | — | — | — | See issue #218 (ny4i) |
+| Yaesu | FT-897 | Yes | — | 4800 | — | No | Yes | Validated; behaves like FT-847 |
+| Yaesu | FT-900 | Yes | Yes | 4800 | — | — | — | Behaves like FT-890 |
+| Yaesu | FT-920 | Yes | — | 4800 | — | — | — | |
+| Yaesu | FT-950 | Yes | Yes | 4800 | — | — | — | |
+| Yaesu | FT-990 | Yes | Yes | 4800 | — | — | — | |
+| Yaesu | FT-991 | Yes | — | 4800 | — | No | Yes | Validated |
+| Yaesu | FT-1000 | Yes | Yes | 4800 | — | — | — | |
+| Yaesu | FT-1000D | Yes | Yes | 4800 | — | — | — | |
+| Yaesu | FT-1000MP | Yes | Yes | 4800 | — | — | — | Also for the Mark V |
+| Yaesu | FT-1200 | Yes | — | 4800 | — | — | — | |
+| Yaesu | FT-2000 | Yes | Yes | 4800 | — | — | — | |
+| Yaesu | FTDX-3000 | Yes | — | 4800 | — | — | — | |
+| Yaesu | FTDX-5000 | Yes | — | 4800 | — | — | — | |
+| Yaesu | FTDX-9000 | Yes | Yes | 4800 | — | — | — | |
+| Yaesu | FTDX-10 | Yes | Yes | 4800 | — | Yes | Yes | Validated; HamLib model 1042 |
+| Yaesu | FTDX-101 | Yes | Yes | 4800 | — | Yes | Yes | HamLib model 1040 |
+| Yaesu | FTX-1F / FTX-1R | Yes | Yes | 4800 | — | Yes | Yes | Added v4.147.x (PR #879, Issue #817); HamLib model 1051; `rtYaesu4` 30-byte IF response; split (FT3;/FT2;), DVK, C4FM mode |
 
 **Column notes:**
 - **Polling** — TR4W actively polls the radio for frequency/mode updates.
 - **PTT via CMD** — Transmit keying is done via the control port command (no separate PTT line required).
+- **Network** — Native TCP/IP control over Ethernet or WiFi (no COM port required). Values: **CI-V/IP** (Icom Network Control protocol), **K4 Direct** (Elecraft K4 native TCP), **SmartSDR** (FlexRadio 6000 series). See the protocol-specific sections below for setup details. Radios marked `—` have no native TCP/IP driver — for HamLib network operation via `rigctld`, see the HamLib section.
 - **CW by CAT** — CW keying is sent over the control port rather than a hardware keyer line.
 - **CW Speed Sync** — TR4W syncs its software CW speed to the radio's front-panel speed control.
-- `—` indicates the field is not documented or not applicable for that model.
+- `—` indicates the field is not documented, not supported, or not applicable for that model.
 
 ---
 
@@ -111,7 +114,9 @@ These radios are controlled directly by TR4W via a COM port (physical RS-232, US
 
 The following Icom models support native TCP/IP rig control over Ethernet or WiFi. No COM port or USB cable is required — the radio connects directly to your LAN.
 
-**Supported models:** IC-705, IC-7300 MK2, IC-7600, IC-7610, IC-7760, IC-7850, IC-7851, IC-905, IC-9700.
+**Supported models:** IC-705, IC-7300, IC-7300 MK2, IC-7600, IC-7610, IC-7760, IC-7850, IC-7851\*, IC-905, IC-9700.
+
+\* The IC-7851 uses the IC-7850 driver — select **IC-7850** in the radio dropdown when configuring an IC-7851 for network control.
 
 **Setup:**
 1. Enable the network control function in the radio's menu (refer to your radio's manual).
