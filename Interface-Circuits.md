@@ -49,6 +49,9 @@ Circuit A is a standard opto-isolator keying circuit for serial port CW and PTT 
 
 ## Parallel Port Pinout
 
+If you are still using parallel ports for control, you will have to download the INPOUT32.DLL driver and place it in the same directory as TR4W.EXE. 
+The installer no longer includes inpout32.dll — the component several antivirus engines flagged as a "vulnerable driver," which is what caused some browsers and antivirus tools to block the download. Serial, USB, and network keying and rig control are completely unaffected. If you use direct parallel-port (LPT) keying, footswitch, paddle, or band-data output, you now supply inpout32.dll yourself: download it from highrez.co.uk and place it in the same folder as tr4w.exe. If you have an LPT port configured but the file isn't present, TR4W now shows a reminder and keeps running, instead of failing to start.
+
 The following table lists the DB-25 parallel port pin assignments used by TR4W for band output, DVK outputs, paddle inputs, PTT, and CW keying.
 
 | DB-25 Pin | Signal |
