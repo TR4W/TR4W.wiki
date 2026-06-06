@@ -30,6 +30,9 @@ TR4W also displays decoded callsigns in the TR4W band map.
 ### In WSJT-X...
 * Go to **File → Settings → Reporting** tab.
 * Set **WSJT-X MULTICAST GROUP** to `224.0.0.1` for the multi-cast group and the port to `2237` (or whatever port you have set in WSJT-X).
+* In Outgoing Interfaces, click the drop-down and select the Ethernet option as well. This should set it to loopback and ethernet_NNNNN and loopback_0.
+<img width="793" height="647" alt="image" src="https://github.com/user-attachments/assets/7aac7421-45ef-4423-815e-548c57a05751" />
+
 * Check **Accept UDP requests** in WSJT-X.
 * If you want to log contest QSOs automatically, be sure to check the log automatically checkbox on the WSJT-X reporting tab as well.
 
