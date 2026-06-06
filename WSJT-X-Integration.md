@@ -24,12 +24,15 @@ TR4W also displays decoded callsigns in the TR4W band map.
 
 ## Setup Steps
 
-1. In TR4W, open **Ctrl+J** and confirm `WSJT-X ENABLED` is set to `TRUE` (this is the default).
-2. Note the value of `WSJT-X BROADCAST PORT` (default: `2237`).
-3. In WSJT-X, go to **File → Settings → Reporting** tab.
-4. Set **WSJT-X MULTICAST GROUP** to `224.0.0.1` for the multi-cast group and the port to `2237` (or whatever port you have set in TR4W).
-5. Check **Accept UDP requests** in WSJT-X.
-6. Start both TR4W and WSJT-X. Decoded calls will appear color-coded in WSJT-X's Band Activity window based on their status in the TR4W log.
+### In TR4W...
+* open **Ctrl+J** and confirm `WSJT-X ENABLED` is set to `TRUE` (this is the default).
+* Set **WSJT-X MULTICAST GROUP** to `224.0.0.1` for the multi-cast group. Note the value of `WSJT-X BROADCAST PORT` (default: `2237`).
+### In WSJT-X...
+* Go to **File → Settings → Reporting** tab.
+* Set **WSJT-X MULTICAST GROUP** to `224.0.0.1` for the multi-cast group and the port to `2237` (or whatever port you have set in WSJT-X).
+* Check **Accept UDP requests** in WSJT-X.
+
+Start both TR4W and WSJT-X. Decoded calls will appear color-coded in WSJT-X's Band Activity window based on their status in the TR4W log.
 
 No additional software or bridges are required — TR4W listens directly on the UDP port. You can freely run both TR4W and JT-Alert (or GridTracker) with WSJT-X if using the multicast address of 224.0.0.1.
 
