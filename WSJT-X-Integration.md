@@ -31,6 +31,7 @@ TR4W also displays decoded callsigns in the TR4W band map.
 * Go to **File → Settings → Reporting** tab.
 * Set **WSJT-X MULTICAST GROUP** to `224.0.0.1` for the multi-cast group and the port to `2237` (or whatever port you have set in WSJT-X).
 * Check **Accept UDP requests** in WSJT-X.
+* If you want to log contest QSOs automatically, be sure to check the log automatically checkbox on the WSJT-X reporting tab as well.
 
 Start both TR4W and WSJT-X. Decoded calls will appear color-coded in WSJT-X's Band Activity window based on their status in the TR4W log.
 
