@@ -65,9 +65,10 @@ These radios are controlled directly by TR4W via a COM port (physical RS-232, US
 | Kenwood | TS-590 | Yes | Yes | 4800 | — | Yes | Yes | Validated |
 | Kenwood | TS-690 | Yes | Yes | 4800 | — | — | — | |
 | Kenwood | TS-850 | Yes | Yes | 4800 | — | — | — | Validated |
+| Kenwood | TS-890 | Yes | Yes | 4800 | Kenwood/Direct | Yes | Yes | Validated |
 | Kenwood | TS-940 | Yes | Yes | 4800 | — | — | — | |
 | Kenwood | TS-950 | Yes | Yes | 4800 | — | — | — | Validated |
-| Kenwood | TS-990 | Yes | Yes | 4800 | — | Yes | Yes | Has an issue with new OM command for mode |
+| Kenwood | TS-990 | Yes | Yes | 4800 | — | Yes | Yes | Needs validation |
 | Kenwood | TS-2000 | Yes | Yes | 4800 | — | — | — | |
 | Ten-Tec | OMNI6 | Yes | — | 9600 | — | — | — | CI-V addr: 04h |
 | Ten-Tec | Orion | — | Yes | 57600 | — | — | — | |
@@ -142,15 +143,17 @@ The FlexRadio 6000 series (6300, 6400, 6500, 6600, 6700) is supported via the Sm
 - Alert color on frequency display when SmartSDR is not running or no RX slice exists
 
 **Setup:**
-1. Start SmartSDR and open a slice on the desired band.
-2. In TR4W **Config → Radio**, set the radio type to **FlexRadio 6000**.
-3. Set **RADIO ONE CONTROL PORT** to the SmartSDR PC's IP address and port 4992, e.g. `192.168.1.100:4992`.
-4. No COM port entry is required.
+Start SmartSDR and open a slice on the desired band.
+In TR4W **Config → Radio**, set the radio type to **FlexRadio 6000**.
+Set **RADIO ONE IP ADDRESS** to the radio's IP address.
+Set **RADIO ONE CONTROL PORT** to port 4992.
+No COM port entry is required.
 
 **Relevant configuration statements:**
 ```
 RADIO ONE = FLEXRADIO 6000
-RADIO ONE CONTROL PORT = 192.168.1.100:4992
+RADIO ONE IP ADDRESS = 192.168.1.100
+RADIO ONE CONTROL PORT = 4992
 ```
 
 Added in TR4W **v4.146.1** (April 2026). See issue [#448](https://github.com/n4af/TR4W/issues/448).
@@ -163,14 +166,26 @@ The Elecraft K4 is supported via a native TCP/IP protocol ("K4 Direct") that byp
 
 **Setup:**
 1. Connect the K4 to your LAN via Ethernet or WiFi.
-2. In TR4W **Config → Radio**, set the radio type to **K4**.
-3. Set **RADIO ONE CONTROL PORT** to the K4's IP address (the K4 listens on its default control port).
-4. No COM port entry is required.
+1. In TR4W **Config → Radio**, set the radio type to **K4**.
+1. Set **RADIO ONE IP ADDRESS** to the radio's IP address. You can also click the discover button to let TR4W find any K4s on your network.
+1. Set **RADIO ONE CONTROL PORT** to the K4's default port of 9200. Note do not use 9204 or 9205 as that is for radio control programs like SDR-Control or QK4.
+1. No COM port entry is required.
 
 This method provides lower latency than HamLib and gives access to K4-specific features.
 
 ---
+## Kenwood TS890/TS990 TCP Direct Protocol)
 
+The Kenwood TS-890 and TS-990 are supported via a native TCP/IP protocol ("Kenwood Direct") that bypasses serial ports communicates directly with the radio over the network.
+
+**Setup:**
+1. Connect the TS890/TS990 to your LAN via Ethernet or WiFi.
+1. In TR4W **Config → Radio**, set the radio type to **Kenwood TS-890 or TS-990**.
+1. Set **RADIO ONE IP ADDRESS** to the radio's IP address.
+1. Set **RADIO ONE CONTROL PORT** to the radio's control port (usually 60000 for the 890 and 50000 for the 990--yes they are different Kenwood).
+1. No COM port entry is required.
+
+---
 ## HamLib (200+ Radios)
 
 HamLib support was added in TR4W **v4.125 (2023)**, providing access to over 200 radio models that are not natively supported by TR4W's built-in drivers.
@@ -201,7 +216,7 @@ See [[Radios that Support CWByCAT and SpeedSync]] for the full current list.
 Confirmed models include:
 - **Elecraft:** K3, KX3, K4
 - **Icom:** IC-9100, IC-7300, IC-7300MK2, IC-7410, IC-7700, IC-7760, IC-7800, IC-7850, IC-7851, IC-9700
-- **Kenwood:** TS-570, TS-590, TS-990
-- **Yaesu:** FT-897, FT-991, FTDX-10, FTDX-101, FTX-1F/FTX-1R
+- **Kenwood:** TS-570, TS-590, TS-890, TS-990
+- **Yaesu:** Yaesu does not support this feaure. Setting CW memories and triggering them is the lcosest way to do it but that takes too long...
 
 Refer to the table above for per-model CW by CAT and CW Speed Sync status.
