@@ -4,6 +4,10 @@ TR4W can send CW over the same CAT/CI-V interface it uses to read the radio's fr
 
 This page lists which radios have each feature enabled. The lists below are taken directly from the `RadioSupportsCWByCAT` and `RadioSupportsCWSpeedSync` sets in `LOGRADIO.PAS` (procedure `InitRadios`) — these are the sets the program uses at runtime to decide whether to attempt the feature.
 
+This feature is enablewd in TR4W by using the Configuration option RADIO ONE CW BY CAT = TRUE. You can also implement it on RADIO TWO by setting RADIO TWO CW BY CAT to true.
+
+Set the option CW SPEED SYNC to true to have the radio follow the CW speed set in the program.
+
 > **Last refreshed against code:** v4.147.07 (May 2026).
 
 ---
