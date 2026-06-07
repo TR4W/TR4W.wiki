@@ -99,9 +99,9 @@ These radios are controlled directly by TR4W via a COM port (physical RS-232, US
 | Yaesu | FTDX-3000 | Yes | — | 4800 | — | — | — | |
 | Yaesu | FTDX-5000 | Yes | — | 4800 | — | — | — | |
 | Yaesu | FTDX-9000 | Yes | Yes | 4800 | — | — | — | |
-| Yaesu | FTDX-10 | Yes | Yes | 4800 | — | Yes | Yes | Validated; HamLib model 1042 |
-| Yaesu | FTDX-101 | Yes | Yes | 4800 | — | Yes | Yes | HamLib model 1040 |
-| Yaesu | FTX-1F / FTX-1R | Yes | Yes | 4800 | — | Yes | Yes | Added v4.147.x (PR #879, Issue #817); HamLib model 1051; `rtYaesu4` 30-byte IF response; split (FT3;/FT2;), DVK, C4FM mode |
+| Yaesu | FTDX-10 | Yes | Yes | 4800 | — | No| Yes | Validated; HamLib model 1042 |
+| Yaesu | FTDX-101 | Yes | Yes | 4800 | — | No| Yes | HamLib model 1040 |
+| Yaesu | FTX-1F / FTX-1R | Yes | Yes | 4800 | — | No| Yes | Added v4.147.x (PR #879, Issue #817); HamLib model 1051; `rtYaesu4` 30-byte IF response; split (FT3;/FT2;), DVK, C4FM mode |
 
 **Column notes:**
 - **Polling** — TR4W actively polls the radio for frequency/mode updates.
@@ -198,6 +198,7 @@ See [[HamLib Rig Control]] for full setup details, including driver installation
 1. In the radio dropdown, select your radio by name, or choose **HamLib-Any** to use a generic HamLib connection.
 2. Check **Use HamLib** in the radio configuration dialog.
 3. Set the COM port and baud rate to match your radio.
+You do need to edit the configuration fiule by hand today to add the HAMLIB ID if it is a radio not in our drop-down. A future change will address that issue.
 
 **Relevant configuration statements:**
 ```
