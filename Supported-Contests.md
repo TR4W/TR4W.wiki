@@ -1,6 +1,6 @@
 # Supported Contests
 
-> **Note:** For the most current contest list, check the contest selection dialog in TR4W — new contests are added regularly and this page may lag behind the software.
+> **Note:** For the most current contest list, check the contest selection dialog in TR4W — new contests are added regularly and this page may lag behind the software. Please check the website for the most up to date [list](https://tr4w.net/tr4w_contests.html).
 
 This page replaces Section 0.5 of the TR4W Reference Manual. The original table was documented for v4.01 (June 2014). Contests added after 2014 are included in the table below and marked **New**.
 
