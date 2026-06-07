@@ -4,7 +4,7 @@ This page replaces Section 0.3 of the TR4W Reference Manual (originally document
 
 ---
 
-Please note that TR4W does native rig control. IN other words, it does not depend upon Hamlib, FLRig, OmniRig or others. The program has its own handlers for serial ports as well as Ethernet/Wi-Fi connections to various radios that support a network connection (Elecraft K4, Icom, Kenwood 890/990). That being said, to offer th emost flexibility, TR4W can also utilize HamLib to communicate with radios. This is mostly for more obscure or older radios that we do not natively support. In all cases, if native support is available, we recommend you use that and only use HamLib if necessary.
+_Please note that TR4W does native rig control. In other words, it does not depend upon Hamlib, FLRig, OmniRig or others. The program has its own handlers for serial ports as well as Ethernet/Wi-Fi connections to various radios that support a network connection (Elecraft K4, Icom, Kenwood 890/990). That being said, to offer the most flexibility, TR4W can also utilize HamLib to communicate with radios. This is mostly for more obscure or older radios that we do not natively support. In all cases, if native support is available, we recommend you use that and only use HamLib if necessary. If you are using HamLib for a radio not in our radio drop-down, please see the Hamlib below.
 
 ## Native Serial/USB Control
 
