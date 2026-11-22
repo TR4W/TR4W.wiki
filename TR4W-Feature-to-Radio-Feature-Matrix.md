@@ -12,12 +12,12 @@
 ||IC7300|Yes|Yes|Yes|Yes|Yes|Yes|
 ||IC7851|Yes|Yes|Yes|Yes|Yes|Yes|
 ||IC7850|Yes|Yes|Yes|Yes|Yes|Yes|
-||IC7100|Yes|Yes|Yes|Yes|Yes|Yes|
-||IC9100|Yes|Yes|No|Yes|Yes|Yes|
+||IC7100|Yes|Yes|Yes|Yes|Yes|Yes|No
+||IC9100|Yes|Yes|No|Yes|Yes|Yes|No
 ||IC7000|No|Yes|
 ||IC706MKIIG|No|Yes|
 ||IC7200|No|Yes|
-||IC7600|Yes|Yes|Yes|Yes|Yes|Yes|Yes
+||IC7600|Yes|Yes|Yes|Yes|Yes|Yes|Yes|No
 ||IC7700|Yes|Yes|
 ||IC756 |No|Yes|No|No||
 ||IC756 Pro|No|Yes|No| ||
