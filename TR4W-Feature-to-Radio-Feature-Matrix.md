@@ -1,5 +1,5 @@
 
-| Manufacturer  | Radio           |CWByCAT|CW SpeedSync|Bump RIT |Clear RIT | Set Split | PTT by CAT | Bump VFO |
+| Manufacturer  | Radio           |CWByCAT|CW SpeedSync|Set RIT |Clear RIT | Set Split | PTT by CAT | Bump VFO |
 | ------------- |:---------------:|:-----:|:----------:|:-------:|:--------:|:---------:|:----------:|:--------:|
 | Elecraft      | 
 |      | K4|Yes|Yes|Yes|Yes|Yes|Yes|Yes| 
@@ -17,7 +17,7 @@
 ||IC7000|No|Yes|
 ||IC706MKIIG|No|Yes|
 ||IC7200|No|Yes|
-||IC7600|Yes|Yes|No|Yes
+||IC7600|Yes|Yes|Yes|Yes|Yes|Yes|Yes
 ||IC7700|Yes|Yes|
 ||IC756 |No|Yes|No|No||
 ||IC756 Pro|No|Yes|No| ||
