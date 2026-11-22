@@ -23,8 +23,8 @@
 ||IC756 Pro|No|Yes|No| ||
 ||IC756 Pro II|No|Yes|No| ||
 ||IC756 Pro 3|No|Yes|No|Yes||
-||IC746| | | | |No|
-||IC718| | | | |No|
+||IC746|No| | | | |No|Yes
+||IC718|No| | | | |No|Yes
 ||IC7800|Yes|Yes|Yes|Yes|Yes|Yes| 
 |Kenwood| | | |
 ||TS480|Yes|Yes|
